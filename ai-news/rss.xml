@@ -6,7 +6,14 @@
     <atom:link href="https://aitoolsoptimizer.com/ai-news/rss.xml" rel="self" type="application/rss+xml" />
     <description>Daily AI news roundups from AI Tools Optimizer.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 27 Nov 2026 20:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:30:00 GMT</lastBuildDate>
+    <item>
+      <title>AI News Roundup – November 28, 2026</title>
+      <link>https://aitoolsoptimizer.com/blog/ai-news-roundup-2026-11-28/</link>
+      <guid isPermaLink="true">https://aitoolsoptimizer.com/blog/ai-news-roundup-2026-11-28/</guid>
+      <pubDate>Sat, 28 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: OpenAI countersues Apple over device secrets and supplier pressure; College Board blames AI tools for a breach; malware-laced GGUF models on Hugging Face; UK MPs press Anthropic on a redacted METR report; Ant Group’s open LingSante medical model; South Korea’s 2.4 GW AI data center.</description>
+    </item>
     <item>
       <title>AI News Roundup – November 27, 2026</title>
       <link>https://aitoolsoptimizer.com/blog/ai-news-roundup-2026-11-27/</link>
