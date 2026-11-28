@@ -21,6 +21,10 @@ draft: false
 
 ---
 
+<div class="video-embed" style="position:relative;width:100%;max-width:960px;aspect-ratio:16/9;margin:1.5rem 0;border-radius:12px;overflow:hidden;background:#000;">
+  <iframe src="https://www.youtube-nocookie.com/embed/IFr5AizAnVM" title="Why China's Next AI Models Are Running Late" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
 ## Why are China’s next AI models running late?
 
 **Short answer:** Less compute and fewer shortcuts. Reuters reported on Nov 26, citing people familiar with the matter, that **Z.ai** (Zhipu AI) planned to release its next flagship, **GLM-5.5**, this month but hasn’t. The model is designed with roughly **3 trillion parameters**. It has been held up partly by stronger safeguards against **distillation**, where a developer trains a model on answers from a more capable one.
