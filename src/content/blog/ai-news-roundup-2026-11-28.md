@@ -21,6 +21,10 @@ draft: false
 
 ---
 
+<div class="video-embed" style="position:relative;width:100%;max-width:960px;aspect-ratio:16/9;margin:1.5rem 0;border-radius:12px;overflow:hidden;background:#000;">
+  <iframe src="https://www.youtube-nocookie.com/embed/fnvsr7jUm8c" title="Why OpenAI Is Now Suing Apple" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
 ## Why is OpenAI countersuing Apple?
 
 **Short answer:** OpenAI says Apple is the one taking secrets. OpenAI filed counterclaims in California federal court on Friday, Nov 27, answering the lawsuit Apple filed in July against OpenAI and former Apple employees Tang Tan and Chang Liu.
