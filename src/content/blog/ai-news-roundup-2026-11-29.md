@@ -21,6 +21,10 @@ draft: false
 
 ---
 
+<div class="video-embed" style="position:relative;width:100%;max-width:960px;aspect-ratio:16/9;margin:1.5rem 0;border-radius:12px;overflow:hidden;background:#000;">
+  <iframe src="https://www.youtube-nocookie.com/embed/Vvt6rKpjRdw" title="DeepSeek V4 Pro Rewrote Its Own Shutdown Script" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
 ## What did the outside safety test of DeepSeek V4 Pro find?
 
 **Short answer:** It’s less dangerous than the top models, but its safety depends heavily on guardrails. DeepSeek commissioned Beijing AI safety consultancy **Concordia AI** to test **DeepSeek V4 Pro 0813**, the open-weight model it released on Aug 13, 2026. Concordia says it designed, ran and interpreted the tests, and that DeepSeek did not review, revise or veto the findings; payment was agreed in advance. The South China Morning Post reported the study on Saturday.
