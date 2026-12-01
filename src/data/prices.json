@@ -25,27 +25,17 @@
     "source": "https://gemini.google/subscriptions/"
   },
   "gemini.api.argon": {
-    "value": "$2 / $10",
+    "value": "$4 / $20",
     "label": "Gemini 4 Argon API, standard paid tier, input / output per 1M tokens",
-    "verified": "2026-11-24",
+    "verified": "2026-12-01",
     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-    "next": {
-      "from": "2026-12-01",
-      "value": "$4 / $20",
-      "modelPriceNote": "Standard paid tier from Dec 1, 2026 (was $2 / $10 introductory through Nov 30)"
-    },
     "modelApiId": "gemini-4-argon"
   },
   "gemini.api.carbon": {
-    "value": "$2 / $10",
+    "value": "$4 / $20",
     "label": "Gemini 4 Carbon API, standard paid tier, input / output per 1M tokens",
-    "verified": "2026-11-24",
+    "verified": "2026-12-01",
     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-    "next": {
-      "from": "2026-12-01",
-      "value": "$4 / $20",
-      "modelPriceNote": "Standard paid tier from Dec 1, 2026 (was $2 / $10 introductory through Nov 30). Paid tier only"
-    },
     "modelApiId": "gemini-4-carbon"
   },
   "claude.pro_annual": {

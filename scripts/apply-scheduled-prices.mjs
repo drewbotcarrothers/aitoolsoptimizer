@@ -20,7 +20,7 @@ for (const [key, p] of Object.entries(prices)) {
     if (!m) throw new Error(`Cannot parse ${p.next.value} for models.json`);
     const re = new RegExp(`("apiId": "${p.modelApiId}".*?"priceIn": )[\\d.]+(, "priceOut": )[\\d.]+(, "priceNote": )"[^"]*"`);
     if (!re.test(models)) throw new Error(`models.json row ${p.modelApiId} not found`);
-    models = models.replace(re, `$1${m[1]}$2${m[2]}$3${JSON.stringify(p.next.modelPriceNote || '')}`);
+    models = models.replace(re, (_all, a, b, c) => `${a}${m[1]}${b}${m[2]}${c}${JSON.stringify(p.next.modelPriceNote || '')}`);
     console.log(`  models.json ${p.modelApiId}: priceIn ${m[1]}, priceOut ${m[2]}`);
   }
   p.value = p.next.value; p.verified = p.next.from; delete p.next; changed++;
