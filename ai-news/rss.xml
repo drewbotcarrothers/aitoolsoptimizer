@@ -6,7 +6,14 @@
     <atom:link href="https://aitoolsoptimizer.com/ai-news/rss.xml" rel="self" type="application/rss+xml" />
     <description>Daily AI news roundups from AI Tools Optimizer.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:40:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 20:40:00 GMT</lastBuildDate>
+    <item>
+      <title>AI News Roundup – December 1, 2026</title>
+      <link>https://aitoolsoptimizer.com/blog/ai-news-roundup-2026-12-01/</link>
+      <guid isPermaLink="true">https://aitoolsoptimizer.com/blog/ai-news-roundup-2026-12-01/</guid>
+      <pubDate>Tue, 01 Dec 2026 20:40:00 GMT</pubDate>
+      <description>Today’s AI news: Amazon releases Ergo, an open-weights coding model at $1/$3 per million tokens; UK AISI says GPT-6.2 Astra solved its hardest cyber range; OpenAI’s Daybreak cyber models land on Bedrock; AWS adds AI spending limits; Anthropic’s lattice research; Nvidia GPU tracking; ChatGPT College Planner.</description>
+    </item>
     <item>
       <title>AI News Roundup – November 30, 2026</title>
       <link>https://aitoolsoptimizer.com/blog/ai-news-roundup-2026-11-30/</link>
