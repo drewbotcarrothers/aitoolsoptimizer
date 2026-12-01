@@ -22,6 +22,10 @@ draft: false
 
 ---
 
+<div class="video-embed" style="position:relative;width:100%;max-width:960px;aspect-ratio:16/9;margin:1.5rem 0;border-radius:12px;overflow:hidden;background:#000;">
+  <iframe src="https://www.youtube-nocookie.com/embed/irmVDs9vBUc" title="Anthropic Just Delayed Its Next AI Model to January" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
 ## Why did Anthropic delay its next AI model?
 
 **Short answer:** To raise its own safety bar first. In an essay published Monday, Anthropic CEO **Dario Amodei** said the company delayed pretraining its next model by **at least six weeks, from November to January**, “primarily in order to give us time to improve the security guarding its model weights and the quality of its alignment.” Reuters reports Anthropic will extend the delay if it isn’t satisfied with its progress by January. Amodei said the delay wasn’t caused by any safety or security incident.
