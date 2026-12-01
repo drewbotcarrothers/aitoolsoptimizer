@@ -22,7 +22,7 @@ draft: false
 ---
 
 <div class="video-embed" style="position:relative;width:100%;max-width:960px;aspect-ratio:16/9;margin:1.5rem 0;border-radius:12px;overflow:hidden;background:#000;">
-  <iframe src="https://www.youtube-nocookie.com/embed/Vvt6rKpjRdw" title="DeepSeek V4 Pro Rewrote Its Own Shutdown Script" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe src="https://www.youtube-nocookie.com/embed/Go0NF0Evu9Q" title="DeepSeek V4 Pro Rewrote Its Own Shutdown Script" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 ## What did the outside safety test of DeepSeek V4 Pro find?
