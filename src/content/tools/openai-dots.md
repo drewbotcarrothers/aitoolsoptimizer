@@ -4,24 +4,24 @@ category: "automation-agents"
 subcategory: "AI agent"
 company: "OpenAI"
 tagline: "Always-on ChatGPT agents with their own cloud computer, powered by GPT-6 Astra."
-description: "Dots are OpenAI's always-on agents inside ChatGPT. Each dot has its own cloud computer and browser, starts with context from your ChatGPT memory, connects to apps through plugins and keeps working on ongoing responsibilities, checking in when a decision needs you. They're rolling out to ChatGPT Pro, Business Premium and Enterprise."
+description: "Dots are OpenAI's always-on agents inside ChatGPT. Each dot has its own cloud computer and browser, starts with context from your ChatGPT memory, connects to apps through plugins and keeps working on ongoing responsibilities, checking in when a decision needs you. Since December 2, 2026 they're rolling out worldwide on ChatGPT Plus, Pro, Business Standard and Business Premium, and are on by default in Enterprise."
 seoTitle: "OpenAI Dots Review 2026: ChatGPT's Always-On Agents, Pricing and Access"
-seoDescription: "OpenAI Dots review: what ChatGPT's always-on agents do, which plans include them (Pro from $100, Business Premium $125/seat), availability, pros, cons and alternatives."
+seoDescription: "OpenAI Dots review: what ChatGPT's always-on agents do, which plans include them (now ChatGPT Plus at $20/month), availability, pros, cons and alternatives."
 pricing: "paid"
-pricingModel: "Included with ChatGPT Pro, Business Premium and Enterprise (beta)"
-startingPrice: "$100/mo (ChatGPT Pro 100)"
+pricingModel: "Included with ChatGPT Plus, Pro, Business Standard, Business Premium and Enterprise"
+startingPrice: "$20/mo (ChatGPT Plus)"
 freePlan: "No"
 platforms: "ChatGPT web (desktop), desktop app, iOS and Android apps"
 website: "https://chatgpt.com/features/dots/"
 logo: "/logos/openai-dots.png"
-bestFor: "ChatGPT Pro and Business Premium users who want an agent to own ongoing work between conversations"
-verdict: "Dots turn ChatGPT from something you ask into something that keeps working: according to OpenAI, each dot has its own cloud computer, uses your connected apps and memory, and reaches out when it needs you. Your first dot is included at no extra cost, but only on expensive plans (Pro from $100 a month or Business Premium seats), and it's rolling out gradually with regional limits. Worth it if you already pay for those plans."
+bestFor: "ChatGPT Plus, Pro and Business users who want an agent to own ongoing work between conversations"
+verdict: "Dots turn ChatGPT from something you ask into something that keeps working: according to OpenAI, each dot has its own cloud computer, uses your connected apps and memory, and reaches out when it needs you. Since December 2, 2026 it's included with the $20-a-month Plus plan worldwide (previously most people needed the $100 Pro plan), with temporarily extended usage, though Plus access is rolling out gradually. Worth trying if you already pay for Plus or above."
 takeaways:
   - "Always-on agents in ChatGPT, powered by GPT-6 Astra."
   - "Each dot has its own cloud computer and browser and can work while your devices are off."
-  - "First dot included with ChatGPT Pro or Business Premium at no extra cost."
-  - "Pro is $100, $200 or $500 a month; Business Premium seats are $125 monthly or $100 annually."
-  - "Rolling out gradually; Pro access excludes the EEA, Switzerland and the UK at launch."
+  - "Included with ChatGPT Plus ($20 a month), Pro, Business Standard and Business Premium since Dec 2, 2026; on by default in Enterprise."
+  - "Now available worldwide, including the EEA, the UK and Switzerland; Plus access is rolling out gradually."
+  - "Codex and ChatGPT Work tasks a dot starts count toward your plan's usage."
 keyFeatures: ["Own cloud computer and browser","Starts with ChatGPT memory","Plugins for over 4,000 apps","Custom Rules and Auto-review","Message via ChatGPT, Slack or Teams","Optional connection to your computer"]
 useCases: ["Tracking an ongoing project","Research and analysis","Preparing documents","Building software via Codex","Follow-ups between conversations"]
 pros:
@@ -30,16 +30,16 @@ pros:
   - "Custom Rules control what it can do alone"
   - "No extra cost on eligible plans"
 cons:
-  - "Only on Pro, Business Premium and Enterprise"
+  - "Not on Free or Go plans"
   - "Gradual rollout; you may not see it yet"
-  - "Pro access unavailable in the EEA, Switzerland and UK at launch"
-  - "Enterprise access is off by default"
+  - "Wallet checkout is US-only (Plus and Pro)"
+  - "Extended usage is temporary, with no end date announced"
 idealFor:
-  - "Already pay for ChatGPT Pro or Business Premium"
+  - "Already pay for ChatGPT Plus, Pro or Business"
   - "Have ongoing projects that need follow-through"
   - "Want an agent inside the ChatGPT ecosystem"
 notFor:
-  - "Are on Free, Go or Plus plans"
+  - "Are on Free or Go plans"
   - "Want a self-hosted, open-source agent (consider OpenClaw or Hermes Agent)"
   - "Only need one-off answers (consider ChatGPT)"
 alternatives: ["grok-bot","openclaw","hermes-agent","manus","chatgpt","openai-codex"]
@@ -47,14 +47,16 @@ faq:
   - q: "What are OpenAI Dots?"
     a: "Dots are always-on agents in ChatGPT, powered by GPT-6 Astra. Each has its own cloud computer, uses your ChatGPT memory and connected apps, and keeps working on ongoing tasks, checking in when decisions need you."
   - q: "How much do Dots cost?"
-    a: "OpenAI says your first dot is included in Pro or Business Premium at no extra cost. ChatGPT Pro costs $100, $200 or $500 a month, and Business Premium seats cost $125 per user monthly or $100 annually. OpenAI says you'll be able to add more dots in the future."
+    a: "Dots have no separate price. Since December 2, 2026 they're included with ChatGPT Plus ($20 a month), Pro, Business Standard and Business Premium, with temporarily extended usage. Enterprise teams can try them free through January 13, 2027, with billing from January 14."
   - q: "Who can use Dots?"
-    a: "Dots are rolling out to Pro users over 18 outside the EEA, Switzerland and the UK, and to Business Premium users in supported regions. Enterprise, Edu and Healthcare can try the beta when an admin enables it."
+    a: "As of December 2, 2026, Dots are available worldwide on Plus, Pro, Business Standard and Business Premium, including the EEA, the UK and Switzerland, and are on by default in Enterprise. Plus access is rolling out gradually."
   - q: "Where can I use my dot?"
     a: "Create it in the ChatGPT mobile app, desktop app or a desktop browser. Mobile web isn't supported. You can also connect messaging such as Slack."
   - q: "Can a dot act without asking me?"
     a: "You decide. Custom Rules let you allow actions, require approval or block them, and actions that affect accounts or share information go through Auto-review."
 sources:
+  - title: "Bringing dots to more people in ChatGPT (OpenAI, Dec 2, 2026)"
+    url: "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
   - title: "Introducing dots (OpenAI announcement)"
     url: "https://openai.com/index/introducing-dots/"
   - title: "Dots (ChatGPT product page)"
@@ -67,9 +69,9 @@ sources:
     url: "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
   - title: "ChatGPT Business overview (OpenAI Help Center)"
     url: "https://help.openai.com/en/articles/8792828-chatgpt-business-overview"
-sourceUrls: ["https://openai.com/index/introducing-dots/","https://chatgpt.com/features/dots/","https://learn.chatgpt.com/docs/dots","https://help.openai.com/en/articles/20001530-getting-started-with-your-dot","https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers","https://help.openai.com/en/articles/8792828-chatgpt-business-overview"]
-lastVerified: "2026-10-16"
-lastUpdated: "2026-10-16"
+sourceUrls: ["https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/","https://openai.com/index/introducing-dots/","https://chatgpt.com/features/dots/","https://learn.chatgpt.com/docs/dots","https://help.openai.com/en/articles/20001530-getting-started-with-your-dot","https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers","https://help.openai.com/en/articles/8792828-chatgpt-business-overview"]
+lastVerified: "2026-12-02"
+lastUpdated: "2026-12-02"
 sample: false
 ---
 
@@ -98,7 +100,9 @@ Custom Rules let you allow, require approval for or block specific actions. Acti
 
 ## Pricing breakdown
 
-Dots don't have a separate price. OpenAI says your first dot is included in Pro or Business Premium at no extra cost, with an allowance for deeper work. Plan prices from OpenAI's help center, checked October 16, 2026 (USD):
+**Update, December 2, 2026:** OpenAI brought dots to **ChatGPT Plus ($20/month) worldwide** and to Business Standard, and expanded all plans to the EEA, the UK and Switzerland. Plus, Pro and Business include temporarily extended dots usage (no end date announced); Codex and ChatGPT Work tasks a dot starts still count toward your plan's usage. Enterprise can try dots free through January 13, 2027. Source: [OpenAI](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/).
+
+The table below is the original October 16, 2026 launch snapshot, kept for reference. Dots don't have a separate price. Plan prices from OpenAI's help center, checked October 16, 2026 (USD):
 
 | Plan | Price | Dots access |
 |---|---|---|
