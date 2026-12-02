@@ -22,6 +22,10 @@ draft: false
 
 ---
 
+<div class="video-embed" style="position:relative;width:100%;max-width:960px;aspect-ratio:16/9;margin:1.5rem 0;border-radius:12px;overflow:hidden;background:#000;">
+  <iframe src="https://www.youtube-nocookie.com/embed/76bpZW6GZpA" title="Amazon Ergo Coding Model: $1 per Million Tokens" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
 ## What is Amazon Ergo?
 
 **Short answer:** Amazon’s first open-weights frontier model, built for coding and agent work. Amazon Frontier Model Research introduced **Ergo** at re:Invent on Dec 1. It’s a mixture-of-experts model with **1.1 trillion** total parameters, of which **55 billion** are used per token, a **1 million**-token context window and up to **128K** output tokens. The weights are free under the **Amazon Ergo Open-Weights License**, which allows running, fine-tuning, modifying, redistributing and commercial use, subject to an acceptable use policy.
