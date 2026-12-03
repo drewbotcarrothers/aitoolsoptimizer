@@ -50,6 +50,8 @@ const canonical = new URL(Astro.url.pathname.replace(/\/?$/, '/').replace(/\/404
 
     gtag('config', 'G-8QRK7THNC1');
   </script>
+  <!-- Google "Add to favorites" button library (https://developers.google.com/search/docs/appearance/favorites) -->
+  <script async src="https://news.google.com/swg/js/v1/publisher.js" is:inline></script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7909541570116920" crossorigin="anonymous" is:inline></script>
   </Fragment>}
   <slot name="head" />
@@ -71,6 +73,7 @@ const canonical = new URL(Astro.url.pathname.replace(/\/?$/, '/').replace(/\/404
       <div>
         <a href={url('/')} class="logo"><img class="mark" src={url('/logo-mark.png')} alt="" width="32" height="32" /> AI Tools <span class="grad">Optimizer</span></a>
         <p class="muted">{SITE.tagline}<br />Made by <a href={url('/author/andrew/')}>Andrew</a>.<br /><a href="mailto:contact@aitoolsoptimizer.com">contact@aitoolsoptimizer.com</a><br /><a href="https://www.youtube.com/@aitoolsoptimizer" rel="noopener noreferrer" target="_blank">YouTube</a></p>
+        <div class="fav-wrap"><div google-add-preferred-source-btn data-theme="dark" data-lang="en"></div><noscript><a href="https://www.google.com/preferences/favorites?q=aitoolsoptimizer.com" rel="noopener" target="_blank">Add to favorites</a></noscript></div>
       </div>
       <div class="links">
         <a href={url('/tools/')}>Tools</a><a href={url('/models/')}>Models</a><a href={url('/ai-news/')}>AI News</a>{hasPosts && <a href={url('/blog/')}>Blog</a>}<a href={url('/about/')}>About</a><a href={url('/author/andrew/')}>Author</a><a href={url('/methodology/')}>How we research</a>
@@ -96,6 +99,7 @@ const canonical = new URL(Astro.url.pathname.replace(/\/?$/, '/').replace(/\/404
   nav { display: flex; gap: 1.25rem; flex-wrap: wrap; } nav a { color: var(--color-muted); font-size: .95rem; } nav a:hover { color: var(--color-text); }
   .site-footer { border-top: 1px solid var(--color-border); margin-top: 4rem; padding: 2.5rem 0 1.5rem; background: rgba(14,19,36,.6); }
   .foot { display: flex; justify-content: space-between; gap: 2rem; flex-wrap: wrap; } .links { display: flex; gap: .65rem 1.25rem; flex-wrap: wrap; align-items: center; }
+  .fav-wrap { margin-top: .75rem; min-height: 44px; }
   .more-sites { margin-top: 1.5rem; }
   .foot-label { margin: 0 0 .55rem; font-family: var(--font-display); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--color-muted); }
   .small { font-size: .8rem; margin-top: 1.5rem; }

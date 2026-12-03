@@ -7,6 +7,7 @@ import { url } from '../../data/url';
 import { blogFeaturedImage } from '../../lib/featuredImage';
 import { postModified } from '../../lib/gitDates';
 import { SITE } from '../../data/categories';
+import youtubeVideos from '../../data/youtube-videos.json';
 export async function getStaticPaths() { return (await getCollection('blog', (p) => !p.data.draft)).map((p) => ({ params: { slug: p.id }, props: { post: p } })); }
 const { post } = Astro.props; const d = post.data;
 const { Content } = await render(post);
@@ -28,9 +29,24 @@ const ld = {
   author: { '@type': 'Person', name: SITE.author, url: authorUrl },
   publisher: { '@type': 'Organization', name: SITE.name, url: new URL(url('/'), site).href, logo: { '@type': 'ImageObject', url: new URL(url('/logo-mark.png'), site).href } },
 };
+// VideoObject JSON-LD for each YouTube video embedded in this post (metadata from the channel, src/data/youtube-videos.json).
+const videoIds = [...new Set([...(post.body ?? '').matchAll(/youtube(?:-nocookie)?\.com\/embed\/([A-Za-z0-9_-]{11})/g)].map((m) => m[1]))];
+const videoLd = videoIds.flatMap((id) => {
+  const v = (youtubeVideos as Record<string, any>)[id];
+  if (!v || !v.public) return [];
+  return [{
+    '@context': 'https://schema.org', '@type': 'VideoObject',
+    name: v.name, description: v.description, thumbnailUrl: [v.thumbnail], uploadDate: v.uploadDate, duration: v.duration,
+    embedUrl: `https://www.youtube.com/embed/${id}`, contentUrl: `https://www.youtube.com/watch?v=${id}`,
+    inLanguage: 'en', isFamilyFriendly: true,
+    publisher: { '@type': 'Organization', name: SITE.name, url: new URL(url('/'), site).href, logo: { '@type': 'ImageObject', url: new URL(url('/logo-mark.png'), site).href } },
+    mainEntityOfPage: pageUrl,
+  }];
+});
 ---
 <Base title={d.title} description={d.description} image={image}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  {videoLd.map((v) => <script slot="head" type="application/ld+json" set:html={JSON.stringify(v)} />)}
   <article class="container section">
     <div class="post-col">
       <a href={url('/blog/')}>← Blog</a>
@@ -56,6 +72,22 @@ const ld = {
   .ph .pill { margin-right: .5rem; }
 </style>
 <script is:inline>
+  // Click-to-load YouTube facades: swap the poster for the real (privacy-enhanced) player on click.
+  document.addEventListener('click', (e) => {
+    const link = e.target instanceof Element && e.target.closest('.yt-facade-link');
+    if (!link || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    const box = link.closest('.yt-facade');
+    if (!box || !box.dataset.ytId) return;
+    e.preventDefault();
+    const f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + box.dataset.ytId + '?autoplay=1&rel=0';
+    f.title = box.dataset.ytTitle || 'YouTube video';
+    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    f.allowFullscreen = true;
+    link.replaceWith(f);
+    f.focus();
+  });
   const mermaidNodes = document.querySelectorAll('pre.mermaid');
   if (mermaidNodes.length) {
     const loader = document.createElement('script');
