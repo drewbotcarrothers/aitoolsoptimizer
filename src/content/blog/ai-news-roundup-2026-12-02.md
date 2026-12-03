@@ -22,6 +22,10 @@ draft: false
 
 ---
 
+<div class="video-embed" style="position:relative;width:100%;max-width:960px;aspect-ratio:16/9;margin:1.5rem 0;border-radius:12px;overflow:hidden;background:#000;">
+  <iframe src="https://www.youtube-nocookie.com/embed/Eq_0hcWCJzc" title="ChatGPT Dots Now Included in $20 Plus" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
 ## What are ChatGPT Dots, and who gets them now?
 
 **Short answer:** Dots are ChatGPT’s always-on personal agents, and as of Dec 2 they are part of **ChatGPT Plus** worldwide. OpenAI says [Dots](/tools/openai-dots/) are now available globally on **Plus, Pro, Business Standard and Business Premium**, including the European Economic Area, the UK and Switzerland, and are turned on by default for ChatGPT Enterprise. 9to5Mac notes that Dots previously required the **$100-a-month** plan for most users. Plus access is rolling out gradually, so you may not see it yet.
