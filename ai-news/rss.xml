@@ -6,7 +6,14 @@
     <atom:link href="https://aitoolsoptimizer.com/ai-news/rss.xml" rel="self" type="application/rss+xml" />
     <description>Daily AI news roundups from AI Tools Optimizer.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 20:40:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:30:00 GMT</lastBuildDate>
+    <item>
+      <title>AI News Roundup – December 4, 2026</title>
+      <link>https://aitoolsoptimizer.com/blog/ai-news-roundup-2026-12-04/</link>
+      <guid isPermaLink="true">https://aitoolsoptimizer.com/blog/ai-news-roundup-2026-12-04/</guid>
+      <pubDate>Fri, 04 Dec 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: MiniMax launches M4, a 2.74-trillion-parameter model at $0.80/$3.10 per million tokens with open weights promised; the White House AI task force sets Dec 31 and Jan 31 safety deadlines for six frontier labs; Google’s MedGemma 2; Gemini 4 Neon in Search AI Mode; OpenAI on how it measures alignment; OpenAI’s California government deal; Mistral’s Crashtral.</description>
+    </item>
     <item>
       <title>AI News Roundup – December 3, 2026</title>
       <link>https://aitoolsoptimizer.com/blog/ai-news-roundup-2026-12-03/</link>
