@@ -71,6 +71,14 @@
   "thumbnail": "https://i.ytimg.com/vi/4fKykAIq53c/maxresdefault.jpg",
   "uploadDate": "2026-11-01T20:49:07Z"
  },
+ "4m_lSffgHEg": {
+  "description": "The NSA and eight tech giants, including Apple, Google, OpenAI and Anthropic, just urged a faster switch to post-quantum encryption, after AI companies disclosed discoveries that affect some cryptography in use today. Here's what was said, what we still don't know, Cloudflare's new 2027 deadline, and three moves for you.",
+  "duration": "PT2M18S",
+  "name": "The NSA's AI Encryption Warning, Explained",
+  "public": true,
+  "thumbnail": "https://i.ytimg.com/vi/4m_lSffgHEg/maxresdefault.jpg",
+  "uploadDate": "2026-12-04T20:11:00Z"
+ },
  "76bpZW6GZpA": {
   "description": "Amazon just released Ergo, an open-weights model for coding and AI agents that costs $1 per million input tokens on Amazon Bedrock. Here's what it is, how it compares with Opus 5.5, GPT-6 Astra and Kimi K3.1 Pro on Amazon's own tests, and how to decide if it's worth trying.",
   "duration": "PT2M19S",

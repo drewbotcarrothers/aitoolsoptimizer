@@ -23,6 +23,10 @@ draft: false
 
 ---
 
+<div class="video-embed" style="position:relative;width:100%;max-width:960px;aspect-ratio:16/9;margin:1.5rem 0;border-radius:12px;overflow:hidden;background:#000;">
+  <iframe src="https://www.youtube-nocookie.com/embed/4m_lSffgHEg" title="The NSA's AI Encryption Warning, Explained" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
 ## Why are tech giants and the NSA urging new encryption now?
 
 **Short answer:** Because AI models have started making discoveries that affect today’s encryption. In a joint statement on **Dec 2**, the US National Security Agency (NSA), the Cybersecurity and Infrastructure Security Agency (CISA) and the Office of the National Cyber Director said American AI companies “have disclosed discoveries that impact the security of some cryptography currently in use.” Their current assessment is that these advances “do not present an immediate and widespread threat,” but they want industry and government to “expeditiously upgrade” systems.
