@@ -367,6 +367,14 @@
   "thumbnail": "https://i.ytimg.com/vi/reFng3-y1vQ/maxresdefault.jpg",
   "uploadDate": "2026-10-17T16:53:31Z"
  },
+ "wlByVvT9SUo": {
+  "description": "MiniMax just launched M4, a 2.74-trillion-parameter model priced at $3.10 per million output tokens, versus $20 for Claude Opus 5.5. It plugs into Claude Code, Codex CLI, Cursor and OpenCode. But MiniMax's own benchmark table shows a wide gap on long coding jobs. Here's what launched, the price, the catch, and three moves before you switch.",
+  "duration": "PT2M29S",
+  "name": "The Catch Behind MiniMax M4's Price",
+  "public": true,
+  "thumbnail": "https://i.ytimg.com/vi/wlByVvT9SUo/maxresdefault.jpg",
+  "uploadDate": "2026-12-05T11:56:28Z"
+ },
  "ylUYKXF7I5w": {
   "description": "OpenRouter just off-boarded three AI inference providers and pulled 125 endpoints from its zero data retention (ZDR) list, after security firm Dragos caught prompts leaking across the AI supply chain. Here's what the study found, which provider notices have dates, and three moves to protect your prompts and API keys.",
   "duration": "PT2M14S",

@@ -22,6 +22,10 @@ draft: false
 
 ---
 
+<div class="video-embed" style="position:relative;width:100%;max-width:960px;aspect-ratio:16/9;margin:1.5rem 0;border-radius:12px;overflow:hidden;background:#000;">
+  <iframe src="https://www.youtube-nocookie.com/embed/wlByVvT9SUo" title="The Catch Behind MiniMax M4's Price" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
 ## What is MiniMax M4, and is it really that cheap?
 
 **Short answer:** It’s the largest model yet from Shanghai-based MiniMax, and yes, it’s priced well below Western flagships. Announced on **Dec 3**, MiniMax M4 is a natively multimodal Mixture-of-Experts model with **2.74 trillion total parameters**, **66 billion active per token** and a **1-million-token** context window. MiniMax calls it “the most intelligent model we have ever trained.”
