@@ -6,7 +6,14 @@
     <atom:link href="https://aitoolsoptimizer.com/ai-news/rss.xml" rel="self" type="application/rss+xml" />
     <description>Daily AI news roundups from AI Tools Optimizer.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 20:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:30:00 GMT</lastBuildDate>
+    <item>
+      <title>AI News Roundup – December 6, 2026</title>
+      <link>https://aitoolsoptimizer.com/blog/ai-news-roundup-2026-12-06/</link>
+      <guid isPermaLink="true">https://aitoolsoptimizer.com/blog/ai-news-roundup-2026-12-06/</guid>
+      <pubDate>Sun, 06 Dec 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: the NSA weighs security clearances and limits on AI code-breaking research after Google, OpenAI and Anthropic paused crypto work; Nvidia misses its 10-Q deadline; SpaceX’s $51.3B GPU lease and Grok compute hunt; Raw Story’s case against OpenAI revived; Apollo Research vs OpenAI on safety access; MI6 chief’s AI warning.</description>
+    </item>
     <item>
       <title>AI News Roundup – December 5, 2026</title>
       <link>https://aitoolsoptimizer.com/blog/ai-news-roundup-2026-12-05/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://aitoolsoptimizer.com/blog/ai-news-roundup-2026-10-18/</guid>
       <pubDate>Sun, 18 Oct 2026 19:00:00 GMT</pubDate>
       <description>Today’s AI news: Anthropic commits 5% of its shares to a new Public Benefit Fund, its draft federal AI safety bill, the OpenCode API-key breach, Anthropic’s junior-hiring data, ChatGPT Slides, Meta’s revised crawling terms, and Anthropic’s first Canadian data center.</description>
-    </item>
-    <item>
-      <title>AI News Roundup – October 17, 2026</title>
-      <link>https://aitoolsoptimizer.com/blog/ai-news-roundup-2026-10-17/</link>
-      <guid isPermaLink="true">https://aitoolsoptimizer.com/blog/ai-news-roundup-2026-10-17/</guid>
-      <pubDate>Sat, 17 Oct 2026 19:00:00 GMT</pubDate>
-      <description>Today’s AI news: China drafts export controls on 23 AI technologies, DeepSeek V4.1-Flash-1017 and its Search &amp; Fetch APIs, AI agents reaching live systems, Reflection’s Beam open weights, OpenAI parallel agents and prompt-to-voice, Claude’s quantum circuits, and Claude Code Review GA.</description>
     </item>
   </channel>
 </rss>
