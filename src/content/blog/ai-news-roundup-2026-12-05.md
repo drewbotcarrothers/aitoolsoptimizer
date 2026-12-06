@@ -23,6 +23,10 @@ draft: false
 
 ---
 
+<div class="video-embed" style="position:relative;width:100%;max-width:960px;aspect-ratio:16/9;margin:1.5rem 0;border-radius:12px;overflow:hidden;background:#000;">
+  <iframe src="https://www.youtube-nocookie.com/embed/MlIhEJjVuzc" title="Alibaba's Free Qwen 4 Runs on Your Laptop" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
 ## What is Qwen4-35B-A3B, and can it really run on a laptop?
 
 **Short answer:** It’s the first open-weight model in Alibaba’s Qwen 4 family, and yes, compressed versions fit on a 24 GB laptop. Released on Hugging Face and ModelScope this week under the permissive **Apache 2.0** license, Qwen4-35B-A3B is a natively multimodal Mixture-of-Experts model that reads **text, images and video** and has a native **1,048,576-token** context window.

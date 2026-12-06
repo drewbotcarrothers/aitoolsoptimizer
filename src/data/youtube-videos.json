@@ -406,5 +406,13 @@
   "public": true,
   "thumbnail": "https://i.ytimg.com/vi/zWOmHJ1_BkY/maxresdefault.jpg",
   "uploadDate": "2026-11-27T20:13:15Z"
+ },
+ "MlIhEJjVuzc": {
+  "description": "Alibaba's new Qwen4-35B-A3B is a free, Apache 2.0 open-weight AI model with a 1-million-token context, and compressed versions fit on a 24 GB MacBook. That means private files can stay on your own machine. But on the Artificial Analysis Intelligence Index it scores 25, versus 65 for Claude Fable 5.2. Here's what launched, whether it fits on your laptop, the cloud price, the catch, and three moves before you go local.",
+  "duration": "PT1M56S",
+  "name": "Alibaba's Free Qwen 4 Runs on Your Laptop",
+  "public": true,
+  "thumbnail": "https://i.ytimg.com/vi/MlIhEJjVuzc/maxresdefault.jpg",
+  "uploadDate": "2026-12-06T20:37:25Z"
  }
 }
