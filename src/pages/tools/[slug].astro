@@ -11,7 +11,13 @@ const { Content, headings } = await render(tool);
 const all = await getCollection('tools');
 const alts = d.alternatives.map((s) => all.find((t) => t.id === s)).filter((t): t is NonNullable<typeof t> => Boolean(t));
 const related = all.filter((t) => t.data.category === d.category && t.id !== tool.id && !d.alternatives.includes(t.id)).slice(0, 6);
-const posts = await getCollection('blog', (p) => p.data.relatedTools.includes(tool.id) && !p.data.draft);
+const allToolPosts = (await getCollection('blog', (p) => p.data.relatedTools.includes(tool.id) && !p.data.draft))
+  .sort((a, b) => {
+    const score = (id: string) => (id.startsWith(tool.id) ? 3 : id.includes(tool.id) ? 2 : 0) + (id.includes('-vs-') ? 1 : 0);
+    const diff = score(b.id) - score(a.id);
+    return diff !== 0 ? diff : b.data.pubDate.valueOf() - a.data.pubDate.valueOf();
+  });
+const posts = allToolPosts.slice(0, 6);
 const rich = Boolean(d.verdict);
 const checked = (d.lastVerified ?? d.lastUpdated).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric' });
 const sources = d.sources.length ? d.sources : d.sourceUrls.map((u) => ({ title: new URL(u).hostname.replace(/^www\./, '') + new URL(u).pathname.replace(/\/$/, ''), url: u }));
@@ -123,7 +129,7 @@ if (d.faq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage'
       </aside>
     </div>
     {related.length > 0 && <section class="section"><h2>Related {c.name.toLowerCase()} tools</h2><div class="grid">{related.map((t) => <ToolCard tool={t} />)}</div></section>}
-    {posts.length > 0 && <section><h2>Related guides</h2><div class="grid">{posts.map((p) => <PostCard post={p} />)}</div></section>}
+    {posts.length > 0 && <section class="section"><div class="section-head"><h2>Related guides</h2>{allToolPosts.length > posts.length && <a href={url(`/blog/?q=${encodeURIComponent(d.name)}`)}>All {allToolPosts.length} guides →</a>}</div><div class="grid">{posts.map((p) => <PostCard post={p} />)}</div></section>}
   </article>
 </Base>
 <style>

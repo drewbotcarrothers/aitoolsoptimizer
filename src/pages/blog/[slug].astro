@@ -21,14 +21,46 @@ const showUpdated = updated !== published && modified > d.pubDate;
 const site = Astro.site!;
 const pageUrl = new URL(url(`/blog/${post.id}/`), site).href;
 const authorUrl = new URL(url('/author/andrew/'), site).href;
-const ld = {
-  '@context': 'https://schema.org', '@type': 'BlogPosting',
+const isNews = d.tags.includes('ai-news');
+const ld: any[] = [{
+  '@context': 'https://schema.org', '@type': isNews ? 'NewsArticle' : 'BlogPosting',
   headline: d.title, description: d.description, url: pageUrl, mainEntityOfPage: pageUrl,
   ...(image ? { image: new URL(url(image), site).href } : {}),
   datePublished: d.pubDate.toISOString(), dateModified: modified.toISOString(),
   author: { '@type': 'Person', name: SITE.author, url: authorUrl },
   publisher: { '@type': 'Organization', name: SITE.name, url: new URL(url('/'), site).href, logo: { '@type': 'ImageObject', url: new URL(url('/logo-mark.png'), site).href } },
-};
+}, {
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: isNews ? 'AI News' : 'Blog', item: new URL(url(isNews ? '/ai-news/' : '/blog/'), site).href },
+    ...(d.category && categories[d.category] ? [{ '@type': 'ListItem', position: 2, name: categories[d.category].name, item: new URL(url(`/tools/category/${d.category}/`), site).href }] : []),
+    { '@type': 'ListItem', position: d.category && categories[d.category] ? 3 : 2, name: d.title, item: pageUrl },
+  ],
+}];
+// Extract ## FAQ markdown sections into FAQPage JSON-LD (present across 1,000+ guides).
+const faqSection = (post.body ?? '').match(/^##\s+(?:FAQ|Frequently asked questions)\s*$([\s\S]*?)(?=^##\s+|(?![\s\S]))/im)?.[1] ?? '';
+if (faqSection) {
+  const faqItems: { q: string; a: string }[] = [];
+  const qRegex = /^###\s+(.+?)\s*$([\s\S]*?)(?=^###\s+|^##\s+|(?![\s\S]))/gm;
+  let match: RegExpExecArray | null;
+  while ((match = qRegex.exec(faqSection)) !== null) {
+    const q = match[1].replace(/\*\*|`/g, '').trim();
+    const a = match[2]
+      .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+      .replace(/\{\{price:[^}]+\}\}/g, '')
+      .replace(/[*_`>#]/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+    if (q && a) faqItems.push({ q, a });
+  }
+  if (faqItems.length > 0) {
+    ld.push({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: faqItems.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+    });
+  }
+}
 // VideoObject JSON-LD for each YouTube video embedded in this post (metadata from the channel, src/data/youtube-videos.json).
 const videoIds = [...new Set([...(post.body ?? '').matchAll(/youtube(?:-nocookie)?\.com\/embed\/([A-Za-z0-9_-]{11})/g)].map((m) => m[1]))];
 const videoLd = videoIds.flatMap((id) => {
@@ -44,7 +76,7 @@ const videoLd = videoIds.flatMap((id) => {
   }];
 });
 ---
-<Base title={d.title} description={d.description} image={image}>
+<Base title={d.title} description={d.description} image={image} ogType="article">
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   {videoLd.map((v) => <script slot="head" type="application/ld+json" set:html={JSON.stringify(v)} />)}
   <article class="container section">

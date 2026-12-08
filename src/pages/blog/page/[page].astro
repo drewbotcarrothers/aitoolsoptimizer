@@ -1,0 +1,55 @@
+---
+import Base from '../../../layouts/Base.astro';
+import BlogBrowser from '../../../components/BlogBrowser.astro';
+import { getCollection } from 'astro:content';
+import { url } from '../../../data/url';
+
+export async function getStaticPaths() {
+  const PAGE_SIZE = 24;
+  const allPosts = (await getCollection('blog', (p) => !p.data.draft)).sort(
+    (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+  );
+  const totalPages = Math.max(1, Math.ceil(allPosts.length / PAGE_SIZE));
+  const categoryCounts: Record<string, number> = {};
+  let newsCount = 0;
+  for (const p of allPosts) {
+    if (p.data.tags.includes('ai-news')) newsCount++;
+    else if (p.data.category) categoryCounts[p.data.category] = (categoryCounts[p.data.category] ?? 0) + 1;
+  }
+  const paths = [];
+  for (let page = 2; page <= totalPages; page++) {
+    const start = (page - 1) * PAGE_SIZE;
+    paths.push({
+      params: { page: String(page) },
+      props: {
+        posts: allPosts.slice(start, start + PAGE_SIZE),
+        currentPage: page,
+        totalPages,
+        totalPosts: allPosts.length,
+        categoryCounts,
+        newsCount,
+      },
+    });
+  }
+  return paths;
+}
+
+const { posts, currentPage, totalPages, totalPosts, categoryCounts, newsCount } = Astro.props;
+const prevHref = new URL(url(currentPage === 2 ? '/blog/' : `/blog/page/${currentPage - 1}/`), Astro.site).href;
+const nextHref = currentPage < totalPages ? new URL(url(`/blog/page/${currentPage + 1}/`), Astro.site).href : null;
+---
+<Base
+  title={`Blog — Page ${currentPage}`}
+  description={`AI guides, comparisons and tutorials — page ${currentPage} of ${totalPages}.`}
+>
+  <link slot="head" rel="prev" href={prevHref} />
+  {nextHref && <link slot="head" rel="next" href={nextHref} />}
+  <BlogBrowser
+    posts={posts}
+    currentPage={currentPage}
+    totalPages={totalPages}
+    totalPosts={totalPosts}
+    categoryCounts={categoryCounts}
+    newsCount={newsCount}
+  />
+</Base>

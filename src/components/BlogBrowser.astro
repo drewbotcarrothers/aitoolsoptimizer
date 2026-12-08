@@ -1,0 +1,220 @@
+---
+import PostCard from './PostCard.astro';
+import { categories } from '../data/categories';
+import { url } from '../data/url';
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  posts: CollectionEntry<'blog'>[];
+  currentPage: number;
+  totalPages: number;
+  totalPosts: number;
+  categoryCounts: Record<string, number>;
+  newsCount: number;
+}
+
+const { posts, currentPage, totalPages, totalPosts, categoryCounts, newsCount } = Astro.props;
+const pageHref = (n: number) => url(n <= 1 ? '/blog/' : `/blog/page/${n}/`);
+const pagesToShow = [...new Set([1, currentPage - 1, currentPage, currentPage + 1, totalPages])]
+  .filter((n) => n >= 1 && n <= totalPages)
+  .sort((a, b) => a - b);
+const searchIndexUrl = url('/blog/search-index.json');
+---
+<section class="container section">
+  <span class="pill">// blog</span>
+  <h1>Guides &amp; <span class="grad">tutorials</span></h1>
+  <p class="muted">Learn AI step by step — from your first prompt to choosing tools and building workflows.</p>
+
+  <div class="filters">
+    <input id="blog-q" type="search" placeholder={`Search ${totalPosts} guides, comparisons & AI news…`} aria-label="Search blog posts" />
+    <div class="chips" id="blog-chips">
+      <button class="chip active" type="button" data-cat="all">All ({totalPosts})</button>
+      {newsCount > 0 && <button class="chip" type="button" data-cat="ai-news">📰 AI News ({newsCount})</button>}
+      {Object.entries(categories)
+        .filter(([slug]) => (categoryCounts[slug] ?? 0) > 0)
+        .map(([slug, c]) => (
+          <button class="chip" type="button" data-cat={slug}>{c.icon} {c.name} ({categoryCounts[slug]})</button>
+        ))}
+    </div>
+  </div>
+
+  <p class="muted small" id="blog-status">Page {currentPage} of {totalPages} · {totalPosts} posts</p>
+
+  <div class="grid" id="blog-grid">
+    {posts.map((p) => <PostCard post={p} />)}
+  </div>
+  <div class="grid" id="blog-search-grid" hidden></div>
+  <p id="blog-empty" class="muted" hidden>No guides match your search.</p>
+  <div class="load-more-wrap" id="blog-more-wrap" hidden>
+    <button type="button" class="btn ghost" id="blog-more-btn">Load more guides</button>
+  </div>
+
+  {totalPages > 1 && (
+    <nav class="pager" id="blog-pager" aria-label="Blog pagination">
+      {currentPage > 1
+        ? <a class="chip" href={pageHref(currentPage - 1)} rel="prev">← Previous</a>
+        : <span class="chip disabled" aria-disabled="true">← Previous</span>}
+      <div class="page-nums">
+        {pagesToShow.map((n, idx) => (
+          <>
+            {idx > 0 && n - pagesToShow[idx - 1] > 1 && <span class="ellipsis">…</span>}
+            {n === currentPage
+              ? <span class="chip active" aria-current="page">{n}</span>
+              : <a class="chip" href={pageHref(n)}>{n}</a>}
+          </>
+        ))}
+      </div>
+      {currentPage < totalPages
+        ? <a class="chip" href={pageHref(currentPage + 1)} rel="next">Next →</a>
+        : <span class="chip disabled" aria-disabled="true">Next →</span>}
+    </nav>
+  )}
+</section>
+
+<script define:vars={{ searchIndexUrl, currentPage, totalPages, totalPosts }}>
+  const PAGE_SIZE = 24;
+  const q = document.getElementById('blog-q');
+  const chips = [...document.querySelectorAll('#blog-chips .chip')];
+  const staticGrid = document.getElementById('blog-grid');
+  const searchGrid = document.getElementById('blog-search-grid');
+  const pager = document.getElementById('blog-pager');
+  const statusEl = document.getElementById('blog-status');
+  const emptyEl = document.getElementById('blog-empty');
+  const moreWrap = document.getElementById('blog-more-wrap');
+  const moreBtn = document.getElementById('blog-more-btn');
+
+  let indexPromise = null;
+  let activeCat = 'all';
+  let filtered = [];
+  let rendered = 0;
+
+  function loadIndex() {
+    if (!indexPromise) {
+      indexPromise = fetch(searchIndexUrl).then((r) => r.json());
+    }
+    return indexPromise;
+  }
+
+  function makeCard(item) {
+    const a = document.createElement('a');
+    a.className = 'card post-card';
+    a.href = item.href;
+    if (item.img) {
+      const img = document.createElement('img');
+      img.className = 'thumb';
+      img.src = item.img;
+      img.alt = '';
+      img.width = 1280;
+      img.height = 720;
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      a.appendChild(img);
+    } else {
+      const ph = document.createElement('div');
+      ph.className = 'thumb placeholder';
+      const sp = document.createElement('span');
+      sp.textContent = item.t.split(' ').slice(0, 2).join(' ');
+      ph.appendChild(sp);
+      a.appendChild(ph);
+    }
+    const dt = document.createElement('span');
+    dt.className = 'muted date';
+    dt.textContent = item.dt;
+    a.appendChild(dt);
+    const h3 = document.createElement('h3');
+    h3.textContent = item.t;
+    a.appendChild(h3);
+    const p = document.createElement('p');
+    p.className = 'muted';
+    p.textContent = item.d;
+    a.appendChild(p);
+    return a;
+  }
+
+  function renderNextBatch() {
+    const slice = filtered.slice(rendered, rendered + PAGE_SIZE);
+    const frag = document.createDocumentFragment();
+    for (const item of slice) frag.appendChild(makeCard(item));
+    searchGrid.appendChild(frag);
+    rendered += slice.length;
+    moreWrap.hidden = rendered >= filtered.length;
+    statusEl.textContent = `Showing ${rendered} of ${filtered.length} matching posts`;
+  }
+
+  async function apply(syncUrl = false) {
+    const term = q.value.trim().toLowerCase();
+    chips.forEach((c) => c.classList.toggle('active', c.dataset.cat === activeCat));
+
+    if (syncUrl) {
+      const next = new URLSearchParams();
+      if (term) next.set('q', q.value.trim());
+      if (activeCat !== 'all') next.set('cat', activeCat);
+      const qs = next.toString();
+      history.replaceState(null, '', qs ? `${location.pathname}?${qs}` : location.pathname);
+    }
+
+    if (!term && activeCat === 'all') {
+      staticGrid.hidden = false;
+      searchGrid.hidden = true;
+      searchGrid.innerHTML = '';
+      if (pager) pager.hidden = false;
+      emptyEl.hidden = true;
+      moreWrap.hidden = true;
+      statusEl.textContent = `Page ${currentPage} of ${totalPages} · ${totalPosts} posts`;
+      return;
+    }
+
+    statusEl.textContent = 'Searching…';
+    const items = await loadIndex();
+    filtered = items.filter((item) => {
+      const okCat = activeCat === 'all' || item.c === activeCat;
+      const okTerm = !term || item.t.toLowerCase().includes(term) || item.d.toLowerCase().includes(term) || item.id.includes(term);
+      return okCat && okTerm;
+    });
+
+    staticGrid.hidden = true;
+    if (pager) pager.hidden = true;
+    searchGrid.innerHTML = '';
+    rendered = 0;
+
+    if (filtered.length === 0) {
+      searchGrid.hidden = true;
+      emptyEl.hidden = false;
+      moreWrap.hidden = true;
+      statusEl.textContent = '0 matching posts';
+      return;
+    }
+
+    emptyEl.hidden = true;
+    searchGrid.hidden = false;
+    renderNextBatch();
+  }
+
+  q.addEventListener('input', () => apply(true));
+  chips.forEach((c) => c.addEventListener('click', () => { activeCat = c.dataset.cat; apply(true); }));
+  moreBtn.addEventListener('click', renderNextBatch);
+
+  const params = new URLSearchParams(location.search);
+  if (params.get('q')) q.value = params.get('q');
+  if (params.get('cat')) activeCat = params.get('cat');
+  if (q.value.trim() || activeCat !== 'all') apply(false);
+</script>
+
+<style>
+  .filters { margin: 1.5rem 0; display: grid; gap: 1rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .chip { background: var(--color-surface); border: 1px solid var(--color-border); color: var(--color-muted); border-radius: 999px; padding: .4rem .9rem; cursor: pointer; font: inherit; font-size: .85rem; text-decoration: none; display: inline-flex; align-items: center; }
+  .chip:hover { color: var(--color-text); text-shadow: none; }
+  .chip.active { border-color: var(--color-cyan); color: var(--color-cyan); box-shadow: var(--glow-cyan); }
+  .chip.disabled { opacity: .4; cursor: default; }
+  .small { font-size: .85rem; margin: 0 0 1.25rem; }
+  .pager { margin-top: 2.5rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+  .page-nums { display: flex; align-items: center; gap: .4rem; flex-wrap: wrap; }
+  .ellipsis { color: var(--color-muted); padding: 0 .25rem; }
+  .load-more-wrap { margin-top: 2rem; text-align: center; }
+  #blog-search-grid :global(.thumb) { height: 130px; width: 100%; border-radius: 10px; margin-bottom: .9rem; border: 1px solid var(--color-border); background: var(--color-surface); }
+  #blog-search-grid :global(img.thumb) { display: block; object-fit: cover; object-position: center; }
+  #blog-search-grid :global(.thumb.placeholder) { display: grid; place-items: center; background: radial-gradient(circle at 30% 30%, rgba(0,229,255,.35), transparent 60%), radial-gradient(circle at 70% 70%, rgba(139,92,246,.45), transparent 60%), var(--color-surface); font-family: var(--font-display); color: rgba(230,236,255,.85); text-align: center; padding: 1rem; }
+  #blog-search-grid :global(h3) { margin: .4rem 0; font-size: 1.1rem; }
+  #blog-search-grid :global(.date) { font-size: .8rem; margin-right: .5rem; }
+</style>

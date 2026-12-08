@@ -29,43 +29,51 @@ const faqs = [
   ['How often is this list updated?', `Andrew re-checks each model against the official lab announcements and docs regularly. This page was last updated on ${updated}. A dash means a figure could not be verified from an official source.`],
 ];
 
+const modelsPageUrl = new URL(url('/models/'), Astro.site).href;
 const jsonLd = [
   {
     '@context': 'https://schema.org', '@type': 'ItemList', name: 'Latest frontier AI models', dateModified: data.lastUpdated,
     itemListElement: models.map((m, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'SoftwareApplication', name: m.model, applicationCategory: 'AI model', creator: { '@type': 'Organization', name: m.lab }, ...(m.released ? { datePublished: m.released } : {}), url: m.source } })),
   },
+  {
+    '@context': 'https://schema.org', '@type': 'Dataset', name: 'Frontier AI Models Pricing & Specs Comparison',
+    description: `Release dates, context windows, open-weight status and API token prices for ${models.length} frontier AI models across ${labs.length} labs.`,
+    url: modelsPageUrl, dateModified: data.lastUpdated,
+    creator: { '@type': 'Organization', name: 'AI Tools Optimizer', url: new URL(url('/'), Astro.site).href },
+  },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
 ];
 ---
 <Base title="Latest Frontier AI Models Compared (2026)" description={`Compare the latest frontier AI models from OpenAI, Anthropic, Google, xAI, Meta, Mistral, DeepSeek, Qwen and more: release dates, context windows, open weights and API prices in USD. Updated ${updated}.`}>
-  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <section class="container section">
     <span class="pill">// models</span>
     <h1>Frontier AI <span class="grad">Models</span></h1>
     <p class="lead muted">The newest flagship models from the major AI labs, side by side: when they launched, what they accept, how much they remember, whether the weights are open, and what the API costs. Every figure links to the lab's official page.</p>
-    <p class="meta"><span class="pill">Last updated {updated}</span> <span class="pill">{models.length} models · {labs.length} labs</span> <span class="pill">Prices: USD per 1M tokens (input / output)</span></p>
+    <p class="meta"><span class="pill">Last updated {updated}</span> <span class="pill"><span id="mcount">{models.length}</span> / {models.length} models · {labs.length} labs</span> <span class="pill">Prices: USD per 1M tokens (input / output)</span></p>
 
     <div class="filters">
       <input id="mq" type="search" placeholder="Search models, labs, use cases…" aria-label="Search models" />
       <div class="chips">
-        <button class="chip active" data-lab="all">All labs</button>
-        {labs.map((l) => <button class="chip" data-lab={slug(l)}>{l}</button>)}
-        <button class="chip" data-lab="open">Open weights only</button>
+        <button class="chip active" type="button" data-lab="all">All labs</button>
+        {labs.map((l) => <button class="chip" type="button" data-lab={slug(l)}>{l}</button>)}
+        <button class="chip toggle" type="button" id="open-toggle" aria-pressed="false">Open weights only</button>
       </div>
     </div>
 
+    <p class="scroll-hint muted small" aria-hidden="true">← Scroll table horizontally to see context window, weights &amp; API pricing →</p>
     <div class="table-wrap">
       <table id="models-table">
         <thead><tr>
-          <th data-sort="lab">Lab</th><th data-sort="model">Model</th><th data-sort="date">Released</th><th>Type</th><th>Modalities</th>
+          <th data-sort="model" class="sticky-col">Model</th><th data-sort="lab">Lab</th><th data-sort="date">Released</th><th>Type</th><th>Modalities</th>
           <th data-sort="ctx">Context</th><th data-sort="open">Weights</th><th data-sort="price">API price</th><th>Best for</th><th>Links</th>
         </tr></thead>
         <tbody>
           {models.map((m) => (
             <tr data-lab={slug(m.lab)} data-open={m.openWeights ? '1' : '0'} data-date={m.released ?? ''} data-ctx={ctxNum(m.context)} data-price={m.priceIn ?? 9999} data-model={m.model.toLowerCase()}
                 data-search={`${m.lab} ${m.model} ${m.type} ${m.bestFor} ${m.where}`.toLowerCase()}>
+              <td class="sticky-col"><strong>{m.model}</strong>{m.apiId && <code class="id">{m.apiId}</code>}</td>
               <td class="lab">{m.lab}</td>
-              <td><strong>{m.model}</strong>{m.apiId && <code class="id">{m.apiId}</code>}</td>
               <td class="nowrap">{fmtDate(m.released)}</td>
               <td>{m.type}</td>
               <td>{m.modalities ?? dash}</td>
@@ -117,18 +125,28 @@ const jsonLd = [
   const tbody = document.querySelector('#models-table tbody')!;
   const mq = document.getElementById('mq') as HTMLInputElement;
   const chips = [...document.querySelectorAll<HTMLButtonElement>('.chip[data-lab]')];
+  const openToggle = document.getElementById('open-toggle') as HTMLButtonElement;
+  const mcount = document.getElementById('mcount')!;
   let lab = 'all';
+  let openOnly = false;
   function apply() {
     const term = mq.value.trim().toLowerCase(); let shown = 0;
     rows.forEach((r) => {
-      const okLab = lab === 'all' || (lab === 'open' ? r.dataset.open === '1' : r.dataset.lab === lab);
-      const ok = okLab && (!term || r.dataset.search!.includes(term)); r.hidden = !ok; if (ok) shown++;
+      const okLab = lab === 'all' || r.dataset.lab === lab;
+      const okOpen = !openOnly || r.dataset.open === '1';
+      const ok = okLab && okOpen && (!term || r.dataset.search!.includes(term));
+      r.hidden = !ok;
+      if (ok) shown++;
     });
     chips.forEach((c) => c.classList.toggle('active', c.dataset.lab === lab));
+    openToggle.classList.toggle('active', openOnly);
+    openToggle.setAttribute('aria-pressed', String(openOnly));
+    mcount.textContent = String(shown);
     document.getElementById('mempty')!.hidden = shown > 0;
   }
   mq.addEventListener('input', apply);
   chips.forEach((c) => c.addEventListener('click', () => { lab = c.dataset.lab!; apply(); }));
+  openToggle.addEventListener('click', () => { openOnly = !openOnly; apply(); });
   let sortKey = '', dir = 1;
   document.querySelectorAll<HTMLTableCellElement>('th[data-sort]').forEach((th) => {
     th.tabIndex = 0;
@@ -170,15 +188,19 @@ const jsonLd = [
   .chips { display: flex; flex-wrap: wrap; gap: .5rem; }
   .chip { background: var(--color-surface); border: 1px solid var(--color-border); color: var(--color-muted); border-radius: 999px; padding: .4rem .9rem; cursor: pointer; font: inherit; font-size: .85rem; }
   .chip:hover { color: var(--color-text); } .chip.active { border-color: var(--color-cyan); color: var(--color-cyan); box-shadow: var(--glow-cyan); }
-  .table-wrap { overflow-x: auto; border: 1px solid var(--color-border); border-radius: var(--radius); background: linear-gradient(180deg, var(--color-surface-2), var(--color-surface)); }
-  table { width: 100%; border-collapse: collapse; font-size: .88rem; min-width: 1100px; }
+  .chip.toggle.active { border-color: var(--color-lime); color: var(--color-lime); box-shadow: 0 0 18px rgba(124,255,178,.28); }
+  .scroll-hint { display: none; margin: 0 0 .5rem; font-family: var(--font-mono); font-size: .75rem; color: var(--color-cyan); }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--color-border); border-radius: var(--radius); background: linear-gradient(180deg, var(--color-surface-2), var(--color-surface)); }
+  table { width: 100%; border-collapse: collapse; font-size: .88rem; min-width: 1080px; }
   th, td { padding: .75rem .8rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--color-border); }
-  th { font-family: var(--font-mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--color-muted); position: sticky; top: 0; background: var(--color-surface-2); white-space: nowrap; }
+  th { font-family: var(--font-mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--color-muted); position: sticky; top: 0; background: var(--color-surface-2); white-space: nowrap; z-index: 2; }
   th[data-sort] { cursor: pointer; } th[data-sort]::after { content: ' ⇅'; opacity: .5; }
   th[aria-sort] { color: var(--color-cyan); text-shadow: var(--glow-cyan); }
   tbody tr:hover { background: rgba(0,229,255,.05); }
+  .sticky-col { position: sticky; left: 0; background: var(--color-surface); z-index: 1; border-right: 1px solid var(--color-border); min-width: 150px; }
+  thead .sticky-col { background: var(--color-surface-2); z-index: 3; }
   .lab { color: var(--color-violet); font-weight: 600; white-space: nowrap; }
-  .id { display: block; font-family: var(--font-mono); font-size: .72rem; color: var(--color-muted); margin-top: .2rem; }
+  .id { display: block; font-family: var(--font-mono); font-size: .72rem; color: var(--color-muted); margin-top: .2rem; word-break: break-all; }
   .mono { font-family: var(--font-mono); } .nowrap { white-space: nowrap; }
   .note { display: block; font-size: .75rem; margin-top: .25rem; white-space: normal; max-width: 220px; }
   .links-cell a { display: block; white-space: nowrap; }
@@ -190,5 +212,10 @@ const jsonLd = [
   .embed-box textarea { font-family: var(--font-mono); font-size: .8rem; line-height: 1.45; margin-top: .4rem; resize: vertical; }
   .embed-box .btn { padding: .45rem .9rem; font-size: .85rem; }
   .faq { margin: .75rem 0; } .faq summary { cursor: pointer; font-weight: 600; } .faq p { margin: .75rem 0 0; color: var(--color-muted); }
-  [hidden] { display: none !important; }
+  @media (max-width: 960px) {
+    .scroll-hint { display: block; }
+    table { font-size: .82rem; min-width: 960px; }
+    th, td { padding: .6rem .65rem; }
+    .sticky-col { min-width: 135px; max-width: 155px; }
+  }
 </style>

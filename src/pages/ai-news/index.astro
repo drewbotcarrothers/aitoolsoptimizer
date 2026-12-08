@@ -3,28 +3,39 @@ import Base from '../../layouts/Base.astro';
 import { url } from '../../data/url';
 import { getAiNews } from '../../data/aiNews';
 const posts = await getAiNews();
-const fmt = (d: Date) => d.toLocaleDateString('en-US', { timeZone: 'America/New_York', weekday: 'short', year: 'numeric', month: 'short', day: 'numeric' });
+const fmt = (d: Date) => {
+  const isDateOnly = d.getUTCHours() === 0 && d.getUTCMinutes() === 0 && d.getUTCSeconds() === 0;
+  return d.toLocaleDateString('en-US', {
+    timeZone: isDateOnly ? 'UTC' : 'America/New_York',
+    weekday: 'short', year: 'numeric', month: 'short', day: 'numeric',
+  });
+};
 ---
 <Base noindex={posts.length === 0} title="AI News" description="Daily AI news roundups: the most important AI model, tool and industry updates, summarized every afternoon.">
-  <link slot="head" rel="alternate" type="application/rss+xml" title="AI Tools Optimizer: AI News" href={url('/ai-news/rss.xml')} />
   <section class="container section">
     <div class="post-col">
       <span class="pill">// ai news</span>
       <h1>Daily <span class="grad">AI news</span></h1>
-      <p class="muted">A daily roundup of the AI news that matters: new models, tool launches and industry moves, published every weekday afternoon (around 3 PM ET). <a href={url('/ai-news/rss.xml')}>RSS feed</a></p>
+      <p class="muted">A daily roundup of the AI news that matters: new models, tool launches and industry moves, published daily (around 3 PM ET). <a href={url('/ai-news/rss.xml')}>RSS feed</a></p>
       {posts.length > 0 ? (
-        <ol class="news-list">
-          {posts.map((p, i) => (
-            <li>
-              <a class={`card news-item${i === 0 ? ' latest' : ''}`} href={url(`/blog/${p.id}/`)}>
-                <div class="meta">{i === 0 && <span class="pill new">Latest</span>}<time datetime={p.data.pubDate.toISOString()}>{fmt(p.data.pubDate)}</time></div>
-                <h2>{p.data.title}</h2>
-                <p class="muted">{p.data.description}</p>
-                <span class="more">Read roundup →</span>
-              </a>
-            </li>
-          ))}
-        </ol>
+        <>
+          <div class="news-search">
+            <input id="news-q" type="search" placeholder="Search AI news roundups (e.g. OpenAI, Claude, Nvidia)…" aria-label="Search AI news roundups" />
+          </div>
+          <ol class="news-list" id="news-list">
+            {posts.map((p, i) => (
+              <li data-search={`${p.data.title} ${p.data.description}`.toLowerCase()}>
+                <a class={`card news-item${i === 0 ? ' latest' : ''}`} href={url(`/blog/${p.id}/`)}>
+                  <div class="meta">{i === 0 && <span class="pill new">Latest</span>}<time datetime={p.data.pubDate.toISOString()}>{fmt(p.data.pubDate)}</time></div>
+                  <h2>{p.data.title}</h2>
+                  <p class="muted">{p.data.description}</p>
+                  <span class="more">Read roundup →</span>
+                </a>
+              </li>
+            ))}
+          </ol>
+          <p id="news-empty" class="muted" hidden>No AI news roundups match your search.</p>
+        </>
       ) : (
         <div class="card empty">
           <div class="pulse" aria-hidden="true"></div>
@@ -35,12 +46,27 @@ const fmt = (d: Date) => d.toLocaleDateString('en-US', { timeZone: 'America/New_
     </div>
   </section>
 </Base>
+<script>
+  const input = document.getElementById('news-q') as HTMLInputElement | null;
+  const items = [...document.querySelectorAll<HTMLLIElement>('#news-list > li')];
+  const empty = document.getElementById('news-empty');
+  if (input && empty) {
+    input.addEventListener('input', () => {
+      const term = input.value.trim().toLowerCase();
+      let shown = 0;
+      items.forEach((li) => {
+        const ok = !term || (li.dataset.search || '').includes(term);
+        li.hidden = !ok;
+        if (ok) shown++;
+      });
+      empty.hidden = shown > 0;
+    });
+  }
+</script>
 <style>
-  /* .section's shorthand padding clears .container's side padding. Put it back, same as blog posts. */
-  section.section { padding-left: 1.25rem; padding-right: 1.25rem; }
-  /* Center the column in the wider container. Copy stays left-aligned, matching .post-col on blog posts. */
   .post-col { max-width: 760px; margin-inline: auto; text-align: left; }
-  .news-list { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: 1rem; }
+  .news-search { margin-top: 1.25rem; }
+  .news-list { list-style: none; padding: 0; margin: 1.25rem 0 0; display: grid; gap: 1rem; }
   .news-item { display: block; color: inherit; }
   .news-item h2 { font-size: 1.25rem; margin: .5rem 0 .4rem; }
   .news-item.latest { border-color: rgba(0,229,255,.45); box-shadow: var(--glow-cyan); }

@@ -39,9 +39,11 @@ h1 { font-size: clamp(2rem, 5vw, 3.4rem); margin: .2em 0; }
 .container { max-width: var(--maxw); margin: 0 auto; padding: 0 1.25rem; }
 .grad { background: var(--gradient-brand); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .muted { color: var(--color-muted); }
-.section { padding: 3.5rem 0; }
+.section { padding-block: 3.5rem; }
 .section-head { display: flex; justify-content: space-between; align-items: end; gap: 1rem; margin-bottom: 1.5rem; }
 .section-head h2 { margin: 0; }
+.section-head a { white-space: nowrap; flex: none; }
+[hidden] { display: none !important; }
 .grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
 .card {
   background: linear-gradient(180deg, var(--color-surface-2), var(--color-surface)); border: 1px solid var(--color-border);
