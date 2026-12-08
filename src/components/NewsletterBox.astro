@@ -1,0 +1,112 @@
+---
+import { url } from '../data/url';
+
+interface Props {
+  source?: string;
+  heading?: string;
+  accent?: string;
+  copy?: string;
+  compact?: boolean;
+}
+
+const {
+  source = 'website',
+  heading = 'Get the',
+  accent = 'AI Tools Weekly',
+  copy = 'One concise email a week: verified AI price drops, frontier model launches, and the tool stacks actually worth paying for. No spam.',
+  compact = false,
+} = Astro.props;
+const actionUrl = url('/subscribe.php');
+---
+<aside class={`card nl-box${compact ? ' compact' : ''}`} aria-label="Newsletter signup">
+  <div class="nl-copy">
+    <span class="pill">// free weekly digest</span>
+    <h2>{heading} <span class="grad">{accent}</span></h2>
+    <p class="muted">{copy}</p>
+  </div>
+  <form class="nl-form" action={actionUrl} method="post" data-nl-form>
+    <input type="email" name="email" placeholder="you@example.com" aria-label="Email address" autocomplete="email" required />
+    <input type="hidden" name="source" value={source} />
+    <input type="hidden" name="ts" value="" data-nl-ts />
+    <input type="text" name="website" value="" tabindex="-1" autocomplete="off" class="nl-hp" aria-hidden="true" />
+    <button class="btn" type="submit">Subscribe</button>
+    <p class="nl-msg small" role="status" aria-live="polite" hidden></p>
+  </form>
+</aside>
+
+<script is:inline>
+  if (!window.__aitoNlInit) {
+    window.__aitoNlInit = true;
+    const now = String(Date.now());
+    document.querySelectorAll('input[data-nl-ts]').forEach((el) => { el.value = now; });
+    document.addEventListener('submit', async (e) => {
+      const form = e.target instanceof HTMLFormElement ? e.target.closest('form[data-nl-form]') : null;
+      if (!form) return;
+      e.preventDefault();
+      const btn = form.querySelector('button[type="submit"]');
+      const msg = form.querySelector('.nl-msg');
+      const tsEl = form.querySelector('input[data-nl-ts]');
+      if (tsEl && !tsEl.value) tsEl.value = String(Date.now() - 3000);
+      const prevLabel = btn ? btn.textContent : 'Subscribe';
+      if (btn) { btn.disabled = true; btn.textContent = 'Subscribing…'; }
+      if (msg) { msg.hidden = true; msg.className = 'nl-msg small'; }
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          headers: { Accept: 'application/json', 'X-Requested-With': 'fetch' },
+          body: new FormData(form),
+        });
+        const data = await res.json().catch(() => ({ ok: false, message: 'Unexpected response. Please try again.' }));
+        if (msg) {
+          msg.textContent = data.message || (data.ok ? "You're subscribed!" : 'Could not subscribe right now.');
+          msg.classList.add(data.ok ? 'ok' : 'err');
+          msg.hidden = false;
+        }
+        if (data.ok) form.reset();
+      } catch {
+        if (msg) {
+          msg.textContent = 'Network error. Please try again in a moment.';
+          msg.classList.add('err');
+          msg.hidden = false;
+        }
+      } finally {
+        if (btn) { btn.disabled = false; btn.textContent = prevLabel; }
+      }
+    });
+  }
+</script>
+
+<style>
+  .nl-box {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 1.5rem;
+    align-items: center;
+    padding: 1.75rem;
+    border-color: rgba(0, 229, 255, .4);
+    box-shadow: var(--glow-cyan);
+    background: linear-gradient(135deg, rgba(0, 229, 255, .07), rgba(139, 92, 246, .09) 60%, rgba(255, 61, 206, .06)), var(--color-surface);
+  }
+  .nl-box.compact {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1.35rem;
+    margin: 2rem 0;
+  }
+  .nl-copy h2 { margin: .45rem 0 .35rem; font-size: 1.4rem; }
+  .nl-box.compact .nl-copy h2 { font-size: 1.2rem; }
+  .nl-copy p { margin: 0; font-size: .95rem; }
+  .nl-form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .6rem; align-items: start; }
+  .nl-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+  .nl-msg { grid-column: 1 / -1; margin: .35rem 0 0; font-size: .86rem; }
+  .nl-msg.ok { color: var(--color-lime); }
+  .nl-msg.err { color: var(--color-magenta); }
+  .nl-form button:disabled { opacity: .6; cursor: wait; }
+  @media (max-width: 820px) {
+    .nl-box { grid-template-columns: 1fr; padding: 1.35rem; }
+  }
+  @media (max-width: 520px) {
+    .nl-form { grid-template-columns: 1fr; }
+    .nl-form .btn { width: 100%; }
+  }
+</style>

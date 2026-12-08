@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import NewsletterBox from '../../components/NewsletterBox.astro';
 import data from '../../data/models.json';
 import { url } from '../../data/url';
 
@@ -177,6 +178,15 @@ const toolBaseUrl = url('/tools/');
       </table>
     </div>
     <p class="muted small" style="margin-top:.75rem;">List prices verified {updated} from official lab pricing pages (USD per 1M tokens). Batch discounts, long-context surcharges, reasoning-token multipliers, and regional pricing vary by provider. <a href={url('/models/')}>See full model specs →</a></p>
+
+    <div style="margin-top: 2.25rem;">
+      <NewsletterBox
+        source="llm-api-cost"
+        heading="Track"
+        accent="AI API Price Drops"
+        copy="OpenAI, Anthropic, and Google cut token prices every few weeks. Get one concise weekly email whenever frontier model pricing or limits change."
+      />
+    </div>
 
     <div class="prose" style="margin-top: 2.5rem;">
       <h2>Frequently asked questions</h2>

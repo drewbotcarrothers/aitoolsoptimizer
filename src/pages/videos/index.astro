@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import NewsletterBox from '../../components/NewsletterBox.astro';
 import youtubeVideos from '../../data/youtube-videos.json';
 import { SITE } from '../../data/categories';
 import { url } from '../../data/url';
@@ -120,6 +121,14 @@ const ld = {
       ))}
     </div>
     <p id="vempty" class="muted" hidden>No videos match your search.</p>
+    <div style="margin-top: 2.5rem;">
+      <NewsletterBox
+        source="videos"
+        heading="Never miss an"
+        accent="AI Breakdown"
+        copy="Get our top weekly AI videos, new model price math, and practical tool picks in one short email."
+      />
+    </div>
   </section>
 </Base>
 

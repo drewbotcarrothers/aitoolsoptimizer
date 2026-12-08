@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ToolCard from '../../components/ToolCard.astro';
+import NewsletterBox from '../../components/NewsletterBox.astro';
 import { getCollection, render } from 'astro:content';
 import { categories } from '../../data/categories';
 import { url } from '../../data/url';
@@ -90,6 +91,13 @@ const videoLd = videoIds.flatMap((id) => {
       {image && <img class="hero" src={url(image)} alt="" width="1280" height="720" decoding="async" fetchpriority="high" />}
       <div class="prose"><Content /></div>
       <p class="notice prose">Disclosure: this post may contain affiliate links. If you buy through them we may earn a commission at no extra cost to you.</p>
+      <NewsletterBox
+        source={isNews ? 'ai-news-post' : 'blog-post'}
+        compact={true}
+        heading="Get the"
+        accent="AI Tools Weekly"
+        copy="Verified AI price drops, frontier model updates, and practical tool guides — one short email a week. Unsubscribe anytime."
+      />
     </div>
     {tools.length > 0 && <section class="section"><h2>Tools mentioned in this post</h2><div class="grid">{tools.map((t) => <ToolCard tool={t} />)}</div></section>}
   </article>

@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import NewsletterBox from '../../components/NewsletterBox.astro';
 import { url } from '../../data/url';
 
 // Curated subscriptions using verified USD monthly rates from our tool directory pages.
@@ -164,7 +165,16 @@ const calcUrl = url('/calculators/llm-api-cost/');
       </aside>
     </div>
 
-    <div class="prose" style="margin-top: 3rem;">
+    <div style="margin-top: 2.5rem;">
+      <NewsletterBox
+        source="stack-optimizer"
+        heading="Keep your"
+        accent="AI Stack Lean"
+        copy="Get one weekly email when major AI subscriptions change plans, raise prices, or ship free alternatives worth switching to."
+      />
+    </div>
+
+    <div class="prose" style="margin-top: 2.5rem;">
       <h2>Frequently asked questions</h2>
       {faqs.map(([q, a]) => <details class="faq card"><summary>{q}</summary><p>{a}</p></details>)}
     </div>

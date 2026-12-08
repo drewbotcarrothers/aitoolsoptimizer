@@ -3,6 +3,7 @@ import { byPopularity } from '../data/popularity';
 import Base from '../layouts/Base.astro';
 import ToolCard from '../components/ToolCard.astro';
 import PostCard from '../components/PostCard.astro';
+import NewsletterBox from '../components/NewsletterBox.astro';
 import { getCollection } from 'astro:content';
 import { categories, SITE } from '../data/categories';
 import { url } from '../data/url';
@@ -107,6 +108,10 @@ const homeLd = [
     <div class="section-head"><h2>Latest guides</h2><a href={url('/blog/')}>All posts →</a></div>
     <div class="grid">{posts.slice(0, 3).map((p) => <PostCard post={p} />)}</div>
   </section>}
+
+  <section class="section container">
+    <NewsletterBox source="homepage" />
+  </section>
 
 </Base>
 <style>

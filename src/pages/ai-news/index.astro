@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import NewsletterBox from '../../components/NewsletterBox.astro';
 import { url } from '../../data/url';
 import { getAiNews } from '../../data/aiNews';
 const posts = await getAiNews();
@@ -17,6 +18,13 @@ const fmt = (d: Date) => {
       <span class="pill">// ai news</span>
       <h1>Daily <span class="grad">AI news</span></h1>
       <p class="muted">A daily roundup of the AI news that matters: new models, tool launches and industry moves, published daily (around 3 PM ET). <a href={url('/ai-news/rss.xml')}>RSS feed</a></p>
+      <NewsletterBox
+        source="ai-news"
+        compact={true}
+        heading="Get the weekly"
+        accent="AI News Digest"
+        copy="Skip the noise. Get the week's biggest model launches, price cuts, and tool updates in one 3-minute email."
+      />
       {posts.length > 0 ? (
         <>
           <div class="news-search">
