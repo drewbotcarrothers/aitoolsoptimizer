@@ -1,0 +1,220 @@
+<!DOCTYPE html><html lang="en" data-astro-cid-5hce7sga> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LLM API Cost Calculator (2026): Compare 25 Frontier AI Models | AI Tools Optimizer</title><meta name="description" content="Calculate and compare monthly and annual LLM API token costs across 25 frontier models from OpenAI, Anthropic, Google, DeepSeek, Mistral, and xAI. Updated Nov 23, 2026."><meta name="robots" content="index, follow, max-image-preview:large"><link rel="canonical" href="https://aitoolsoptimizer.com/calculators/llm-api-cost/"><meta property="og:url" content="https://aitoolsoptimizer.com/calculators/llm-api-cost/"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="application/rss+xml" title="AI Tools Optimizer — Blog" href="/rss.xml"><link rel="alternate" type="application/rss+xml" title="AI Tools Optimizer — AI News" href="/ai-news/rss.xml"><meta property="og:type" content="website"><meta property="og:site_name" content="AI Tools Optimizer"><meta property="og:title" content="LLM API Cost Calculator (2026): Compare 25 Frontier AI Models | AI Tools Optimizer"><meta property="og:description" content="Calculate and compare monthly and annual LLM API token costs across 25 frontier models from OpenAI, Anthropic, Google, DeepSeek, Mistral, and xAI. Updated Nov 23, 2026."><meta property="og:image" content="https://aitoolsoptimizer.com/og-image.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="LLM API Cost Calculator (2026): Compare 25 Frontier AI Models | AI Tools Optimizer"><meta name="twitter:description" content="Calculate and compare monthly and annual LLM API token costs across 25 frontier models from OpenAI, Anthropic, Google, DeepSeek, Mistral, and xAI. Updated Nov 23, 2026."><meta name="twitter:image" content="https://aitoolsoptimizer.com/og-image.png"><meta name="theme-color" content="#070A13"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Inter:wght@400;600&family=JetBrains+Mono&display=swap" rel="stylesheet"><script async src="https://www.googletagmanager.com/gtag/js?id=G-8QRK7THNC1"></script><script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-8QRK7THNC1');
+  </script><script async src="https://news.google.com/swg/js/v1/publisher.js"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7909541570116920" crossorigin="anonymous"></script><script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebApplication","name":"LLM API Cost Calculator","url":"https://aitoolsoptimizer.com/calculators/llm-api-cost/","applicationCategory":"DeveloperApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Estimate and compare monthly and annual API costs across 25 frontier AI models from OpenAI, Anthropic, Google, DeepSeek, Mistral, xAI, and more."},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Models","item":"https://aitoolsoptimizer.com/models/"},{"@type":"ListItem","position":2,"name":"LLM API Cost Calculator","item":"https://aitoolsoptimizer.com/calculators/llm-api-cost/"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is monthly LLM API cost calculated?","acceptedAnswer":{"@type":"Answer","text":"Monthly cost = (monthly requests × average input tokens / 1,000,000 × input price per 1M tokens) + (monthly requests × average output tokens / 1,000,000 × output price per 1M tokens). If you set a prompt-cache hit rate, cached input tokens are estimated at 90% off standard input rates (typical across OpenAI, Anthropic, and Google)."}},{"@type":"Question","name":"Why do output tokens cost so much more than input tokens?","acceptedAnswer":{"@type":"Answer","text":"Generating each output token requires a full autoregressive forward pass through the model, whereas input tokens are processed in parallel during prefill. Across frontier models, output tokens typically cost 3× to 5× more than input tokens."}},{"@type":"Question","name":"Where do the token prices in this calculator come from?","acceptedAnswer":{"@type":"Answer","text":"Every model price is pulled directly from our verified Frontier AI Models dataset (last updated Nov 23, 2026), which links to each lab's official API pricing page. Standard list rates in USD per 1M tokens are used; batch APIs, long-context tiers, and regional endpoints may differ."}},{"@type":"Question","name":"How much can I save by switching from a flagship to a budget or open-weight model?","acceptedAnswer":{"@type":"Answer","text":"Often 80% to 98%. For example, moving high-volume classification, extraction, or summarization workloads from a $8–$10/1M flagship to a $0.10–$0.25/1M Flash or open-weight model can save thousands of dollars per year with minimal quality loss on structured tasks."}}]}]</script><link rel="stylesheet" href="/_astro/about.C-ON7KrT.css">
+<style>.nl-box[data-astro-cid-cztuaoj5]{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:1.5rem;align-items:center;padding:1.75rem;border-color:#00e5ff66;box-shadow:var(--glow-cyan);background:linear-gradient(135deg,#00e5ff12,#8b5cf617 60%,#ff3dce0f),var(--color-surface)}.nl-box[data-astro-cid-cztuaoj5].compact{grid-template-columns:1fr;gap:1rem;padding:1.35rem;margin:2rem 0}.nl-copy[data-astro-cid-cztuaoj5] h2[data-astro-cid-cztuaoj5]{margin:.45rem 0 .35rem;font-size:1.4rem}.nl-box[data-astro-cid-cztuaoj5].compact .nl-copy[data-astro-cid-cztuaoj5] h2[data-astro-cid-cztuaoj5]{font-size:1.2rem}.nl-copy[data-astro-cid-cztuaoj5] p[data-astro-cid-cztuaoj5]{margin:0;font-size:.95rem}.nl-form[data-astro-cid-cztuaoj5]{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.6rem;align-items:start}.nl-hp[data-astro-cid-cztuaoj5]{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none}.nl-msg[data-astro-cid-cztuaoj5]{grid-column:1 / -1;margin:.35rem 0 0;font-size:.86rem}.nl-msg[data-astro-cid-cztuaoj5].ok{color:var(--color-lime)}.nl-msg[data-astro-cid-cztuaoj5].err{color:var(--color-magenta)}.nl-form[data-astro-cid-cztuaoj5] button[data-astro-cid-cztuaoj5]:disabled{opacity:.6;cursor:wait}@media(max-width:820px){.nl-box[data-astro-cid-cztuaoj5]{grid-template-columns:1fr;padding:1.35rem}}@media(max-width:520px){.nl-form[data-astro-cid-cztuaoj5]{grid-template-columns:1fr}.nl-form[data-astro-cid-cztuaoj5] .btn[data-astro-cid-cztuaoj5]{width:100%}}
+</style>
+<link rel="stylesheet" href="/_astro/llm-api-cost.D6XUGG1L.css"></head> <body data-astro-cid-5hce7sga> <header class="site-header" data-astro-cid-5hce7sga> <div class="container bar" data-astro-cid-5hce7sga> <a href="/" class="logo" data-astro-cid-5hce7sga><img class="mark" src="/logo-mark.png" alt="" width="32" height="32" data-astro-cid-5hce7sga> AI Tools <span class="grad" data-astro-cid-5hce7sga>Optimizer</span></a> <nav class="desktop-nav" data-astro-cid-5hce7sga><a href="/tools/" data-astro-cid-5hce7sga>Tools</a><a href="/models/" data-astro-cid-5hce7sga>Models</a><a href="/calculators/llm-api-cost/" data-astro-cid-5hce7sga>API Cost</a><a href="/tools/stack-optimizer/" data-astro-cid-5hce7sga>Stack Optimizer</a><a href="/videos/" data-astro-cid-5hce7sga>Videos</a><a href="/ai-news/" data-astro-cid-5hce7sga>AI News</a><a href="/blog/" data-astro-cid-5hce7sga>Blog</a><a href="/about/" data-astro-cid-5hce7sga>About</a></nav> <details class="mobile-nav" data-astro-cid-5hce7sga> <summary aria-label="Menu" data-astro-cid-5hce7sga>☰</summary> <nav data-astro-cid-5hce7sga><a href="/tools/" data-astro-cid-5hce7sga>Tools</a><a href="/models/" data-astro-cid-5hce7sga>Models</a><a href="/calculators/llm-api-cost/" data-astro-cid-5hce7sga>API Cost</a><a href="/tools/stack-optimizer/" data-astro-cid-5hce7sga>Stack Optimizer</a><a href="/videos/" data-astro-cid-5hce7sga>Videos</a><a href="/ai-news/" data-astro-cid-5hce7sga>AI News</a><a href="/blog/" data-astro-cid-5hce7sga>Blog</a><a href="/about/" data-astro-cid-5hce7sga>About</a></nav> </details> </div> </header> <main data-astro-cid-5hce7sga>  <section class="container section" data-astro-cid-morxtgxl> <nav class="crumbs" aria-label="Breadcrumb" data-astro-cid-morxtgxl><a href="/models/" data-astro-cid-morxtgxl>Models</a> › <span data-astro-cid-morxtgxl>LLM API Cost Calculator</span></nav> <span class="pill" data-astro-cid-morxtgxl>// calculator</span> <h1 data-astro-cid-morxtgxl>LLM API <span class="grad" data-astro-cid-morxtgxl>Cost Calculator</span></h1> <p class="lead muted" data-astro-cid-morxtgxl>Estimate your monthly and annual API bill across 25 priced frontier models, see how much you save by switching models, and share exact workload scenarios. Uses live prices from our <a href="/models/" data-astro-cid-morxtgxl>Frontier Models table</a> (updated Nov 23, 2026).</p> <div class="presets" aria-label="Workload presets" data-astro-cid-morxtgxl> <span class="preset-label" data-astro-cid-morxtgxl>Presets:</span> <button type="button" class="chip active" data-preset="support" data-astro-cid-morxtgxl>💬 Support Bot (10K reqs)</button> <button type="button" class="chip" data-preset="rag" data-astro-cid-morxtgxl>📚 RAG Q&amp;A (25K reqs)</button> <button type="button" class="chip" data-preset="coding" data-astro-cid-morxtgxl>💻 Coding Agent (50K reqs)</button> <button type="button" class="chip" data-preset="content" data-astro-cid-morxtgxl>✍️ Content Pipeline (2K reqs)</button> <button type="button" class="chip" data-preset="classify" data-astro-cid-morxtgxl>⚡ High-Vol Classifier (250K reqs)</button> </div> <div class="calc-grid" data-astro-cid-morxtgxl> <div class="card controls" data-astro-cid-morxtgxl> <h2 data-astro-cid-morxtgxl>Workload inputs</h2> <div class="field" data-astro-cid-morxtgxl> <label for="in-reqs" data-astro-cid-morxtgxl>Requests per month</label> <input id="in-reqs" type="number" min="1" step="100" value="10000" data-astro-cid-morxtgxl> </div> <div class="two-col" data-astro-cid-morxtgxl> <div class="field" data-astro-cid-morxtgxl> <label for="in-prompt" data-astro-cid-morxtgxl>Avg input tokens / request</label> <input id="in-prompt" type="number" min="1" step="50" value="1200" data-astro-cid-morxtgxl> <small class="muted" data-astro-cid-morxtgxl>~900 words ≈ 1,200 tokens</small> </div> <div class="field" data-astro-cid-morxtgxl> <label for="in-output" data-astro-cid-morxtgxl>Avg output tokens / request</label> <input id="in-output" type="number" min="1" step="50" value="350" data-astro-cid-morxtgxl> <small class="muted" data-astro-cid-morxtgxl>~260 words ≈ 350 tokens</small> </div> </div> <div class="field" data-astro-cid-morxtgxl> <div class="label-row" data-astro-cid-morxtgxl> <label for="in-cache" data-astro-cid-morxtgxl>Prompt cache hit rate (est. 90% input discount)</label> <span class="mono cyan" id="cache-val" data-astro-cid-morxtgxl>0%</span> </div> <input id="in-cache" type="range" min="0" max="90" step="5" value="0" data-astro-cid-morxtgxl> </div> <div class="two-col" data-astro-cid-morxtgxl> <div class="field" data-astro-cid-morxtgxl> <label for="in-baseline" data-astro-cid-morxtgxl>Compare savings against</label> <select id="in-baseline" data-astro-cid-morxtgxl> <option value="Claude Fable 5.1" data-astro-cid-morxtgxl>Claude Fable 5.1 (Anthropic) — $10/$50</option><option value="GPT-6 Astra" data-astro-cid-morxtgxl>GPT-6 Astra (OpenAI) — $10/$50</option><option value="Claude Fable 5.2" data-astro-cid-morxtgxl>Claude Fable 5.2 (Anthropic) — $8/$40</option><option value="GPT-6.2 Astra" data-astro-cid-morxtgxl>GPT-6.2 Astra (OpenAI) — $8/$40</option><option value="Muse Wonder 1.0" data-astro-cid-morxtgxl>Muse Wonder 1.0 (Meta) — $4/$20</option><option value="Gemini 4 Argon" data-astro-cid-morxtgxl>Gemini 4 Argon (Google DeepMind) — $4/$20</option><option value="Gemini 4 Carbon" data-astro-cid-morxtgxl>Gemini 4 Carbon (Google DeepMind) — $4/$20</option><option value="Claude Opus 5.5" selected data-astro-cid-morxtgxl>Claude Opus 5.5 (Anthropic) — $4/$20</option><option value="Gemini 4 Neon" data-astro-cid-morxtgxl>Gemini 4 Neon (Google DeepMind) — $3/$15</option><option value="Kimi K3.1 Pro" data-astro-cid-morxtgxl>Kimi K3.1 Pro (Moonshot AI) — $2/$10</option><option value="GPT-6.1 Sol" data-astro-cid-morxtgxl>GPT-6.1 Sol (OpenAI) — $2/$10</option><option value="GPT-6.2 Sol" data-astro-cid-morxtgxl>GPT-6.2 Sol (OpenAI) — $2/$10</option><option value="Gemini 4 Hydrogen" data-astro-cid-morxtgxl>Gemini 4 Hydrogen (Google DeepMind) — $1.5/$7.5</option><option value="Qwen3.8-Max" data-astro-cid-morxtgxl>Qwen3.8-Max (Alibaba Qwen) — $2/$6</option><option value="Grok 4.7" data-astro-cid-morxtgxl>Grok 4.7 (xAI) — $2/$6</option><option value="Qwen4-Max" data-astro-cid-morxtgxl>Qwen4-Max (Alibaba Qwen) — $1.5/$4.5</option><option value="GPT-6.1 Terra" data-astro-cid-morxtgxl>GPT-6.1 Terra (OpenAI) — $1/$5</option><option value="Gemini 3.8 Flash" data-astro-cid-morxtgxl>Gemini 3.8 Flash (Google DeepMind) — $0.75/$3.75</option><option value="Nova 2 Lite" data-astro-cid-morxtgxl>Nova 2 Lite (Amazon) — $0.3/$2.5</option><option value="Mistral Large 4" data-astro-cid-morxtgxl>Mistral Large 4 (Mistral AI) — $0.7/$2.1</option><option value="DeepSeek-V4.1-Flash-1017" data-astro-cid-morxtgxl>DeepSeek-V4.1-Flash-1017 (DeepSeek) — $0.3/$1.2</option><option value="MAI-Code-1.1-Flash" data-astro-cid-morxtgxl>MAI-Code-1.1-Flash (Microsoft) — $0.2/$1.2</option><option value="GLM-5.3-Flash" data-astro-cid-morxtgxl>GLM-5.3-Flash (Zhipu (Z.ai)) — $0.15/$0.5</option><option value="Muse Ember 1.0" data-astro-cid-morxtgxl>Muse Ember 1.0 (Meta) — $0.1/$0.5</option><option value="GPT-6 Luna" data-astro-cid-morxtgxl>GPT-6 Luna (OpenAI) — $0.1/$0.5</option> </select> </div> <div class="field" data-astro-cid-morxtgxl> <label for="in-lab" data-astro-cid-morxtgxl>Filter by lab</label> <select id="in-lab" data-astro-cid-morxtgxl> <option value="all" data-astro-cid-morxtgxl>All labs (12)</option> <option value="OpenAI" data-astro-cid-morxtgxl>OpenAI</option><option value="Meta" data-astro-cid-morxtgxl>Meta</option><option value="Zhipu (Z.ai)" data-astro-cid-morxtgxl>Zhipu (Z.ai)</option><option value="Microsoft" data-astro-cid-morxtgxl>Microsoft</option><option value="DeepSeek" data-astro-cid-morxtgxl>DeepSeek</option><option value="Mistral AI" data-astro-cid-morxtgxl>Mistral AI</option><option value="Amazon" data-astro-cid-morxtgxl>Amazon</option><option value="Google DeepMind" data-astro-cid-morxtgxl>Google DeepMind</option><option value="Alibaba Qwen" data-astro-cid-morxtgxl>Alibaba Qwen</option><option value="xAI" data-astro-cid-morxtgxl>xAI</option><option value="Moonshot AI" data-astro-cid-morxtgxl>Moonshot AI</option><option value="Anthropic" data-astro-cid-morxtgxl>Anthropic</option> </select> </div> </div> <div class="actions-row" data-astro-cid-morxtgxl> <label class="toggle-check" data-astro-cid-morxtgxl><input id="in-open" type="checkbox" data-astro-cid-morxtgxl> Open-weight models only</label> <button type="button" class="btn ghost small-btn" id="share-btn" data-astro-cid-morxtgxl>Copy shareable link</button> </div> <p class="muted small mono" id="token-summary" data-astro-cid-morxtgxl></p> </div> <div class="kpis" data-astro-cid-morxtgxl> <div class="card kpi" data-astro-cid-morxtgxl> <span class="kpi-label" data-astro-cid-morxtgxl>Your baseline model</span> <strong class="kpi-val" id="kpi-base-cost" data-astro-cid-morxtgxl>$0</strong> <span class="muted small" id="kpi-base-sub" data-astro-cid-morxtgxl>—</span> </div> <div class="card kpi accent" data-astro-cid-morxtgxl> <span class="kpi-label" data-astro-cid-morxtgxl>Cheapest matching model</span> <strong class="kpi-val grad" id="kpi-best-cost" data-astro-cid-morxtgxl>$0</strong> <span class="muted small" id="kpi-best-sub" data-astro-cid-morxtgxl>—</span> </div> <div class="card kpi savings" data-astro-cid-morxtgxl> <span class="kpi-label" data-astro-cid-morxtgxl>Max annual savings vs. baseline</span> <strong class="kpi-val lime" id="kpi-save-yr" data-astro-cid-morxtgxl>$0/yr</strong> <span class="muted small" id="kpi-save-sub" data-astro-cid-morxtgxl>—</span> </div> <div class="card kpi cta-card" data-astro-cid-morxtgxl> <span class="kpi-label" data-astro-cid-morxtgxl>Paying for consumer apps instead?</span> <p class="muted small" data-astro-cid-morxtgxl>Audit your ChatGPT, Claude, Cursor &amp; Copilot subscriptions in 60 seconds.</p> <a class="btn small-btn" href="/tools/stack-optimizer/" data-astro-cid-morxtgxl>Open AI Stack Optimizer →</a> </div> </div> </div> <div class="section-head" style="margin-top: 2.5rem;" data-astro-cid-morxtgxl> <h2 data-astro-cid-morxtgxl>Model cost breakdown</h2> <span class="muted small" data-astro-cid-morxtgxl>Sorted cheapest → most expensive</span> </div> <p class="scroll-hint muted small" aria-hidden="true" data-astro-cid-morxtgxl>← Scroll horizontally to compare annual cost &amp; savings →</p> <div class="table-wrap" data-astro-cid-morxtgxl> <table id="calc-table" data-astro-cid-morxtgxl> <thead data-astro-cid-morxtgxl> <tr data-astro-cid-morxtgxl> <th class="sticky-col" data-astro-cid-morxtgxl>Model</th> <th data-astro-cid-morxtgxl>Lab</th> <th data-astro-cid-morxtgxl>Weights</th> <th data-astro-cid-morxtgxl>List ($/1M in/out)</th> <th class="num" data-astro-cid-morxtgxl>Monthly cost</th> <th class="num" data-astro-cid-morxtgxl>Annual cost</th> <th class="num" data-astro-cid-morxtgxl>Per 1K reqs</th> <th class="num" data-astro-cid-morxtgxl>Vs. baseline</th> </tr> </thead> <tbody id="calc-tbody" data-astro-cid-morxtgxl></tbody> </table> </div> <p class="muted small" style="margin-top:.75rem;" data-astro-cid-morxtgxl>List prices verified Nov 23, 2026 from official lab pricing pages (USD per 1M tokens). Batch discounts, long-context surcharges, reasoning-token multipliers, and regional pricing vary by provider. <a href="/models/" data-astro-cid-morxtgxl>See full model specs →</a></p> <div style="margin-top: 2.25rem;" data-astro-cid-morxtgxl> <aside class="card nl-box" aria-label="Newsletter signup" data-astro-cid-cztuaoj5> <div class="nl-copy" data-astro-cid-cztuaoj5> <span class="pill" data-astro-cid-cztuaoj5>// free weekly digest</span> <h2 data-astro-cid-cztuaoj5>Track <span class="grad" data-astro-cid-cztuaoj5>AI API Price Drops</span></h2> <p class="muted" data-astro-cid-cztuaoj5>OpenAI, Anthropic, and Google cut token prices every few weeks. Get one concise weekly email whenever frontier model pricing or limits change.</p> </div> <form class="nl-form" action="/subscribe.php" method="post" data-nl-form data-astro-cid-cztuaoj5> <input type="email" name="email" placeholder="you@example.com" aria-label="Email address" autocomplete="email" required data-astro-cid-cztuaoj5> <input type="hidden" name="source" value="llm-api-cost" data-astro-cid-cztuaoj5> <input type="hidden" name="ts" value="" data-nl-ts data-astro-cid-cztuaoj5> <input type="text" name="website" value="" tabindex="-1" autocomplete="off" class="nl-hp" aria-hidden="true" data-astro-cid-cztuaoj5> <button class="btn" type="submit" data-astro-cid-cztuaoj5>Subscribe</button> <p class="nl-msg small" role="status" aria-live="polite" hidden data-astro-cid-cztuaoj5></p> </form> </aside> <script>
+  if (!window.__aitoNlInit) {
+    window.__aitoNlInit = true;
+    const now = String(Date.now());
+    document.querySelectorAll('input[data-nl-ts]').forEach((el) => { el.value = now; });
+    document.addEventListener('submit', async (e) => {
+      const form = e.target instanceof HTMLFormElement ? e.target.closest('form[data-nl-form]') : null;
+      if (!form) return;
+      e.preventDefault();
+      const btn = form.querySelector('button[type="submit"]');
+      const msg = form.querySelector('.nl-msg');
+      const tsEl = form.querySelector('input[data-nl-ts]');
+      if (tsEl && !tsEl.value) tsEl.value = String(Date.now() - 3000);
+      const prevLabel = btn ? btn.textContent : 'Subscribe';
+      if (btn) { btn.disabled = true; btn.textContent = 'Subscribing…'; }
+      if (msg) { msg.hidden = true; msg.className = 'nl-msg small'; }
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          headers: { Accept: 'application/json', 'X-Requested-With': 'fetch' },
+          body: new FormData(form),
+        });
+        const data = await res.json().catch(() => ({ ok: false, message: 'Unexpected response. Please try again.' }));
+        if (msg) {
+          msg.textContent = data.message || (data.ok ? "You're subscribed!" : 'Could not subscribe right now.');
+          msg.classList.add(data.ok ? 'ok' : 'err');
+          msg.hidden = false;
+        }
+        if (data.ok) form.reset();
+      } catch {
+        if (msg) {
+          msg.textContent = 'Network error. Please try again in a moment.';
+          msg.classList.add('err');
+          msg.hidden = false;
+        }
+      } finally {
+        if (btn) { btn.disabled = false; btn.textContent = prevLabel; }
+      }
+    });
+  }
+</script>  </div> <div class="prose" style="margin-top: 2.5rem;" data-astro-cid-morxtgxl> <h2 data-astro-cid-morxtgxl>Frequently asked questions</h2> <details class="faq card" data-astro-cid-morxtgxl><summary data-astro-cid-morxtgxl>How is monthly LLM API cost calculated?</summary><p data-astro-cid-morxtgxl>Monthly cost = (monthly requests × average input tokens / 1,000,000 × input price per 1M tokens) + (monthly requests × average output tokens / 1,000,000 × output price per 1M tokens). If you set a prompt-cache hit rate, cached input tokens are estimated at 90% off standard input rates (typical across OpenAI, Anthropic, and Google).</p></details><details class="faq card" data-astro-cid-morxtgxl><summary data-astro-cid-morxtgxl>Why do output tokens cost so much more than input tokens?</summary><p data-astro-cid-morxtgxl>Generating each output token requires a full autoregressive forward pass through the model, whereas input tokens are processed in parallel during prefill. Across frontier models, output tokens typically cost 3× to 5× more than input tokens.</p></details><details class="faq card" data-astro-cid-morxtgxl><summary data-astro-cid-morxtgxl>Where do the token prices in this calculator come from?</summary><p data-astro-cid-morxtgxl>Every model price is pulled directly from our verified Frontier AI Models dataset (last updated Nov 23, 2026), which links to each lab&#39;s official API pricing page. Standard list rates in USD per 1M tokens are used; batch APIs, long-context tiers, and regional endpoints may differ.</p></details><details class="faq card" data-astro-cid-morxtgxl><summary data-astro-cid-morxtgxl>How much can I save by switching from a flagship to a budget or open-weight model?</summary><p data-astro-cid-morxtgxl>Often 80% to 98%. For example, moving high-volume classification, extraction, or summarization workloads from a $8–$10/1M flagship to a $0.10–$0.25/1M Flash or open-weight model can save thousands of dollars per year with minimal quality loss on structured tasks.</p></details> </div> </section> </main> <footer class="site-footer" data-astro-cid-5hce7sga> <div class="container foot" data-astro-cid-5hce7sga> <div data-astro-cid-5hce7sga> <a href="/" class="logo" data-astro-cid-5hce7sga><img class="mark" src="/logo-mark.png" alt="" width="32" height="32" data-astro-cid-5hce7sga> AI Tools <span class="grad" data-astro-cid-5hce7sga>Optimizer</span></a> <p class="muted" data-astro-cid-5hce7sga>Learn AI. Pick the right tools. Work smarter.<br data-astro-cid-5hce7sga>Made by <a href="/author/andrew/" data-astro-cid-5hce7sga>Andrew</a>.<br data-astro-cid-5hce7sga><a href="mailto:contact@aitoolsoptimizer.com" data-astro-cid-5hce7sga>contact@aitoolsoptimizer.com</a><br data-astro-cid-5hce7sga><a href="https://www.youtube.com/@aitoolsoptimizer" rel="noopener noreferrer" target="_blank" data-astro-cid-5hce7sga>YouTube</a> · <a href="/rss.xml" data-astro-cid-5hce7sga>RSS</a></p> <div class="fav-wrap" data-astro-cid-5hce7sga><div google-add-preferred-source-btn data-theme="dark" data-lang="en" data-astro-cid-5hce7sga></div><noscript><a href="https://www.google.com/preferences/favorites?q=aitoolsoptimizer.com" rel="noopener" target="_blank" data-astro-cid-5hce7sga>Add to favorites</a></noscript></div> </div> <div class="links" data-astro-cid-5hce7sga> <a href="/tools/" data-astro-cid-5hce7sga>Tools</a><a href="/models/" data-astro-cid-5hce7sga>Models</a><a href="/calculators/llm-api-cost/" data-astro-cid-5hce7sga>API Calculator</a><a href="/tools/stack-optimizer/" data-astro-cid-5hce7sga>Stack Optimizer</a><a href="/finder/" data-astro-cid-5hce7sga>Tool Finder</a><a href="/price-tracker/" data-astro-cid-5hce7sga>Price Tracker</a><a href="/videos/" data-astro-cid-5hce7sga>Videos</a><a href="/ai-news/" data-astro-cid-5hce7sga>AI News</a><a href="/blog/" data-astro-cid-5hce7sga>Blog</a><a href="/about/" data-astro-cid-5hce7sga>About</a><a href="/author/andrew/" data-astro-cid-5hce7sga>Author</a><a href="/methodology/" data-astro-cid-5hce7sga>How we research</a> <a href="/contact/" data-astro-cid-5hce7sga>Contact</a><a href="/privacy/" data-astro-cid-5hce7sga>Privacy Policy</a><a href="/cookies/" data-astro-cid-5hce7sga>Cookie Policy</a><a href="/terms/" data-astro-cid-5hce7sga>Terms of Use</a><a href="/disclaimer/" data-astro-cid-5hce7sga>Disclaimer</a> </div> </div> <div class="container muted small" data-astro-cid-5hce7sga>Disclosure: some links may be affiliate links; we may earn a commission at no extra cost to you. See our <a href="/disclaimer/" data-astro-cid-5hce7sga>Disclaimer</a>. © 2026 AI Tools Optimizer.</div> </footer> </body></html> <script>(function(){const pricedModels = [{"lab":"OpenAI","model":"GPT-6 Luna","apiId":"gpt-6-luna","type":"Efficient reasoning","context":"1.05M","openWeights":false,"priceIn":0.1,"priceOut":0.5,"bestFor":"Cost-sensitive, high-volume tasks","source":"https://developers.openai.com/api/docs/models","tool":"chatgpt"},{"lab":"Meta","model":"Muse Ember 1.0","apiId":"muse-ember-1.0","type":"Efficient reasoning","context":"1M","openWeights":false,"priceIn":0.1,"priceOut":0.5,"bestFor":"High-volume agent sub-tasks, extraction, routing","source":"https://dev.meta.ai/models/muse-ember","tool":"meta-ai"},{"lab":"Zhipu (Z.ai)","model":"GLM-5.3-Flash","apiId":"glm-5.3-flash","type":"Open-weight MoE (320B total / 18B active)","context":"1M","openWeights":true,"priceIn":0.15,"priceOut":0.5,"bestFor":"Budget coding, visual coding and office tasks","source":"https://docs.z.ai/guides/vlm/glm-5.3-flash","tool":null},{"lab":"Microsoft","model":"MAI-Code-1.1-Flash","apiId":"mai-code-1.1-flash","type":"Small coding model","context":"256K","openWeights":false,"priceIn":0.2,"priceOut":1.2,"bestFor":"On-device and in-editor coding","source":"https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20%27Foundry%20Models%27%20and%20productName%20eq%20%27MAI%20Models%27","tool":"github-copilot"},{"lab":"DeepSeek","model":"DeepSeek-V4.1-Flash-1017","apiId":"deepseek-flash","type":"MoE reasoning (552B total)","context":"1M","openWeights":true,"priceIn":0.3,"priceOut":1.2,"bestFor":"Very cheap reasoning, coding and agents","source":"https://api-docs.deepseek.com/quick_start/pricing/","tool":"deepseek"},{"lab":"Mistral AI","model":"Mistral Large 4","apiId":"mistral-large-4","type":"Open-weight MoE (1.05T total / 52B active)","context":"1M","openWeights":true,"priceIn":0.7,"priceOut":2.1,"bestFor":"Low-cost general multimodal work, EU provider","source":"https://mistral.ai/news/mistral-large-4-oss/","tool":null},{"lab":"Amazon","model":"Nova 2 Lite","apiId":"amazon.nova-2-lite-v1:0","type":"Fast reasoning","context":"1M","openWeights":false,"priceIn":0.3,"priceOut":2.5,"bestFor":"Low-cost enterprise automation and document processing","source":"https://aws.amazon.com/nova/pricing/","tool":null},{"lab":"Google DeepMind","model":"Gemini 3.8 Flash","apiId":"gemini-3.8-flash","type":"Fast workhorse","context":"1M","openWeights":false,"priceIn":0.75,"priceOut":3.75,"bestFor":"Fast, low-cost coding and agent tasks","source":"https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/","tool":"gemini"},{"lab":"OpenAI","model":"GPT-6.1 Terra","apiId":"gpt-6.1-terra","type":"Fast, efficient reasoning","context":"1.05M","openWeights":false,"priceIn":1,"priceOut":5,"bestFor":"Visual reasoning, computer use and writing at half Sol's price","source":"https://developers.openai.com/api/docs/models/gpt-6.1-terra","tool":"chatgpt"},{"lab":"Alibaba Qwen","model":"Qwen4-Max","apiId":"qwen4-max","type":"Flagship reasoning","context":"1M","openWeights":false,"priceIn":1.5,"priceOut":4.5,"bestFor":"Coding, office productivity, frontend design and agentic tasks","source":"https://www.alibabacloud.com/help/en/model-studio/model-pricing","tool":null},{"lab":"xAI","model":"Grok 4.7","apiId":"grok-4.7","type":"Flagship reasoning","context":"500K","openWeights":false,"priceIn":2,"priceOut":6,"bestFor":"Coding, agentic tool use and knowledge work","source":"https://docs.x.ai/developers/models/grok-4.7","tool":"grok"},{"lab":"Alibaba Qwen","model":"Qwen3.8-Max","apiId":"qwen3.8-max","type":"Flagship MoE (2.4T)","context":"1M","openWeights":true,"priceIn":2,"priceOut":6,"bestFor":"Long-horizon coding and office work","source":"https://www.alibabacloud.com/help/en/model-studio/qwen3-8-max","tool":null},{"lab":"Google DeepMind","model":"Gemini 4 Hydrogen","apiId":"gemini-4-hydrogen","type":"Fast workhorse","context":"1M","openWeights":false,"priceIn":1.5,"priceOut":7.5,"bestFor":"Everyday coding, agents and knowledge work at speed","source":"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/","tool":"gemini"},{"lab":"OpenAI","model":"GPT-6.2 Sol","apiId":"gpt-6.2-sol","type":"Mid-tier reasoning","context":"1.05M","openWeights":false,"priceIn":2,"priceOut":10,"bestFor":"Everyday coding, writing and agents at a fraction of Astra's cost","source":"https://developers.openai.com/api/docs/models/gpt-6.2-sol","tool":"chatgpt"},{"lab":"OpenAI","model":"GPT-6.1 Sol","apiId":"gpt-6.1-sol","type":"Mid-tier reasoning","context":"1.05M","openWeights":false,"priceIn":2,"priceOut":10,"bestFor":"Complex coding and professional work at lower cost than Astra","source":"https://developers.openai.com/api/docs/models/gpt-6.1-sol","tool":"chatgpt"},{"lab":"Moonshot AI","model":"Kimi K3.1 Pro","apiId":"kimi-k3.1-pro","type":"Open-weight MoE (3T-class)","context":"1M","openWeights":true,"priceIn":2,"priceOut":10,"bestFor":"Long-horizon coding, 3D creation and financial research","source":"https://huggingface.co/moonshotai/Kimi-K3.1-Pro","tool":null},{"lab":"Google DeepMind","model":"Gemini 4 Neon","apiId":"gemini-4-neon","type":"Balanced frontier","context":"1M","openWeights":false,"priceIn":3,"priceOut":15,"bestFor":"Complex coding, analysis and enterprise workflows at a lower cost per task than Carbon","source":"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/","tool":"gemini"},{"lab":"Anthropic","model":"Claude Opus 5.5","apiId":"claude-opus-5-5","type":"Flagship reasoning","context":"1M","openWeights":false,"priceIn":4,"priceOut":20,"bestFor":"Long-running agentic coding and knowledge work","source":"https://platform.claude.com/docs/en/models/opus-5-5/overview","tool":"claude"},{"lab":"Google DeepMind","model":"Gemini 4 Carbon","apiId":"gemini-4-carbon","type":"Top-tier reasoning","context":"1M","openWeights":false,"priceIn":4,"priceOut":20,"bestFor":"Hardest multi-step coding, agents, science and cyber defense","source":"https://ai.google.dev/gemini-api/docs/pricing","tool":"gemini"},{"lab":"Google DeepMind","model":"Gemini 4 Argon","apiId":"gemini-4-argon","type":"Flagship reasoning","context":"1M","openWeights":false,"priceIn":4,"priceOut":20,"bestFor":"Complex coding, agents, math and science","source":"https://ai.google.dev/gemini-api/docs/latest-model","tool":"gemini"},{"lab":"Meta","model":"Muse Wonder 1.0","apiId":"muse-wonder-1.0","type":"Flagship reasoning","context":"1M","openWeights":false,"priceIn":4,"priceOut":20,"bestFor":"Personal and professional agents, coding, memory","source":"https://research.meta.ai/blog/muse-wonder","tool":"meta-ai"},{"lab":"OpenAI","model":"GPT-6.2 Astra","apiId":"gpt-6.2-astra","type":"Flagship reasoning","context":"1.05M","openWeights":false,"priceIn":8,"priceOut":40,"bestFor":"Hardest professional work, science, coding and computer use","source":"https://developers.openai.com/api/docs/models/gpt-6.2-astra","tool":"chatgpt"},{"lab":"Anthropic","model":"Claude Fable 5.2","apiId":"claude-fable-5-2","type":"Top-tier reasoning","context":"1M","openWeights":false,"priceIn":8,"priceOut":40,"bestFor":"The hardest long-running coding, research and agent work","source":"https://www.anthropic.com/claude-fable-and-mythos-5-2","tool":"claude"},{"lab":"OpenAI","model":"GPT-6 Astra","apiId":"gpt-6-astra","type":"Flagship reasoning","context":"1.05M","openWeights":false,"priceIn":10,"priceOut":50,"bestFor":"Hardest reasoning, coding, research and computer use","source":"https://developers.openai.com/api/docs/models/gpt-6-astra","tool":"chatgpt"},{"lab":"Anthropic","model":"Claude Fable 5.1","apiId":"claude-fable-5-1","type":"Top-tier reasoning","context":"1M","openWeights":false,"priceIn":10,"priceOut":50,"bestFor":"Demanding reasoning and long-horizon agent work","source":"https://platform.claude.com/docs/en/models/fable-5-1/overview","tool":"claude"}];
+const toolBaseUrl = "/tools/";
+
+  const PRESETS = {
+    support: { reqs: 10000, prompt: 1200, output: 350, cache: 30 },
+    rag: { reqs: 25000, prompt: 4000, output: 500, cache: 40 },
+    coding: { reqs: 50000, prompt: 8000, output: 1500, cache: 50 },
+    content: { reqs: 2000, prompt: 1500, output: 2000, cache: 0 },
+    classify: { reqs: 250000, prompt: 500, output: 50, cache: 20 },
+  };
+
+  const elReqs = document.getElementById('in-reqs');
+  const elPrompt = document.getElementById('in-prompt');
+  const elOutput = document.getElementById('in-output');
+  const elCache = document.getElementById('in-cache');
+  const elCacheVal = document.getElementById('cache-val');
+  const elBase = document.getElementById('in-baseline');
+  const elLab = document.getElementById('in-lab');
+  const elOpen = document.getElementById('in-open');
+  const elTokenSummary = document.getElementById('token-summary');
+  const elTbody = document.getElementById('calc-tbody');
+  const presetBtns = [...document.querySelectorAll('[data-preset]')];
+  const shareBtn = document.getElementById('share-btn');
+
+  const fmtMoney = (n) => {
+    if (n === 0) return '$0.00';
+    if (n < 0.01) return '<$0.01';
+    if (n < 10) return '$' + n.toFixed(2);
+    if (n < 1000) return '$' + n.toFixed(2).replace(/\.00$/, '');
+    return '$' + Math.round(n).toLocaleString('en-US');
+  };
+  const fmtRate = (n) => '$' + (n % 1 === 0 ? n : n.toFixed(2).replace(/0$/, ''));
+
+  function calcMonthly(m, reqs, inTok, outTok, cachePct) {
+    const totalInM = (reqs * inTok) / 1e6;
+    const totalOutM = (reqs * outTok) / 1e6;
+    const effectiveInFactor = 1 - (cachePct / 100) * 0.9;
+    return totalInM * m.priceIn * effectiveInFactor + totalOutM * m.priceOut;
+  }
+
+  function render() {
+    const reqs = Math.max(1, Number(elReqs.value) || 0);
+    const inTok = Math.max(1, Number(elPrompt.value) || 0);
+    const outTok = Math.max(1, Number(elOutput.value) || 0);
+    const cachePct = Math.max(0, Math.min(90, Number(elCache.value) || 0));
+    const lab = elLab.value;
+    const openOnly = elOpen.checked;
+    const baseName = elBase.value;
+
+    elCacheVal.textContent = `${cachePct}%`;
+    const totalInM = (reqs * inTok) / 1e6;
+    const totalOutM = (reqs * outTok) / 1e6;
+    elTokenSummary.textContent = `Monthly volume: ${totalInM.toFixed(2)}M input tokens + ${totalOutM.toFixed(2)}M output tokens (${(totalInM + totalOutM).toFixed(2)}M total)`;
+
+    const baseModel = pricedModels.find((m) => m.model === baseName) || pricedModels[pricedModels.length - 1];
+    const baseMonthly = calcMonthly(baseModel, reqs, inTok, outTok, cachePct);
+
+    const rows = pricedModels
+      .filter((m) => (lab === 'all' || m.lab === lab) && (!openOnly || m.openWeights))
+      .map((m) => {
+        const mo = calcMonthly(m, reqs, inTok, outTok, cachePct);
+        return { ...m, mo, yr: mo * 12, per1k: (mo / reqs) * 1000, diff: mo - baseMonthly };
+      })
+      .sort((a, b) => a.mo - b.mo);
+
+    document.getElementById('kpi-base-cost').textContent = `${fmtMoney(baseMonthly)}/mo`;
+    document.getElementById('kpi-base-sub').textContent = `${baseModel.model} · ${fmtMoney(baseMonthly * 12)}/yr`;
+
+    if (rows.length > 0) {
+      const best = rows[0];
+      const maxSaveMo = Math.max(0, baseMonthly - best.mo);
+      const pctSave = baseMonthly > 0 ? Math.round((maxSaveMo / baseMonthly) * 100) : 0;
+      document.getElementById('kpi-best-cost').textContent = `${fmtMoney(best.mo)}/mo`;
+      document.getElementById('kpi-best-sub').textContent = `${best.model} (${best.lab}) · ${fmtMoney(best.yr)}/yr`;
+      document.getElementById('kpi-save-yr').textContent = `${fmtMoney(maxSaveMo * 12)}/yr`;
+      document.getElementById('kpi-save-sub').textContent = maxSaveMo > 0 ? `${pctSave}% cheaper than ${baseModel.model}` : `Baseline is already cheapest in filter`;
+    } else {
+      document.getElementById('kpi-best-cost').textContent = '—';
+      document.getElementById('kpi-best-sub').textContent = 'No models match filter';
+      document.getElementById('kpi-save-yr').textContent = '$0/yr';
+      document.getElementById('kpi-save-sub').textContent = 'Adjust lab or open-weights filter';
+    }
+
+    const maxMo = Math.max(...rows.map((r) => r.mo), 0.0001);
+    elTbody.innerHTML = '';
+    for (const r of rows) {
+      const tr = document.createElement('tr');
+      if (r.model === baseModel.model) tr.className = 'is-base';
+      const pct = Math.max(2, Math.round((r.mo / maxMo) * 100));
+      let deltaHtml = '<span class="muted">Baseline</span>';
+      if (r.model !== baseModel.model) {
+        if (r.diff < -0.005) {
+          const p = baseMonthly > 0 ? Math.round((-r.diff / baseMonthly) * 100) : 0;
+          deltaHtml = `<span class="save">Save ${fmtMoney(-r.diff)}/mo (${p}%)</span>`;
+        } else if (r.diff > 0.005) {
+          deltaHtml = `<span class="more-cost">+${fmtMoney(r.diff)}/mo</span>`;
+        } else {
+          deltaHtml = '<span class="muted">Same</span>';
+        }
+      }
+      const reviewLink = r.tool ? ` · <a href="${toolBaseUrl}${r.tool}/">Review</a>` : '';
+      tr.innerHTML = `
+        <td class="sticky-col">
+          <strong>${r.model}</strong>
+          <small class="muted sub">${r.context} ctx${reviewLink}</small>
+        </td>
+        <td class="lab">${r.lab}</td>
+        <td><span class="pill ${r.openWeights ? 'free' : 'paid'}">${r.openWeights ? 'Open' : 'Closed'}</span></td>
+        <td class="mono nowrap">${fmtRate(r.priceIn)} / ${fmtRate(r.priceOut)}</td>
+        <td class="num mono">
+          <strong>${fmtMoney(r.mo)}</strong>
+          <div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div>
+        </td>
+        <td class="num mono nowrap">${fmtMoney(r.yr)}</td>
+        <td class="num mono nowrap">${fmtMoney(r.per1k)}</td>
+        <td class="num nowrap">${deltaHtml}</td>
+      `;
+      elTbody.appendChild(tr);
+    }
+  }
+
+  function applyPreset(key) {
+    const p = PRESETS[key];
+    if (!p) return;
+    elReqs.value = String(p.reqs);
+    elPrompt.value = String(p.prompt);
+    elOutput.value = String(p.output);
+    elCache.value = String(p.cache);
+    presetBtns.forEach((b) => b.classList.toggle('active', b.dataset.preset === key));
+    render();
+  }
+
+  presetBtns.forEach((b) => b.addEventListener('click', () => applyPreset(b.dataset.preset)));
+  [elReqs, elPrompt, elOutput, elCache, elBase, elLab, elOpen].forEach((el) => {
+    el.addEventListener('input', () => {
+      presetBtns.forEach((b) => b.classList.remove('active'));
+      render();
+    });
+    el.addEventListener('change', render);
+  });
+
+  shareBtn.addEventListener('click', () => {
+    const u = new URL(location.href);
+    u.searchParams.set('reqs', elReqs.value);
+    u.searchParams.set('in', elPrompt.value);
+    u.searchParams.set('out', elOutput.value);
+    u.searchParams.set('cache', elCache.value);
+    u.searchParams.set('base', elBase.value);
+    if (elLab.value !== 'all') u.searchParams.set('lab', elLab.value); else u.searchParams.delete('lab');
+    if (elOpen.checked) u.searchParams.set('open', '1'); else u.searchParams.delete('open');
+    history.replaceState(null, '', u.toString());
+    navigator.clipboard?.writeText(u.toString()).catch(() => {});
+    const prev = shareBtn.textContent;
+    shareBtn.textContent = 'Link copied!';
+    setTimeout(() => { shareBtn.textContent = prev; }, 2200);
+  });
+
+  // Load URL parameters if present
+  const qp = new URLSearchParams(location.search);
+  if (qp.get('reqs')) elReqs.value = qp.get('reqs');
+  if (qp.get('in')) elPrompt.value = qp.get('in');
+  if (qp.get('out')) elOutput.value = qp.get('out');
+  if (qp.get('cache')) elCache.value = qp.get('cache');
+  if (qp.get('base') && pricedModels.some((m) => m.model === qp.get('base'))) elBase.value = qp.get('base');
+  if (qp.get('lab')) elLab.value = qp.get('lab');
+  if (qp.get('open') === '1') elOpen.checked = true;
+  if (qp.has('reqs') || qp.has('in') || qp.has('out')) {
+    presetBtns.forEach((b) => b.classList.remove('active'));
+  }
+  render();
+})();</script> 
