@@ -1,0 +1,448 @@
+---
+import Base from '../../layouts/Base.astro';
+import { url } from '../../data/url';
+
+// Curated subscriptions using verified USD monthly rates from our tool directory pages.
+const subscriptions = [
+  // General AI Assistants
+  { id: 'chatgpt-plus', name: 'ChatGPT Plus', price: 20, group: 'assistant', toolSlug: 'chatgpt', note: 'General chat, deep research, images, Codex' },
+  { id: 'chatgpt-go', name: 'ChatGPT Go', price: 8, group: 'assistant', toolSlug: 'chatgpt', note: 'Budget tier (may include ads)' },
+  { id: 'chatgpt-pro', name: 'ChatGPT Pro', price: 200, group: 'assistant', toolSlug: 'chatgpt', note: 'Heavy capacity ($100/$200/$500 tiers)' },
+  { id: 'claude-pro', name: 'Claude Pro', price: 20, group: 'assistant', toolSlug: 'claude', note: 'Long writing, coding & Claude Code ($17/mo annual)' },
+  { id: 'claude-max', name: 'Claude Max', price: 100, group: 'assistant', toolSlug: 'claude', note: 'Expanded Claude + Claude Code limits' },
+  { id: 'gemini-plus', name: 'Google AI Plus (Gemini)', price: 4.99, group: 'assistant', toolSlug: 'gemini', note: 'Gemini + Google Workspace integration' },
+  { id: 'perplexity-pro', name: 'Perplexity Pro', price: 17, group: 'assistant', toolSlug: 'perplexity', note: 'Cited search & research ($17/mo annual)' },
+  { id: 'grok-plus', name: 'Grok Plus', price: 8, group: 'assistant', toolSlug: 'grok', note: 'xAI assistant + real-time X context' },
+  { id: 'ms-copilot', name: 'Microsoft 365 Personal', price: 9.99, group: 'assistant', toolSlug: 'microsoft-copilot', note: 'Copilot inside Word, Excel & Outlook' },
+  // Coding & App Builders
+  { id: 'cursor-plus', name: 'Cursor Plus', price: 8, group: 'coding', toolSlug: 'cursor', note: 'AI code editor ($80/yr annual)' },
+  { id: 'github-copilot', name: 'GitHub Copilot Pro', price: 10, group: 'coding', toolSlug: 'github-copilot', note: 'IDE autocomplete & GitHub agent' },
+  { id: 'lovable-pro', name: 'Lovable Pro', price: 25, group: 'builder', toolSlug: 'lovable', note: 'Full-stack AI web app builder' },
+  { id: 'bolt-pro', name: 'Bolt.new Pro', price: 25, group: 'builder', toolSlug: 'bolt-new', note: 'Browser-based AI app builder' },
+  // Writing & Notes
+  { id: 'notion-ai', name: 'Notion AI (Business)', price: 20, group: 'notes', toolSlug: 'notion-ai', note: 'Workspace wiki + Notion Agent' },
+  { id: 'grammarly-pro', name: 'Grammarly Pro', price: 12, group: 'writing', toolSlug: 'grammarly', note: 'Grammar & tone ($12/mo annual, $30 monthly)' },
+  { id: 'quillbot-prem', name: 'QuillBot Premium', price: 8.33, group: 'writing', toolSlug: 'quillbot', note: 'Paraphrasing & grammar ($8.33/mo annual)' },
+  { id: 'jasper-pro', name: 'Jasper Pro', price: 59, group: 'writing', toolSlug: 'jasper', note: 'Marketing copy platform ($59/mo annual)' },
+  // Design, Image & Presentations
+  { id: 'canva-pro', name: 'Canva Pro', price: 18, group: 'design', toolSlug: 'canva', note: 'Design suite + Magic Studio ($180/yr)' },
+  { id: 'midjourney-basic', name: 'Midjourney Basic', price: 10, group: 'design', toolSlug: 'midjourney', note: 'AI image generation ($8/mo annual)' },
+  { id: 'gamma-plus', name: 'Gamma Plus', price: 9, group: 'design', toolSlug: 'gamma', note: 'AI slide decks ($9/mo)' },
+  // Video & Audio
+  { id: 'capcut-pro', name: 'CapCut Pro', price: 19.99, group: 'video', toolSlug: 'capcut', note: 'Short-form video editing ($179.99/yr)' },
+  { id: 'descript', name: 'Descript Hobbyist', price: 16, group: 'video', toolSlug: 'descript', note: 'Text-based video & podcast editor' },
+  { id: 'runway-std', name: 'Runway Standard', price: 12, group: 'video', toolSlug: 'runway', note: 'AI video generation ($12/mo annual)' },
+  { id: 'heygen-creator', name: 'HeyGen Creator', price: 29, group: 'video', toolSlug: 'heygen', note: 'AI avatar videos' },
+  { id: 'elevenlabs', name: 'ElevenLabs Starter', price: 6, group: 'audio', toolSlug: 'elevenlabs', note: 'AI voiceovers & cloning' },
+  { id: 'suno-pro', name: 'Suno Pro', price: 8, group: 'audio', toolSlug: 'suno', note: 'AI music generation ($8/mo annual)' },
+  // Meetings & Automation
+  { id: 'otter-pro', name: 'Otter.ai Pro', price: 8.33, group: 'meetings', toolSlug: 'otter-ai', note: 'Meeting notes & transcription' },
+  { id: 'fathom-prem', name: 'Fathom Premium', price: 16, group: 'meetings', toolSlug: 'fathom', note: 'AI meeting summaries (strong free tier)' },
+  { id: 'fireflies-pro', name: 'Fireflies.ai Pro', price: 10, group: 'meetings', toolSlug: 'fireflies-ai', note: 'Meeting transcription & search' },
+  { id: 'zapier-pro', name: 'Zapier Professional', price: 19.99, group: 'automation', toolSlug: 'zapier', note: 'No-code workflow automation' },
+  { id: 'make-core', name: 'Make Core', price: 9, group: 'automation', toolSlug: 'make', note: 'Visual automation (10K ops/mo)' },
+];
+
+const groups = [
+  ['assistant', '🤖 General AI Assistants'],
+  ['coding', '💻 Coding Assistants'],
+  ['builder', '🧱 AI App Builders'],
+  ['writing', '✍️ Writing & Editing'],
+  ['notes', '⚡ Notes & Knowledge'],
+  ['design', '🎨 Design, Images & Slides'],
+  ['video', '🎬 Video Tools'],
+  ['audio', '🎙️ Voice & Music'],
+  ['meetings', '📝 Meeting Notetakers'],
+  ['automation', '🔗 Workflow Automation'],
+] as const;
+
+const faqs = [
+  ['Why do most people overspend on AI tools?', 'AI subscription creep happens fast: paying $20/mo each for ChatGPT Plus, Claude Pro, and Perplexity Pro—plus separate writing, meeting, and automation tools—easily hits $100–$180/month ($1,200–$2,160/year) even when one primary flagship assistant covers 80% of those jobs.'],
+  ['Which single AI subscription is best if I only keep one?', 'If you want an all-rounder with chat, images, voice, deep research, and Codex, ChatGPT Plus ($20/mo) is the broadest single pick. If your main work is long-form writing or software engineering, Claude Pro ($20/mo, $17/mo annual) includes Projects and Claude Code. If you live in Gmail and Google Docs, Google AI Plus ($4.99/mo) is the cheapest entry point.'],
+  ['Can I switch to annual billing or free tiers instead of canceling?', 'Yes. Many tools offer 15–30% off annual billing (e.g., Claude Pro $17/mo vs $20/mo, Midjourney $8 vs $10), and several tools—like Fathom, Perplexity, Grammarly, and DeepSeek—have generous free tiers that are enough for light weekly use.'],
+];
+
+const pageUrl = new URL(url('/tools/stack-optimizer/'), Astro.site).href;
+const ld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'AI Subscription Stack Optimizer',
+    url: pageUrl,
+    applicationCategory: 'FinanceApplication',
+    operatingSystem: 'Web',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    description: 'Audit your monthly AI subscriptions, detect overlapping tools, and cut your annual AI bill in 60 seconds.',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Tools', item: new URL(url('/tools/'), Astro.site).href },
+      { '@type': 'ListItem', position: 2, name: 'AI Stack Optimizer', item: pageUrl },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+  },
+];
+const toolBaseUrl = url('/tools/');
+const calcUrl = url('/calculators/llm-api-cost/');
+---
+<Base
+  title="AI Subscription Stack Optimizer: Cut Your Monthly AI Bill"
+  description="Check the AI tools you currently pay for to spot overlapping subscriptions, calculate your annual AI spend, and get a leaner stack recommendation with exact dollar savings."
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="container section">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href={url('/tools/')}>Tools</a> › <span>AI Stack Optimizer</span></nav>
+    <span class="pill">// stack optimizer</span>
+    <h1>AI Subscription <span class="grad">Stack Optimizer</span></h1>
+    <p class="lead muted">Most people overpay by $30–$120/month on overlapping AI subscriptions. Check the plans you currently pay for below to spot redundancies and see how much a leaner stack saves per year.</p>
+
+    <div class="presets">
+      <span class="preset-label">Try a sample stack:</span>
+      <button type="button" class="chip" data-stack="overlap">🔥 Over-subscribed Pro ($109/mo)</button>
+      <button type="button" class="chip" data-stack="dev">💻 Developer Stack ($83/mo)</button>
+      <button type="button" class="chip" data-stack="creator">🎬 Solo Creator ($111/mo)</button>
+      <button type="button" class="chip" data-stack="clear">Clear all</button>
+    </div>
+
+    <div class="opt-layout">
+      <div class="picker">
+        {groups.map(([gKey, gLabel]) => {
+          const items = subscriptions.filter((s) => s.group === gKey);
+          return (
+            <div class="group-block">
+              <h2>{gLabel}</h2>
+              <div class="sub-grid">
+                {items.map((s) => (
+                  <label class="card sub-item">
+                    <input type="checkbox" class="sub-check" value={s.id} />
+                    <div class="sub-body">
+                      <div class="sub-top">
+                        <strong>{s.name}</strong>
+                        <span class="mono price">${s.price % 1 === 0 ? s.price : s.price.toFixed(2)}/mo</span>
+                      </div>
+                      <span class="muted small">{s.note}</span>
+                    </div>
+                  </label>
+                ))}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+
+      <aside class="results-col">
+        <div class="card summary-box">
+          <h2>Your AI stack audit</h2>
+          <div class="stat-row">
+            <div>
+              <span class="kpi-label">Current spend</span>
+              <strong class="kpi-val" id="cur-mo">$0/mo</strong>
+              <span class="muted small" id="cur-yr">$0/year · 0 tools</span>
+            </div>
+            <div>
+              <span class="kpi-label">Potential savings</span>
+              <strong class="kpi-val lime" id="save-yr">$0/yr</strong>
+              <span class="muted small" id="opt-mo">Optimized: $0/mo</span>
+            </div>
+          </div>
+
+          <div id="findings-wrap">
+            <p class="muted small">Check 2 or more AI tools on the left (or click a sample stack above) to see overlap alerts and cost-cutting recommendations.</p>
+          </div>
+
+          <div class="summary-actions">
+            <button type="button" class="btn ghost small-btn" id="copy-audit" disabled>Copy savings summary</button>
+            <a class="small" href={url('/calculators/llm-api-cost/')}>Need API token math instead? →</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="prose" style="margin-top: 3rem;">
+      <h2>Frequently asked questions</h2>
+      {faqs.map(([q, a]) => <details class="faq card"><summary>{q}</summary><p>{a}</p></details>)}
+    </div>
+  </section>
+</Base>
+
+<script define:vars={{ subscriptions, toolBaseUrl, calcUrl }}>
+  const SUB_MAP = new Map(subscriptions.map((s) => [s.id, s]));
+  const SAMPLES = {
+    overlap: ['chatgpt-plus', 'claude-pro', 'perplexity-pro', 'grammarly-pro', 'notion-ai', 'zapier-pro'],
+    dev: ['chatgpt-plus', 'claude-pro', 'cursor-plus', 'github-copilot', 'lovable-pro'],
+    creator: ['chatgpt-plus', 'claude-pro', 'canva-pro', 'midjourney-basic', 'capcut-pro', 'descript', 'elevenlabs'],
+    clear: [],
+  };
+
+  const checks = [...document.querySelectorAll('.sub-check')];
+  const curMoEl = document.getElementById('cur-mo');
+  const curYrEl = document.getElementById('cur-yr');
+  const saveYrEl = document.getElementById('save-yr');
+  const optMoEl = document.getElementById('opt-mo');
+  const findingsEl = document.getElementById('findings-wrap');
+  const copyBtn = document.getElementById('copy-audit');
+
+  const fmt = (n) => '$' + (Math.abs(n) < 100 && n % 1 !== 0 ? n.toFixed(2) : Math.round(n).toLocaleString('en-US'));
+  let lastSummaryText = '';
+
+  function analyze() {
+    const selected = checks.filter((c) => c.checked).map((c) => SUB_MAP.get(c.value)).filter(Boolean);
+    checks.forEach((c) => c.closest('.sub-item')?.classList.toggle('selected', c.checked));
+
+    const totalMo = selected.reduce((s, x) => s + x.price, 0);
+    const byGroup = new Map();
+    for (const item of selected) {
+      if (!byGroup.has(item.group)) byGroup.set(item.group, []);
+      byGroup.get(item.group).push(item);
+    }
+
+    const alerts = [];
+    let estSaveMo = 0;
+
+    // 1. Multiple general AI assistants
+    const assistants = byGroup.get('assistant') || [];
+    if (assistants.length > 1) {
+      const sorted = [...assistants].sort((a, b) => b.price - a.price);
+      const drop = sorted.slice(1);
+      const save = drop.reduce((s, x) => s + x.price, 0);
+      estSaveMo += save;
+      alerts.push({
+        type: 'overlap',
+        title: `General assistant overlap (${assistants.length} plans)`,
+        body: `You're paying for ${assistants.map((x) => x.name).join(' + ')}. Keep 1 primary flagship (${sorted[0].name}) and use free tiers for the others to save <strong>${fmt(save)}/mo (${fmt(save * 12)}/yr)</strong>.`,
+        links: sorted.slice(0, 2).map((x) => [x.name, x.toolSlug]),
+      });
+    }
+
+    // 2. Multiple coding assistants OR Claude Pro/Max + coding tool overlap
+    const coding = byGroup.get('coding') || [];
+    const hasClaude = selected.some((x) => x.id === 'claude-pro' || x.id === 'claude-max');
+    if (coding.length > 1) {
+      const sorted = [...coding].sort((a, b) => a.price - b.price);
+      const save = sorted[sorted.length - 1].price;
+      estSaveMo += save;
+      alerts.push({
+        type: 'overlap',
+        title: 'Multiple IDE coding assistants',
+        body: `${coding.map((x) => x.name).join(' and ')} solve the same in-editor coding job. Consolidating to one saves <strong>${fmt(save)}/mo (${fmt(save * 12)}/yr)</strong>.`,
+        links: coding.map((x) => [x.name, x.toolSlug]),
+      });
+    } else if (hasClaude && coding.length === 1) {
+      alerts.push({
+        type: 'tip',
+        title: 'Claude Code is already bundled in your Claude plan',
+        body: `Your Claude subscription already includes Claude Code for terminal/IDE coding. Test whether it covers your ${coding[0].name} workflows before renewing both.`,
+        links: [['Claude Code', 'claude-code'], [coding[0].name, coding[0].toolSlug]],
+      });
+    }
+
+    // 3. Multiple app builders
+    const builders = byGroup.get('builder') || [];
+    if (builders.length > 1) {
+      const save = builders.slice(1).reduce((s, x) => s + x.price, 0);
+      estSaveMo += save;
+      alerts.push({
+        type: 'overlap',
+        title: 'Duplicate AI app builders',
+        body: `Lovable and Bolt.new target the exact same prompt-to-app workflow. Keep whichever stack fits your deployment best to save <strong>${fmt(save)}/mo (${fmt(save * 12)}/yr)</strong>.`,
+        links: builders.map((x) => [x.name, x.toolSlug]),
+      });
+    }
+
+    // 4. Writing tools overlap or Jasper/Grammarly when already paying for flagship chatbot
+    const writing = byGroup.get('writing') || [];
+    if (writing.length > 1) {
+      const sorted = [...writing].sort((a, b) => b.price - a.price);
+      const save = sorted[0].price;
+      estSaveMo += save;
+      alerts.push({
+        type: 'overlap',
+        title: 'Overlapping writing tools',
+        body: `You're paying for ${writing.map((x) => x.name).join(' + ')}. Drop the higher-priced overlap to save up to <strong>${fmt(save)}/mo (${fmt(save * 12)}/yr)</strong>.`,
+        links: writing.map((x) => [x.name, x.toolSlug]),
+      });
+    } else if (writing.length === 1 && assistants.length >= 1) {
+      const w = writing[0];
+      estSaveMo += w.price;
+      alerts.push({
+        type: 'swap',
+        title: `${w.name} vs. your existing AI assistant`,
+        body: `Since you already pay for ${assistants[0].name}, you can handle rewriting, tone, and marketing copy with a saved Project prompt + free Grammarly — saving <strong>${fmt(w.price)}/mo (${fmt(w.price * 12)}/yr)</strong>.`,
+        links: [[w.name, w.toolSlug]],
+      });
+    }
+
+    // 5. Meeting notetakers
+    const meetings = byGroup.get('meetings') || [];
+    if (meetings.length > 1) {
+      const sorted = [...meetings].sort((a, b) => b.price - a.price);
+      const save = sorted.slice(1).reduce((s, x) => s + x.price, 0);
+      estSaveMo += save;
+      alerts.push({
+        type: 'overlap',
+        title: 'Multiple meeting notetakers',
+        body: `Pick one meeting recorder and drop the duplicate to save <strong>${fmt(save)}/mo (${fmt(save * 12)}/yr)</strong>. Fathom also has a strong free tier for solo calls.`,
+        links: meetings.map((x) => [x.name, x.toolSlug]),
+      });
+    } else if (meetings.length === 1 && meetings[0].id !== 'fathom-prem') {
+      alerts.push({
+        type: 'tip',
+        title: 'Check if a free meeting recorder is enough',
+        body: `Fathom's free plan covers unlimited recordings and transcripts for many solo users — potentially replacing ${meetings[0].name} (${fmt(meetings[0].price)}/mo).`,
+        links: [['Fathom', 'fathom'], [meetings[0].name, meetings[0].toolSlug]],
+      });
+    }
+
+    // 6. Workflow automation swap (Zapier -> Make)
+    const auto = byGroup.get('automation') || [];
+    if (auto.length > 1) {
+      const save = Math.min(...auto.map((x) => x.price));
+      estSaveMo += save;
+      alerts.push({
+        type: 'overlap',
+        title: 'Paying for both Zapier and Make',
+        body: `Consolidating workflows onto one platform saves at least <strong>${fmt(save)}/mo (${fmt(save * 12)}/yr)</strong>.`,
+        links: [['Zapier', 'zapier'], ['Make', 'make']],
+      });
+    } else if (auto.length === 1 && auto[0].id === 'zapier-pro') {
+      const diff = 19.99 - 9;
+      estSaveMo += diff;
+      alerts.push({
+        type: 'swap',
+        title: 'Lower-cost automation alternative',
+        body: `Moving multi-step automations from Zapier ($19.99/mo) to Make Core ($9/mo) or self-hosted n8n can save <strong>${fmt(diff)}/mo (${fmt(diff * 12)}/yr)</strong>.`,
+        links: [['Make', 'make'], ['n8n', 'n8n']],
+      });
+    }
+
+    // 7. Video editors overlap (CapCut + Descript)
+    const videos = byGroup.get('video') || [];
+    if (videos.length > 2) {
+      const sorted = [...videos].sort((a, b) => a.price - b.price);
+      const save = sorted[0].price;
+      estSaveMo += save;
+      alerts.push({
+        type: 'overlap',
+        title: `${videos.length} separate paid video tools`,
+        body: `Consider pausing tools you only use occasionally (monthly billing lets you toggle Runway or HeyGen only in months you produce campaigns) to save ~<strong>${fmt(save)}+/mo</strong>.`,
+        links: videos.slice(0, 2).map((x) => [x.name, x.toolSlug]),
+      });
+    }
+
+    // 8. Expensive $100-$200 Pro/Max tier check
+    const heavy = selected.find((x) => x.price >= 100);
+    if (heavy) {
+      alerts.push({
+        type: 'tip',
+        title: `Audit usage on ${heavy.name} (${fmt(heavy.price)}/mo)`,
+        body: `At ${fmt(heavy.price * 12)}/year, confirm you actually hit the $20 tier's limits most weeks. If heavy usage is spiky, paying $20/mo + API usage via our <a href="${calcUrl}">LLM API Cost Calculator</a> is often far cheaper.`,
+        links: [[heavy.name, heavy.toolSlug]],
+      });
+    }
+
+    estSaveMo = Math.min(estSaveMo, totalMo);
+    const optMo = Math.max(0, totalMo - estSaveMo);
+
+    curMoEl.textContent = `${fmt(totalMo)}/mo`;
+    curYrEl.textContent = `${fmt(totalMo * 12)}/year · ${selected.length} ${selected.length === 1 ? 'tool' : 'tools'}`;
+    saveYrEl.textContent = `${fmt(estSaveMo * 12)}/yr`;
+    optMoEl.textContent = `Optimized: ${fmt(optMo)}/mo`;
+    copyBtn.disabled = selected.length === 0;
+
+    if (selected.length === 0) {
+      findingsEl.innerHTML = '<p class="muted small">Check 2 or more AI tools on the left (or click a sample stack above) to see overlap alerts and cost-cutting recommendations.</p>';
+      lastSummaryText = '';
+      return;
+    }
+
+    if (alerts.length === 0) {
+      findingsEl.innerHTML = `<div class="finding ok"><strong>✅ Lean stack!</strong><p class="muted small">No obvious subscription overlaps detected across your ${selected.length} ${selected.length === 1 ? 'tool' : 'tools'} (${fmt(totalMo)}/mo). Check annual billing discounts on tools you use every month to save another 15–20%.</p></div>`;
+    } else {
+      findingsEl.innerHTML = alerts.map((a) => {
+        const badge = a.type === 'overlap' ? '⚠️ Overlap' : a.type === 'swap' ? '💡 Cost swap' : '🔎 Tip';
+        const linkHtml = a.links?.length
+          ? `<div class="f-links">${a.links.map(([name, slug]) => `<a href="${toolBaseUrl}${slug}/">${name} review →</a>`).join('')}</div>`
+          : '';
+        return `<div class="finding ${a.type}"><span class="f-badge">${badge}</span><strong>${a.title}</strong><p class="small">${a.body}</p>${linkHtml}</div>`;
+      }).join('');
+    }
+
+    lastSummaryText = [
+      `My AI Stack Audit (AIToolsOptimizer.com):`,
+      `• Current spend: ${fmt(totalMo)}/mo (${fmt(totalMo * 12)}/yr) across ${selected.length} tools`,
+      `• Estimated savings: ${fmt(estSaveMo)}/mo (${fmt(estSaveMo * 12)}/yr) → Optimized: ${fmt(optMo)}/mo`,
+      `• Tools checked: ${selected.map((x) => x.name).join(', ')}`,
+      `Run your own audit: https://aitoolsoptimizer.com/tools/stack-optimizer/`,
+    ].join('\n');
+  }
+
+  checks.forEach((c) => c.addEventListener('change', analyze));
+  document.querySelectorAll('[data-stack]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const ids = new Set(SAMPLES[btn.dataset.stack] || []);
+      checks.forEach((c) => { c.checked = ids.has(c.value); });
+      analyze();
+    });
+  });
+
+  copyBtn.addEventListener('click', () => {
+    if (!lastSummaryText) return;
+    navigator.clipboard?.writeText(lastSummaryText).catch(() => {});
+    const prev = copyBtn.textContent;
+    copyBtn.textContent = 'Copied summary!';
+    setTimeout(() => { copyBtn.textContent = prev; }, 2200);
+  });
+
+  analyze();
+</script>
+
+<style>
+  .crumbs { font-size: .88rem; color: var(--color-muted); margin-bottom: .75rem; }
+  .crumbs span { color: var(--color-text); }
+  .lead { max-width: 780px; font-size: 1.05rem; }
+  .presets { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 1.5rem 0 2rem; }
+  .preset-label { font-family: var(--font-mono); font-size: .78rem; color: var(--color-muted); text-transform: uppercase; letter-spacing: .05em; }
+  .chip { background: var(--color-surface); border: 1px solid var(--color-border); color: var(--color-muted); border-radius: 999px; padding: .4rem .85rem; cursor: pointer; font: inherit; font-size: .85rem; }
+  .chip:hover { color: var(--color-text); border-color: var(--color-cyan); }
+  .opt-layout { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 2rem; align-items: start; }
+  @media (max-width: 960px) { .opt-layout { grid-template-columns: 1fr; } }
+  .group-block { margin-bottom: 1.75rem; }
+  .group-block h2 { font-size: 1.05rem; margin: 0 0 .75rem; color: var(--color-cyan); }
+  .sub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: .75rem; }
+  .sub-item { display: flex; align-items: flex-start; gap: .65rem; padding: .85rem; cursor: pointer; }
+  .sub-item input { width: auto; margin-top: .22rem; accent-color: var(--color-cyan); flex: none; }
+  .sub-item.selected { border-color: var(--color-cyan); box-shadow: var(--glow-cyan); background: linear-gradient(135deg, rgba(0,229,255,.08), rgba(139,92,246,.08)), var(--color-surface); }
+  .sub-body { min-width: 0; flex: 1; }
+  .sub-top { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; }
+  .price { font-size: .84rem; color: var(--color-lime); white-space: nowrap; }
+  .mono { font-family: var(--font-mono); }
+  .small { font-size: .82rem; }
+  .lime { color: var(--color-lime); }
+  .results-col { position: sticky; top: 80px; }
+  .summary-box { border-color: rgba(0,229,255,.4); }
+  .summary-box h2 { margin-top: 0; font-size: 1.25rem; }
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; padding: .9rem; border-radius: 10px; background: var(--color-surface-2); border: 1px solid var(--color-border); margin-bottom: 1.1rem; }
+  .stat-row > div { display: flex; flex-direction: column; gap: .15rem; }
+  .kpi-label { font-family: var(--font-mono); font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: var(--color-muted); }
+  .kpi-val { font-family: var(--font-display); font-size: 1.45rem; line-height: 1.15; }
+  :global(#findings-wrap) { display: grid; gap: .75rem; margin-bottom: 1.25rem; }
+  :global(.finding) { padding: .85rem; border-radius: 10px; background: var(--color-surface-2); border: 1px solid var(--color-border); }
+  :global(.finding.overlap) { border-color: rgba(255,61,206,.45); }
+  :global(.finding.swap) { border-color: rgba(124,255,178,.4); }
+  :global(.finding.ok) { border-color: rgba(124,255,178,.45); }
+  :global(.finding p) { margin: .35rem 0 0; color: var(--color-muted); }
+  :global(.f-badge) { display: inline-block; font-family: var(--font-mono); font-size: .7rem; text-transform: uppercase; letter-spacing: .05em; color: var(--color-cyan); margin-right: .45rem; }
+  :global(.f-links) { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: .5rem; font-size: .82rem; }
+  .summary-actions { display: flex; flex-direction: column; gap: .65rem; align-items: flex-start; }
+  .small-btn { padding: .5rem 1rem; font-size: .88rem; }
+  button:disabled { opacity: .45; cursor: not-allowed; }
+  .faq { margin: .75rem 0; }
+  .faq summary { cursor: pointer; font-weight: 600; }
+  .faq p { margin: .75rem 0 0; color: var(--color-muted); }
+</style>

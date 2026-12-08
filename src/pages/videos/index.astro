@@ -1,0 +1,183 @@
+---
+import Base from '../../layouts/Base.astro';
+import youtubeVideos from '../../data/youtube-videos.json';
+import { SITE } from '../../data/categories';
+import { url } from '../../data/url';
+
+type VideoEntry = {
+  name: string;
+  description: string;
+  thumbnail: string;
+  uploadDate: string;
+  duration: string;
+  public?: boolean;
+};
+
+const fmtDuration = (iso: string) => {
+  const m = iso.match(/PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/);
+  if (!m) return '';
+  const h = Number(m[1] || 0);
+  const min = Number(m[2] || 0);
+  const sec = Number(m[3] || 0);
+  const pad = (n: number) => String(n).padStart(2, '0');
+  return h > 0 ? `${h}:${pad(min)}:${pad(sec)}` : `${min}:${pad(sec)}`;
+};
+
+const classify = (v: VideoEntry) => {
+  const txt = `${v.name} ${v.description}`.toLowerCase();
+  if (/ai news|roundup/.test(txt)) return 'news';
+  if (/price|cheaper|cost|\$\d|limit|spending|free/.test(txt)) return 'pricing';
+  if (/code|coding|agent|github|password|security|nsa|encryption|hack|ban|lawsuit|suing/.test(txt)) return 'security-coding';
+  return 'models';
+};
+
+const videos = Object.entries(youtubeVideos as Record<string, VideoEntry>)
+  .filter(([, v]) => v.public)
+  .map(([id, v]) => ({
+    id,
+    ...v,
+    topic: classify(v),
+    durationLabel: fmtDuration(v.duration),
+    dateLabel: new Date(v.uploadDate).toLocaleDateString('en-US', {
+      timeZone: 'UTC', year: 'numeric', month: 'short', day: 'numeric',
+    }),
+  }))
+  .sort((a, b) => new Date(b.uploadDate).valueOf() - new Date(a.uploadDate).valueOf());
+
+const topicCounts = {
+  all: videos.length,
+  models: videos.filter((v) => v.topic === 'models').length,
+  pricing: videos.filter((v) => v.topic === 'pricing').length,
+  'security-coding': videos.filter((v) => v.topic === 'security-coding').length,
+  news: videos.filter((v) => v.topic === 'news').length,
+};
+
+const site = Astro.site!;
+const pageUrl = new URL(url('/videos/'), site).href;
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'AI Tools Optimizer Videos',
+  url: pageUrl,
+  itemListElement: videos.slice(0, 20).map((v, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    item: {
+      '@type': 'VideoObject',
+      name: v.name,
+      description: v.description,
+      thumbnailUrl: [v.thumbnail],
+      uploadDate: v.uploadDate,
+      duration: v.duration,
+      embedUrl: `https://www.youtube.com/embed/${v.id}`,
+      contentUrl: `https://www.youtube.com/watch?v=${v.id}`,
+      inLanguage: 'en',
+      publisher: { '@type': 'Organization', name: SITE.name, url: new URL(url('/'), site).href },
+    },
+  })),
+};
+---
+<Base
+  title="AI Videos — Model Launches, Pricing Breakdowns & News"
+  description={`Watch ${videos.length} concise AI videos from AI Tools Optimizer covering new frontier models, API pricing math, coding agents, security warnings, and daily AI news.`}
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="container section">
+    <span class="pill">// videos</span>
+    <h1>AI <span class="grad">Videos</span></h1>
+    <p class="lead muted">{videos.length} plain-English videos from the <a href="https://www.youtube.com/@aitoolsoptimizer" rel="noopener noreferrer" target="_blank">AI Tools Optimizer YouTube channel</a> — 2-minute breakdowns of new models, real pricing math, and AI security updates. Videos load only when you click play.</p>
+
+    <div class="filters">
+      <input id="vq" type="search" placeholder={`Search ${videos.length} videos (e.g. Claude, GPT-6.2, Qwen, pricing)…`} aria-label="Search videos" />
+      <div class="chips">
+        <button class="chip active" type="button" data-topic="all">All ({topicCounts.all})</button>
+        <button class="chip" type="button" data-topic="pricing">💰 Pricing &amp; Limits ({topicCounts.pricing})</button>
+        <button class="chip" type="button" data-topic="models">🧠 Models &amp; Launches ({topicCounts.models})</button>
+        <button class="chip" type="button" data-topic="security-coding">💻 Coding &amp; Security ({topicCounts['security-coding']})</button>
+        <button class="chip" type="button" data-topic="news">📰 AI News ({topicCounts.news})</button>
+      </div>
+    </div>
+
+    <p class="muted small">Showing <span id="vcount">{videos.length}</span> of {videos.length} videos · <a href={url('/calculators/llm-api-cost/')}>Run your own numbers in the LLM Cost Calculator →</a></p>
+
+    <div class="video-grid" id="video-grid">
+      {videos.map((v) => (
+        <article class="card vcard" data-topic={v.topic} data-search={`${v.name} ${v.description}`.toLowerCase()}>
+          <div class="yt-facade" data-yt-id={v.id} data-yt-title={v.name}>
+            <a class="yt-facade-link" href={`https://www.youtube.com/watch?v=${v.id}`} rel="noopener noreferrer" target="_blank" aria-label={`Play video: ${v.name}`}>
+              <img src={v.thumbnail} alt="" width="1280" height="720" loading="lazy" decoding="async" />
+              <span class="yt-facade-play" aria-hidden="true"></span>
+              {v.durationLabel && <span class="dur">{v.durationLabel}</span>}
+            </a>
+          </div>
+          <div class="vmeta">
+            <time datetime={v.uploadDate}>{v.dateLabel}</time>
+            <a href={`https://www.youtube.com/watch?v=${v.id}`} rel="noopener noreferrer" target="_blank">YouTube ↗</a>
+          </div>
+          <h2>{v.name}</h2>
+          <p class="muted small">{v.description.length > 180 ? v.description.slice(0, 177).trimEnd() + '…' : v.description}</p>
+        </article>
+      ))}
+    </div>
+    <p id="vempty" class="muted" hidden>No videos match your search.</p>
+  </section>
+</Base>
+
+<script is:inline>
+  // Click-to-load facade swap
+  document.addEventListener('click', (e) => {
+    const link = e.target instanceof Element && e.target.closest('.yt-facade-link');
+    if (!link || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    const box = link.closest('.yt-facade');
+    if (!box || !box.dataset.ytId) return;
+    e.preventDefault();
+    const f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + box.dataset.ytId + '?autoplay=1&rel=0';
+    f.title = box.dataset.ytTitle || 'YouTube video';
+    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    f.allowFullscreen = true;
+    link.replaceWith(f);
+    f.focus();
+  });
+
+  const vq = document.getElementById('vq');
+  const cards = [...document.querySelectorAll('#video-grid .vcard')];
+  const chips = [...document.querySelectorAll('.chip[data-topic]')];
+  const vcount = document.getElementById('vcount');
+  const vempty = document.getElementById('vempty');
+  let topic = 'all';
+
+  function apply() {
+    const term = vq.value.trim().toLowerCase();
+    let shown = 0;
+    cards.forEach((c) => {
+      const ok = (topic === 'all' || c.dataset.topic === topic) && (!term || (c.dataset.search || '').includes(term));
+      c.hidden = !ok;
+      if (ok) shown++;
+    });
+    chips.forEach((ch) => ch.classList.toggle('active', ch.dataset.topic === topic));
+    vcount.textContent = String(shown);
+    vempty.hidden = shown > 0;
+  }
+
+  vq.addEventListener('input', apply);
+  chips.forEach((ch) => ch.addEventListener('click', () => { topic = ch.dataset.topic; apply(); }));
+</script>
+
+<style>
+  .lead { max-width: 780px; font-size: 1.05rem; }
+  .filters { margin: 1.5rem 0; display: grid; gap: 1rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .chip { background: var(--color-surface); border: 1px solid var(--color-border); color: var(--color-muted); border-radius: 999px; padding: .4rem .9rem; cursor: pointer; font: inherit; font-size: .85rem; }
+  .chip:hover { color: var(--color-text); }
+  .chip.active { border-color: var(--color-cyan); color: var(--color-cyan); box-shadow: var(--glow-cyan); }
+  .small { font-size: .84rem; }
+  .video-grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); margin-top: 1rem; }
+  .vcard { display: flex; flex-direction: column; gap: .55rem; padding: 1rem; }
+  .vcard .yt-facade { margin: 0; border-radius: 10px; }
+  .dur { position: absolute; right: .55rem; bottom: .55rem; background: rgba(7,10,19,.88); color: #fff; font-family: var(--font-mono); font-size: .72rem; padding: .15rem .45rem; border-radius: 6px; }
+  .vmeta { display: flex; justify-content: space-between; align-items: center; font-family: var(--font-mono); font-size: .78rem; color: var(--color-muted); }
+  .vcard h2 { margin: 0; font-size: 1.05rem; line-height: 1.3; }
+  .vcard p { margin: 0; }
+</style>

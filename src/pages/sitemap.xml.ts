@@ -18,6 +18,7 @@ export const GET: APIRoute = async ({ site }) => {
   const latestNews = max(news.map((p) => postMod.get(p.id)));
   const entries: [string, Date | undefined][] = [
     ['/', max([latestPost, ...toolMod.values()])], ['/tools/', max([...toolMod.values()])], ['/models/', undefined],
+    ['/calculators/llm-api-cost/', undefined], ['/tools/stack-optimizer/', max([...toolMod.values()])], ['/videos/', latestPost],
     ['/about/', undefined], ['/author/andrew/', latestPost], ['/methodology/', undefined], ['/contact/', undefined],
     ['/privacy/', undefined], ['/cookies/', undefined], ['/terms/', undefined], ['/disclaimer/', undefined],
     ...(posts.length ? [['/blog/', latestPost] as [string, Date | undefined]] : []),
