@@ -3,11 +3,12 @@
 // Security: API token is loaded from a config file OUTSIDE public_html (never committed to git).
 declare(strict_types=1);
 
-const REACH_API_BASE = 'https://developers.hostinger.com/api/reach/v1';
-const MIN_SECONDS    = 2;      // form must be open at least this long
-const MAX_AGE        = 86400;  // ...and no more than a day
-const RATE_LIMIT     = 8;      // submissions per IP...
-const RATE_WINDOW    = 3600;   // ...per hour
+const REACH_API_BASE       = 'https://developers.hostinger.com/api/reach/v1';
+const DEFAULT_PROFILE_UUID = 'ffd6ca6d-a01b-4644-a8e5-f975eab55d5f'; // AIToolsOptimizer Reach profile
+const MIN_SECONDS          = 2;      // form must be open at least this long
+const MAX_AGE              = 86400;  // ...and no more than a day
+const RATE_LIMIT           = 8;      // submissions per IP...
+const RATE_WINDOW          = 3600;   // ...per hour
 
 $wantsJson = stripos($_SERVER['HTTP_ACCEPT'] ?? '', 'application/json') !== false
   || ($_SERVER['HTTP_X_REQUESTED_WITH'] ?? '') === 'fetch';
@@ -86,7 +87,7 @@ foreach ($configPaths as $p) {
 }
 
 $apiToken    = trim((string)($config['api_token'] ?? getenv('HOSTINGER_REACH_API_KEY') ?: ''));
-$profileUuid = trim((string)($config['profile_uuid'] ?? getenv('HOSTINGER_REACH_PROFILE_UUID') ?: ''));
+$profileUuid = trim((string)($config['profile_uuid'] ?? getenv('HOSTINGER_REACH_PROFILE_UUID') ?: DEFAULT_PROFILE_UUID));
 $tagUuids    = is_array($config['tag_uuids'] ?? null) ? array_values(array_filter($config['tag_uuids'], 'is_string')) : [];
 
 if ($apiToken === '') {
@@ -119,7 +120,7 @@ function reach_request(string $method, string $path, string $token, ?array $payl
   return ['code' => $code, 'body' => is_string($body) ? $body : '', 'error' => $err];
 }
 
-// Auto-resolve profile UUID once and cache it for 24h if not explicitly provided in reach-config.php.
+// Auto-resolve profile UUID once and cache it for 24h if explicitly cleared.
 if ($profileUuid === '') {
   $cacheFile = rtrim(sys_get_temp_dir(), '/') . '/aito_reach_profile_' . hash('sha256', $apiToken) . '.json';
   if (is_file($cacheFile)) {
@@ -132,8 +133,17 @@ if ($profileUuid === '') {
     $res = reach_request('GET', '/profiles', $apiToken);
     if ($res['code'] >= 200 && $res['code'] < 300) {
       $data = json_decode($res['body'], true);
-      $list = isset($data['data']) && is_array($data['data']) ? $data['data'] : (is_array($data) ? $data : []);
-      foreach ($list as $prof) {
+      $profiles = [];
+      if (is_array($data)) {
+        foreach ($data as $entry) {
+          if (is_array($entry) && isset($entry['profiles']) && is_array($entry['profiles'])) {
+            foreach ($entry['profiles'] as $p) $profiles[] = $p;
+          } elseif (is_array($entry) && !empty($entry['uuid'])) {
+            $profiles[] = $entry;
+          }
+        }
+      }
+      foreach ($profiles as $prof) {
         if (!is_array($prof) || empty($prof['uuid'])) continue;
         $hay = strtolower(json_encode($prof) ?: '');
         if (strpos($hay, 'aitoolsoptimizer') !== false) {
@@ -141,8 +151,8 @@ if ($profileUuid === '') {
           break;
         }
       }
-      if ($profileUuid === '' && !empty($list[0]['uuid'])) {
-        $profileUuid = (string)$list[0]['uuid'];
+      if ($profileUuid === '' && !empty($profiles[0]['uuid'])) {
+        $profileUuid = (string)$profiles[0]['uuid'];
       }
       if ($profileUuid !== '') {
         @file_put_contents($cacheFile, json_encode(['uuid' => $profileUuid, 'exp' => $now + 86400]), LOCK_EX);

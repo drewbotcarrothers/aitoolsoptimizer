@@ -7,7 +7,7 @@ Your Reach API key is **never** stored in Git or inside `public_html`.
 ## One-Time Setup on Hostinger (2 Minutes)
 
 1. Open **Hostinger hPanel → Files → File Manager** for `aitoolsoptimizer.com`.
-2. Navigate **one folder above** `public_html` (i.e., `/domains/aitoolsoptimizer.com/` — the parent directory containing `public_html`, NOT inside `public_html`).
+2. Navigate **one folder above** `public_html`: `/home/u163076614/domains/aitoolsoptimizer.com/` (the parent folder of `public_html`, NOT inside `public_html`).
 3. Create a new file named `reach-config.php` with the following contents:
 
 ```php
@@ -16,9 +16,8 @@ return [
   // Paste your Hostinger API token (from hPanel -> API -> API tokens)
   'api_token' => 'YOUR_HOSTINGER_API_TOKEN_HERE',
 
-  // Optional: pin a specific Reach profile UUID (if omitted, subscribe.php
-  // automatically resolves your aitoolsoptimizer Reach profile and caches it).
-  'profile_uuid' => '',
+  // Pre-configured to your AIToolsOptimizer Reach profile UUID:
+  'profile_uuid' => 'ffd6ca6d-a01b-4644-a8e5-f975eab55d5f',
 
   // Optional: existing Reach tag UUIDs to attach to every new subscriber
   'tag_uuids' => [],
