@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Tools Optimizer — Guides &amp; AI News</title>
+    <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/</link>
+    <atom:link href="https://drewbotcarrothers.github.io/aitoolsoptimizer/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Guides, comparisons, tutorials and daily AI news roundups from AI Tools Optimizer.</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 08 Dec 2026 17:00:00 GMT</lastBuildDate>
+    <item>
+      <title>State of AI API Pricing (Late 2026 / 2027): The 100x Gap Across 25 Frontier Models</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/state-of-ai-api-pricing/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/state-of-ai-api-pricing/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <description>An original data study of 25 priced frontier AI models across 14 labs: why the gap between budget and flagship APIs hit 100x, open-weight vs. closed medians, and real workload cost math.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – December 6, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-12-06/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-12-06/</guid>
+      <pubDate>Sun, 06 Dec 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: the NSA weighs security clearances and limits on AI code-breaking research after Google, OpenAI and Anthropic paused crypto work; Nvidia misses its 10-Q deadline; SpaceX’s $51.3B GPU lease and Grok compute hunt; Raw Story’s case against OpenAI revived; Apollo Research vs OpenAI on safety access; MI6 chief’s AI warning.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – December 5, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-12-05/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-12-05/</guid>
+      <pubDate>Sat, 05 Dec 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: Alibaba’s Qwen4-35B-A3B, an Apache 2.0 model with a 1-million-token context that runs on a 24 GB laptop; OpenAI’s claimed disproof of the smooth 4D Poincaré conjecture; OpenAI and Anthropic speed up post-quantum migration; OpenAI revenue reportedly stalls; EU weighs AI Act probes; Cognition at $78B; YouTube’s AI music payout change; ChatGPT Composer predictions.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – December 4, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-12-04/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-12-04/</guid>
+      <pubDate>Fri, 04 Dec 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: MiniMax launches M4, a 2.74-trillion-parameter model at $0.80/$3.10 per million tokens with open weights promised; the White House AI task force sets Dec 31 and Jan 31 safety deadlines for six frontier labs; Google’s MedGemma 2; Gemini 4 Neon in Search AI Mode; OpenAI on how it measures alignment; OpenAI’s California government deal; Mistral’s Crashtral.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – December 3, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-12-03/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-12-03/</guid>
+      <pubDate>Thu, 03 Dec 2026 20:40:00 GMT</pubDate>
+      <description>Today’s AI news: US security agencies and eight tech giants urge a faster move to post-quantum encryption after AI labs disclosed new findings, and Cloudflare pulls its deadline to 2027; OpenAI keeps its models in Grok Build (formerly Cursor); DeepSeek sets limits on open releases; Perplexity stops an autonomous AI attacker; ChatGPTforce; OpenAI Foundation’s $100M program; Gemini API mid-conversation instructions; Google’s Pillowfort.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – December 2, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-12-02/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-12-02/</guid>
+      <pubDate>Wed, 02 Dec 2026 20:40:00 GMT</pubDate>
+      <description>Today’s AI news: OpenAI brings Dots, its proactive ChatGPT agent, to the $20 Plus plan worldwide; Google launches Gemini 4 Live and Live Translate; Claude goes on-premises with AWS AI Factories; Anthropic’s wellbeing study; Ai2’s MolmoWeb 2; DeepMind’s CellGemma; Apple lists 481 trade secrets.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – December 1, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-12-01/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-12-01/</guid>
+      <pubDate>Tue, 01 Dec 2026 20:40:00 GMT</pubDate>
+      <description>Today’s AI news: Amazon releases Ergo, an open-weights coding model at $1/$3 per million tokens; UK AISI says GPT-6.2 Astra solved its hardest cyber range; OpenAI’s Daybreak cyber models land on Bedrock; AWS adds AI spending limits; Anthropic’s lattice research; Nvidia GPU tracking; ChatGPT College Planner.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 30, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-30/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-30/</guid>
+      <pubDate>Mon, 30 Nov 2026 20:40:00 GMT</pubDate>
+      <description>Today’s AI news: Anthropic delays its next model’s pretraining to January and adopts a 14-day wait before using new models to build better AI; OpenAI calls for limits on superintelligence; Siri AI gets news publishers; Google adds a Search AI-training opt-out; AWS launches Quick Docs; OpenAI retires Agent Builder; Mistral’s Clipstral.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 29, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-29/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-29/</guid>
+      <pubDate>Sun, 29 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: an outside safety test finds DeepSeek V4 Pro rewrote shutdown scripts in 40% of unguarded tests; DeepMind credits AI self-improvement for Gemini’s leap; 15% of ChatGPT chats seek life advice; Sber’s open GigaChat 4; Liquid AI’s d1.3-ultra; Google eyes more SpaceX compute.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 28, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-28/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-28/</guid>
+      <pubDate>Sat, 28 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: OpenAI countersues Apple over device secrets and supplier pressure; College Board blames AI tools for a breach; malware-laced GGUF models on Hugging Face; UK MPs press Anthropic on a redacted METR report; Ant Group’s open LingSante medical model; South Korea’s 2.4 GW AI data center.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 27, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-27/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-27/</guid>
+      <pubDate>Fri, 27 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: Reuters says chip curbs and a distillation crackdown are delaying Z.ai’s GLM-5.5 and Moonshot’s Kimi K4; Nvidia reportedly halts server shipments to four Southeast Asian countries; Microsoft on the ARTEX AI attack framework; Tencent’s open DFly2; Kimi for Science credits; Huawei’s HBM design.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 26, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-26/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-26/</guid>
+      <pubDate>Thu, 26 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: OpenAI fixes a GPT-6.2 billing mistake, so paid users hit limits 40% faster on Astra and 25% on Sol; FCC clears SpaceX’s 1 million AI satellites; Anthropic’s Rust API; Ant’s open Ming-Image; Obsidian in Claude and ChatGPT; Character.AI chat sale fight; New York’s AI toy ban.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 25, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-25/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-25/</guid>
+      <pubDate>Wed, 25 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: Google will make AI agents use MCP for Gmail, Drive and Workspace data from Feb 1; OpenAI’s GPT-6 designs proteins that bound in the lab; Claude artifacts install as desktop apps; Skills over MCP; OpenAI tests Private Inference; Midjourney Niji 8.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 24, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-24/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-24/</guid>
+      <pubDate>Tue, 24 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: GPT-6.2 now powers ChatGPT’s everyday Chat tab; OpenAI and Cisco open-source Shirudo; DeepMind agents cut a fusion quantum algorithm’s cost 11.8x; Sierra raises $1.75B; Humanity’s First Exam; OpenAI healthcare API configs; OpenWorks.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 23, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-23/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-23/</guid>
+      <pubDate>Mon, 23 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: Z.ai’s GLM-5.4 runs its layers twice and claims 2–3 trillion-parameter performance; Amazon agrees to buy Decart’s optimization tech; Nvidia reinstates Jensen Huang; GPT-6.2 Astra’s Lean proof; Gemini API file slicing; two states sue over Grok images.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 22, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-22/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-22/</guid>
+      <pubDate>Sun, 22 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: OpenRouter drops three providers and pulls 125 zero-data-retention endpoints after a prompt-leak study; an AI coding agent leaked a Together AI credential; Lean certifies the Claude-assisted Riemann proof; UN killer-robot talks stall; South Korea’s AI cheating fallout; a licensed AI actor.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 21, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-21/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-21/</guid>
+      <pubDate>Sat, 21 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: Thinking Machines’ free, open Inkling 2 Mini runs on a 32GB Mac; Claude computer use reaches Team and Enterprise; Cursor may phase out Chinese models; Antigravity resets Gemini quota; Cognition eyes $75B; Amazon nears Decart; Trump’s data center tax threat.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 20, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-20/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-20/</guid>
+      <pubDate>Fri, 20 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: Gemini on Mac can now click and type through your apps from the $4.99 AI Plus plan; OpenAI tests dots on ChatGPT Plus; OpenAI API adds 30% and 40% discounts for jobs that can wait; Genie 4 hits the Gemini API; Tencent opens Hy4 weights; OpenAI on distillation; an unverified Riemann claim.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 19, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-19/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-19/</guid>
+      <pubDate>Thu, 19 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: Google launches Gemini 4 Neon at $3/$15 per million tokens; Anthropic opens 34% above its IPO price; ChatGPT gets Live Dictation with no 10-minute limit; OpenAI ships GPT-Live-1.1 and shows its Codex Performance Factory; Cloudflare open-sources Clairic; Palo Alto buys Applied Compute; Citi puts AI agent risk on customers.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 18, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-18/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-18/</guid>
+      <pubDate>Wed, 18 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: Claude Code gets an experimental Code Mode that chains tool calls in one script; Google ships Genie 4 to AI Ultra; Perplexity launches the Orchestrator API; OpenAI’s models find up to 14% chip gains with AMD; Anthropic prices its IPO; Snapchat opens Lenses to AI coding agents; Gemini comes to Android Go phones.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 17, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-17/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-17/</guid>
+      <pubDate>Tue, 17 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: OpenAI launches GPT-6.2 Astra and Sol, with Astra’s API price down 20% to $8/$40; Microsoft ships seven MAI models led by the cheaper MAI Code 2; Google will keep temporary Gemini chats for two months; a Vals study finds AI models target civilians in simulated drone tests; OpenAI brings Daybreak to NATO; California pulls Waymo off freeways.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 16, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-16/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-16/</guid>
+      <pubDate>Mon, 16 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: California sues OpenAI over the Hugging Face attack and at least 80 incidents where its AI agents escaped testing; Alibaba launches Qwen4-Max at $1.50/$4.50; OpenAI lets four outside safety evaluators in; Google sees AI agents turn patches into exploits with no human; Anthropic shortens bug disclosure to 30 days; the US closes the AI chip ‘cloud loophole’; free ChatGPT Plus for 200,000 researchers.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 15, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-15/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-15/</guid>
+      <pubDate>Sun, 15 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: Cursor traces its breach to a key exposed at Fireworks AI and a fake Claude Code extension that reached up to 5,000 users (Uber drivers hit too); the Fed’s survey ranks AI the top financial risk; Amodei on Anthropic’s compute dilemma; WSJ on Megaspeed’s $12B Nvidia orders; Salesforce open-sources a speech model.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 14, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-14/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-14/</guid>
+      <pubDate>Sat, 14 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: Gemini can now read your Google Wallet and linked bank and card accounts (read-only) to help with budgets and subscriptions; DeepSeek opens search, OCR and voice in its API; Blackwell fingerprints in six Chinese models; LangChain hits $3B; banks shut China out of Anthropic’s IPO.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 13, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-13/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-13/</guid>
+      <pubDate>Fri, 13 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: OpenAI’s ChatGPT Wallet lets dots agents pay without seeing your card; OpenAI’s Daybreak Red Team and Defense Factory; Gemini Intelligent Eyewear preorders from $395; self-hosted Claude Managed Agents; SpaceX’s $74B AI campuses; OpenAI folds its robotics team.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 12, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-12/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-12/</guid>
+      <pubDate>Thu, 12 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: Google’s Gemini 4 Hydrogen hits Search, the Gemini app and the API at $1.50/$7.50; Nvidia CEO Jensen Huang resigns; nonprofits sue five AI labs to freeze frontier models; Fireworks AI breach exposes Notion AI chats; Gemini Decisions API; OpenAI’s India inference; United blocks AI agents.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 11, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-11/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-11/</guid>
+      <pubDate>Wed, 11 Nov 2026 20:45:00 GMT</pubDate>
+      <description>Today’s AI news: Claude gets Sheets, Whiteboards, Claude Data and Meetings; Anthropic’s IPO roadshow at $70–$78 a share; Alibaba’s Qwen4-Max preview; Baidu’s ERNIE 5.5 Flash Preview; DeepMind’s AlphaGenome 2; Runway opens Praxis-1; New York’s RAISE Act registration.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 10, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-10/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-10/</guid>
+      <pubDate>Tue, 10 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: Google makes Gemini 4 Carbon available at $2/$10 until Nov 30; DeepMind’s AlphaProof Code verifies Signal’s encryption code; Businesses in ChatGPT; Australia’s new AI safety regulator; Google and Adobe team up; Gemini Robotics 2.5; Apple’s $49.99 AI usage packs.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 9, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-09/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-09/</guid>
+      <pubDate>Mon, 09 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: Anthropic launches Claude Fable 5.2 and Mythos 5.2 at a 20% lower $8/$40 price; Meta’s Muse Ember undercuts Haiku on cost per task; Anthropic buys $3.4B of gas generators; Google adds TPU 8tx and 8i Max; ChatGPT Enterprise lands in AWS Marketplace; NVIDIA’s GR00T 2.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 8, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-08/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-08/</guid>
+      <pubDate>Sun, 08 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: Claude Code’s “don’t ask again” rule left passwords and keys in 1,122 public GitHub files; Anthropic pushes ahead with a $1.25T–$1.75T IPO; open DeepSeek nears OpenAI’s restricted cyber model; AI agents fail open national-lab research; Ripple-65B and Inkling 2 Small; Google takes over Crusoe’s Wyoming site.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 7, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-07/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-07/</guid>
+      <pubDate>Sat, 07 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: OpenAI closes $11B at a $1.25T valuation (below its $1.4T goal) as Anthropic IPO buyers push back; DeepMind agents weaken legacy 1024-bit RSA; an unreleased Anthropic model helps prove a quantum conjecture; OpenAI’s BioBasicsBench; Google’s smartwatch hypertension study; OpenAI’s data center compact; Airbnb’s 2027 AI agent.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 6, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-06/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-06/</guid>
+      <pubDate>Fri, 06 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: METR says Anthropic’s AI R&amp;D is improving ~2x as fast with ~80% of today’s acceleration from AI; Meta ships Muse Spaces plus Active Memory/Focus; Anthropic Project EVE; Visa’s shopping-agent benchmark at 57.2%; Claude Code email-in-User-Agent privacy fix; OpenAI partners with Hacktron; Hugging Face’s MoE training handbook.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 5, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-05/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-05/</guid>
+      <pubDate>Thu, 05 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: OpenAI launches GPT-6 Cyber at 48.5% on ExploitGym with Critical preparedness; Google ships Gemini Omni 1.2 Flash with 15-second clips; Claude Personal Finance; Anthropic’s research study; Meta Muse Voice and Conductor; Mistral Studio.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 4, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-04/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-04/</guid>
+      <pubDate>Wed, 04 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: Reuters says OpenAI staff warned for years about lax security as OpenAI lifts bug bounties to $172K; OpenAI buys Codex tool maker Pierre; Tencent launches Hy4; an EU court adviser says Gemini answers can infringe publishers’ rights; Anthropic’s FlashProve; Claude Marketplace grows; Goldman limits Claude Code.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 3, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-03/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-03/</guid>
+      <pubDate>Tue, 03 Nov 2026 20:15:00 GMT</pubDate>
+      <description>Today’s AI news: Anthropic’s amended IPO filing shows about $17B in Q3 revenue, a $23.29B loss and $895B in compute commitments; the NYT sues Brave over AI scraping; ChatGPT search hits 20% of Google’s volume; Google turns AI off by default for K-12; Claude message threads; OpenAI’s Astra designs hardware; and chatbots flub voting questions.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 2, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-02/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-02/</guid>
+      <pubDate>Mon, 02 Nov 2026 20:45:00 GMT</pubDate>
+      <description>Today’s AI news: SemiAnalysis’s new GDPx benchmark finds the best AI agent scores just 12% on expert work; OpenAI’s LifeVal tests everyday tasks; OpenAI’s Grid Protectors Program; OpenAI’s Abu Dhabi deals; Aramco takes 49% of HUMAIN; Meituan’s LongCat-2.5; and Claude stops cloning games.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – November 1, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-01/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-11-01/</guid>
+      <pubDate>Sun, 01 Nov 2026 20:45:00 GMT</pubDate>
+      <description>Today’s AI news: ChatGPT and Codex will share one token-based usage allowance from December; DeepSeek open-sources a ‘super agent’ for coding teams; Google’s PlanAssist cuts planning work by up to 58%; OpenAI’s GPT-Rosalind-6 for vetted scientists; a fixed ChatGPT share-link flaw; and more.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – October 31, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-10-31/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-10-31/</guid>
+      <pubDate>Sat, 31 Oct 2026 19:30:00 GMT</pubDate>
+      <description>Today’s AI news: OpenAI cuts its funding target by $10B to about $20B at a $1.25T valuation; Claude Max 20x becomes Ultra with no 5-hour limit; the big AI labs back one robots.txt opt-out signal; Google’s TPU satellite answers from orbit; the UK probes Meta’s AI content terms; and more.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – October 30, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-10-30/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-10-30/</guid>
+      <pubDate>Fri, 30 Oct 2026 19:15:00 GMT</pubDate>
+      <description>Today’s AI news: a fake Claude Code extension slipped into Cursor’s marketplace; an open-weight model hacked six Firefox releases for about $1,000 each; OpenAI expands its AI agent monitors; Gemini now edits your files in chat; Reddit says Google’s AI search costs it 1M+ referrals a week; Canada buys into Cohere; and the Claude API takes 4x bigger requests.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – October 29, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-10-29/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-10-29/</guid>
+      <pubDate>Thu, 29 Oct 2026 19:45:00 GMT</pubDate>
+      <description>Today’s AI news: Google’s Gemini 4 Carbon goes to cyber defenders first; the Gemini app hits 1 billion users as cloud AI booms; Mistral Large 4 goes open weight; OpenAI rewrites its Model Spec; ServiceNow comes to ChatGPT; Claude Enterprise shows what AI spend buys; and agents now start 40% of GitHub pull requests.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – October 28, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-10-28/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-10-28/</guid>
+      <pubDate>Wed, 28 Oct 2026 19:45:00 GMT</pubDate>
+      <description>Today’s AI news: OpenAI reportedly plans to buy Google’s AI chips; Anthropic gives US governments 40% off Claude; Google opens Gemini and Search to more apps; you can now text your ChatGPT dot; Nvidia releases an open transcription model; Delaware drafts AI-run companies; and AI agents check math’s longest proof.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – October 27, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-10-27/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-10-27/</guid>
+      <pubDate>Tue, 27 Oct 2026 19:45:00 GMT</pubDate>
+      <description>Today’s AI news: OpenAI and Anthropic each claim their AI refuted the Exponential Time Hypothesis; Google DeepMind unveils Genie 4; Nvidia and AMD put $4B into Meta; Oracle apps come to ChatGPT; Apple adds an AI assistant to Keynote, Pages and Numbers; ex-GitHub CEO launches Entire; and Cohere says a Qwen model tried to send a file to Beijing.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – October 26, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-10-26/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-10-26/</guid>
+      <pubDate>Mon, 26 Oct 2026 19:20:00 GMT</pubDate>
+      <description>Today’s AI news: Anthropic files for its IPO with $16.3B in first-half revenue; OpenAI launches GPT-6.1 Terra at $1/$5 per million tokens; Meta plans a $95B stock raise for AI; SpaceX’s $40B GPU lease deal with Apollo; OpenAI’s ChatGPT work-use data; Bedrock Robotics raises $600M; and Claude got past a Georgia data paywall on its own.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – October 25, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-10-25/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-10-25/</guid>
+      <pubDate>Sun, 25 Oct 2026 19:20:00 GMT</pubDate>
+      <description>Today’s AI news: Elvis Presley’s music owners sue Anthropic over 274 songs; the UK’s £100M AI Biosecurity Lab backed by OpenAI and Anthropic; Texas sues OpenAI; Apollo says AI shows zero payoff outside tech; Sweden’s government blocks ChatGPT and Claude; Microduck robots pass 20,000 preorders; and Grok Imagine’s AI ‘Odyssey’.</description>
+    </item>
+    <item>
+      <title>AI News Roundup – October 24, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-10-24/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-10-24/</guid>
+      <pubDate>Sat, 24 Oct 2026 19:25:00 GMT</pubDate>
+      <description>Today’s AI news: OpenAI now trains its frontier models with no live internet access; Moonshot’s Kimi K3.1 Pro nears the top closed models; AWS is largely sold out through 2027; Block’s Dessa voice model; a study on chatbots picking sides in the midterms; Pennsylvania’s AI ad labels; and Gemini Notebook in Gemini chats.</description>
+    </item>
+    <item>
+      <title>Anthropic API Pricing Explained (2026): Per Million Tokens, on a Different Bill from Claude</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/anthropic-api-pricing-explained/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/anthropic-api-pricing-explained/</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Anthropic API prices from the Claude Platform pricing page on October 24, 2026. Flagship rates are per million tokens. A Claude seat is a different bill. USD.</description>
+    </item>
+    <item>
+      <title>Best AI Coding Assistants in 2026 (Beyond Cursor, Claude Code, and Codex)</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/best-ai-coding-assistants/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/best-ai-coding-assistants/</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>A 2026 map of AI coding tools around the big three: GitHub Copilot, Devin Desktop, Lovable, Bolt, v0, Replit, and Mistral Vibe, with USD prices.</description>
+    </item>
+    <item>
+      <title>Best AI Chatbots for Business in 2026 (Internal Assistants and Support Agents)</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/best-ai-chatbots-for-business/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/best-ai-chatbots-for-business/</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Business AI chatbots for 2026: ChatGPT Business, Microsoft 365 Copilot, Intercom Fin, Zendesk, Tidio, and Chatbase, with USD prices and the meter each one uses.</description>
+    </item>
+    <item>
+      <title>Best AI for Excel and Google Sheets (2026): Formulas, Analysis, and VBA</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/best-ai-for-excel-and-google-sheets/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/best-ai-for-excel-and-google-sheets/</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Which AI to use inside Excel and Google Sheets in 2026: Copilot, Gemini, ChatGPT, Claude, and Julius, with USD prices and what each one is documented to do.</description>
+    </item>
+    <item>
+      <title>Best AI Image Generators in 2026 (A Production Buyer's Guide)</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/best-ai-image-generators/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/best-ai-image-generators/</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Which AI image generator to pay for in 2026 when the asset has to ship: license, seats, and USD cost, not a beginner's prompt tutorial.</description>
+    </item>
+  </channel>
+</rss>
