@@ -8,7 +8,7 @@ publish() { # $1 branch, $2 extra
   git worktree add -f "$wt" "$1" >/dev/null 2>&1 || git worktree add -f -B "$1" "$wt" "origin/$1"
   (cd "$wt" && git reset -q --hard "origin/$1" && git rm -rq --ignore-unmatch . >/dev/null)
   cp -a dist/. "$wt"/; [ "$1" = gh-pages ] && touch "$wt/.nojekyll"
-  for f in .htaccess contact.php ads.txt robots.txt; do [ -f "$wt/$f" ] || { echo "missing $f"; exit 1; }; done
+  for f in .htaccess contact.php subscribe.php ads.txt robots.txt; do [ -f "$wt/$f" ] || { echo "missing $f"; exit 1; }; done
   (cd "$wt" && git add -A && (git commit -qm "Build from main $SHA" || true) && git push -q origin "$1")
   git worktree remove -f "$wt"
 }
