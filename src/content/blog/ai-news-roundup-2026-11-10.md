@@ -49,7 +49,7 @@ draft: false
 
 The Verge notes the intro price is about a fifth of GPT-6 Astra and a quarter of Claude Fable 5.2, and that cheaper tokens don’t automatically mean a cheaper task. In the US, Google AI Ultra is **$99.99/month** (Ultra 5x) or **$199.99/month** (Ultra 20x), per VentureBeat.
 
-**Why it matters to you:** This is the cheapest window you’ll get to try a frontier model on real work. Run the same few tasks through Carbon, Argon and your current model before November 30 and compare cost per finished task. See our [Gemini review](/blog/gemini-review-2026/), [Gemini pricing guide](/blog/gemini-pricing-explained-2026/) and [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude-2026/).
+**Why it matters to you:** This is the cheapest window you’ll get to try a frontier model on real work. Run the same few tasks through Carbon, Argon and your current model before November 30 and compare cost per finished task. See our [Gemini review](/tools/gemini/), [Gemini pricing guide](/tools/gemini/) and [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude/).
 
 **Sources:** [Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/) · [Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing) · [The Verge](https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout) · [VentureBeat](https://venturebeat.com/technology/google-gemini-4-carbon-is-now-publicly-available-and-it-undercuts-claude-fable-5-2-and-opus-5-5-on-api-price) · [9to5Google](https://9to5google.com/2026/11/10/gemini-app-4-carbon/)
 
@@ -78,7 +78,7 @@ DeepMind says it’s the first time the implementation of a widely deployed prot
 
 **Short answer:** A beta that lets companies manage how they show up in [ChatGPT](/tools/chatgpt/). In Business Hub, any eligible business where ChatGPT is available can claim its listing and, once verified, update details, add product feeds with pricing and availability, and see insights (TechCrunch: profile views, mentions and website clicks). Shopify merchants can connect from Business Hub or the Shopify admin. Eligible US ecommerce and online-service businesses can also launch a **Business Agent** that answers customer questions inside ChatGPT. OpenAI cites **1.2 billion** weekly ChatGPT users.
 
-**Why it matters to you:** ChatGPT is turning into a place people find and compare businesses. If you sell anything, claiming your profile is the AI-search version of claiming your Google listing. More on [ChatGPT pricing](/blog/chatgpt-pricing-explained-2026/).
+**Why it matters to you:** ChatGPT is turning into a place people find and compare businesses. If you sell anything, claiming your profile is the AI-search version of claiming your Google listing. More on [ChatGPT pricing](/tools/chatgpt/).
 
 **Sources:** [OpenAI](https://openai.com/index/introducing-businesses-chatgpt/) · [TechCrunch](https://techcrunch.com/2026/11/10/openai-rolls-out-new-business-profiles-making-chatgpt-just-a-little-bit-more-like-google/)
 
@@ -112,7 +112,7 @@ Further details of the legislation will come later. ABC News reports the move fo
 - Adobe’s **CX Enterprise Coworker** agent inside Gemini Enterprise.
 - Adobe and Google DeepMind exploring an **image model for Photoshop** that could enable near-real-time edits, plus Google’s frontier models inside Adobe apps.
 
-**Why it matters to you:** Your PDF and design tools are being wired into the assistants you already use, which means fewer exports and app switches. See our [Adobe Firefly tool page](/tools/adobe-firefly/) and [Adobe Firefly pricing](/blog/adobe-firefly-pricing-explained-2026/).
+**Why it matters to you:** Your PDF and design tools are being wired into the assistants you already use, which means fewer exports and app switches. See our [Adobe Firefly tool page](/tools/adobe-firefly/) and [Adobe Firefly pricing](/tools/adobe-firefly/).
 
 **Sources:** [Google](https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/)
 
@@ -142,7 +142,7 @@ Further details of the legislation will come later. ABC News reports the move fo
 
 Gemini 4 Carbon is now open to paying API users and Google AI Ultra subscribers, at an introductory price that rises Dec 1. If you build on it, budget for the later price. Apple's $49.99 usage packs show AI features increasingly come with metered extras, so check usage limits as well as the sticker price.
 
-- Gemini plans and what each includes: [Gemini pricing explained](/blog/gemini-pricing-explained-2026/).
+- Gemini plans and what each includes: [Gemini pricing explained](/tools/gemini/).
 - Carbon and Argon API prices next to other models: [AI model comparison](/models/).
 
 ---

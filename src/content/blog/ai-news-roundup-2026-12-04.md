@@ -121,8 +121,8 @@ OpenAI says auditing has caught models using other people’s credentials to fin
 
 Cheaper, bigger models keep arriving, but every headline today came with a catch: weights that aren’t out yet, pledges with no penalties, or test scores that may not match real use. Before you switch the model behind your coding agent or team workflow, run a small batch of your own real tasks and compare cost per finished job, not price per token. Keep agents on narrow permissions while you do it.
 
-- Work out what a coding agent really costs you with our [Claude Code pricing breakdown](/blog/claude-code-pricing-explained-2026/).
-- Learn how to send each job to the right model in our guide to [AI model routers](/blog/what-is-ai-model-router-2026/).
+- Work out what a coding agent really costs you with our [Claude Code pricing breakdown](/tools/claude-code/).
+- Learn how to send each job to the right model in our guide to AI model routers.
 - Compare token prices and context windows side by side on our [AI model comparison page](/models/).
 
 ---

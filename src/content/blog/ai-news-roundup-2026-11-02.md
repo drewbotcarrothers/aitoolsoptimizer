@@ -53,7 +53,7 @@ draft: false
 - Each model has spikes. Opus 5.5 leads quant trading, hardware and chip design. Gemini 4 Carbon leads biology and edges out software engineering. GPT-6 Astra leads recursive self-improvement and materials science. SemiAnalysis calls Meta’s Muse Wonder Full “the best available cyber model today by a meaningful margin.”
 - Gemini 4 Carbon isn’t generally available yet. SemiAnalysis plans new GDPx versions every 3–6 months.
 
-**Why it matters to you:** Even the best agents still fail most real expert work, so keep a human reviewing anything high-stakes. And because the top models are close in score but far apart in price, test a cheaper model on your own tasks before paying for the top one. Compare [Claude](/tools/claude/), [Gemini](/tools/gemini/) and [ChatGPT](/tools/chatgpt/) in [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude-2026/), check API prices on our [models page](/models/), and see [Claude Code](/tools/claude-code/) vs [Codex](/tools/openai-codex/) in [the best AI coding assistants](/blog/best-ai-coding-assistants-2026/).
+**Why it matters to you:** Even the best agents still fail most real expert work, so keep a human reviewing anything high-stakes. And because the top models are close in score but far apart in price, test a cheaper model on your own tasks before paying for the top one. Compare [Claude](/tools/claude/), [Gemini](/tools/gemini/) and [ChatGPT](/tools/chatgpt/) in [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude/), check API prices on our [models page](/models/), and see [Claude Code](/tools/claude-code/) vs [Codex](/tools/openai-codex/) in [the best AI coding assistants](/blog/best-ai-coding-assistants/).
 
 **Sources:** [SemiAnalysis](https://newsletter.semianalysis.com/p/gdpx-measuring-frontier-model-capabilities) · [GDPx leaderboard](https://gdpx.semianalysis.com/) · [9to5Google](https://9to5google.com/2026/11/02/gemini-4-carbon-benchmark/)
 
@@ -74,7 +74,7 @@ draft: false
 - Areas include caregiving, health, education, household admin, personal finances, shopping and government services.
 - OpenAI says it used LifeVal over the past year to improve browser use, computer use and connectors, and that its latest models score very highly on many tasks.
 
-**Why it matters to you:** Put it next to GDPx: AI agents are getting very good at routine personal errands while still failing most expert work. That’s a good guide for what to hand off today. See [ChatGPT](/tools/chatgpt/) and [what an AI agent is](/blog/what-is-an-ai-agent-2026/).
+**Why it matters to you:** Put it next to GDPx: AI agents are getting very good at routine personal errands while still failing most expert work. That’s a good guide for what to hand off today. See [ChatGPT](/tools/chatgpt/) and [what an AI agent is](/blog/what-is-an-ai-agent/).
 
 **Sources:** [OpenAI](https://openai.com/index/lifeval)
 
@@ -88,7 +88,7 @@ draft: false
 - OpenAI says it will pay the **full infrastructure and electric-service costs** to serve that campus.
 - Terms will differ by location, and OpenAI says it will share more commitments as they’re finalized. The Next Web notes no other sites have been named yet.
 
-**Why it matters to you:** Data-center power bills are becoming a public issue. How AI companies handle them could affect where new capacity gets built and how fast. Learn the basics in [AI inference vs training](/blog/what-is-ai-inference-vs-training-2026/).
+**Why it matters to you:** Data-center power bills are becoming a public issue. How AI companies handle them could affect where new capacity gets built and how fast. Learn the basics in [AI inference vs training](/blog/what-is-ai-inference-vs-training/).
 
 **Sources:** [OpenAI](https://openai.com/index/grid-protectors-program/) · [The Next Web](https://thenextweb.com/news/openai-grid-protectors-program-demand-response-georgia)
 
@@ -120,7 +120,7 @@ CNBC says OpenAI is seeking up to **$20 billion** in a new round co-led by UAE i
 - HUMAIN, launched in May 2025, plans **3 GW** of AI data-center capacity by 2030 and builds models including **ALLaM**, an Arabic multimodal LLM.
 - Aramco says it has achieved **$11.3 billion** in “Technology Realized Value” since 2023, a significant share from AI.
 
-**Why it matters to you:** Gulf money is now a major source of AI compute, alongside OpenAI’s Abu Dhabi deals above. More capacity worldwide can mean more choice of models and regions. Read [what open-source AI is](/blog/what-is-open-source-ai-2026/) for how national models fit in.
+**Why it matters to you:** Gulf money is now a major source of AI compute, alongside OpenAI’s Abu Dhabi deals above. More capacity worldwide can mean more choice of models and regions. Read [what open-source AI is](/blog/what-is-open-source-ai/) for how national models fit in.
 
 **Sources:** [Aramco](https://www.aramco.com/en/news-media/news/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humains-global-growth)
 
@@ -158,8 +158,8 @@ CNBC says OpenAI is seeking up to **$20 billion** in a new round co-led by UAE i
 
 GDPx is a useful reality check: even the best model finished only a small share of long, real-world agent tasks. Use agents for well-defined steps, and keep a person on anything that runs for hours or touches money. LifeVal's everyday tasks, like budgets and groceries, are closer to how most people actually use AI.
 
-- When to keep a person in the loop: [what human-in-the-loop AI is](/blog/what-is-human-in-the-loop-ai-2026/).
-- Agent basics: [what an AI agent is](/blog/what-is-an-ai-agent-2026/).
+- When to keep a person in the loop: [what human-in-the-loop AI is](/blog/what-is-human-in-the-loop-ai/).
+- Agent basics: [what an AI agent is](/blog/what-is-an-ai-agent/).
 
 ---
 

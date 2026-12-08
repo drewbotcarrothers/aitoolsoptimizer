@@ -127,8 +127,8 @@ doubleAI says every optimization is **formally proven** to leave the program’s
 
 The DHS order applies to US federal agencies, not to you. But if you work with government clients, check whether DeepSeek models sit inside any tool you use, including third-party products. The $50-per-hack agent attacks are a reminder that AI makes cheap attacks scale, so basic hygiene still matters: patching, unique passwords and MFA.
 
-- Considering DeepSeek anyway? Read the [DeepSeek review](/blog/deepseek-review-2026/) for what the app and API include.
-- How attackers abuse AI tools, and how teams test for it: [what AI red teaming is](/blog/what-is-ai-red-teaming-2026/).
+- Considering DeepSeek anyway? Read the [DeepSeek review](/tools/deepseek/) for what the app and API include.
+- How attackers abuse AI tools, and how teams test for it: what AI red teaming is.
 
 ---
 

@@ -66,7 +66,7 @@ It has four thinking levels (low, medium, high by default, and a new xhigh), a *
 
 *Example month is our own math from published list prices; your token mix will differ. Gemini 3.8 Flash goes to $1.50 / $7.50 on January 1, 2027, the same as Hydrogen. See all current prices on our [models page](/models/).*
 
-**Why it matters to you:** Hydrogen is now what answers your Google searches, for free. If you pay for the API, it’s a cheaper default for everyday coding, research and agent jobs; save Carbon for the hardest problems. Compare it with other models in [Gemini pricing explained](/blog/gemini-pricing-explained-2026/), our [Gemini review](/blog/gemini-review-2026/), [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude-2026/) and [Claude vs Gemini for coding](/blog/claude-vs-gemini-for-coding-2026/).
+**Why it matters to you:** Hydrogen is now what answers your Google searches, for free. If you pay for the API, it’s a cheaper default for everyday coding, research and agent jobs; save Carbon for the hardest problems. Compare it with other models in [Gemini pricing explained](/tools/gemini/), our [Gemini review](/tools/gemini/), [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude/) and [Claude vs Gemini for coding](/blog/claude-vs-gemini-for-coding/).
 
 **Sources:** [Google: Introducing Gemini 4 Hydrogen](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/) · [Google Search blog](https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/) · [TechCrunch](https://techcrunch.com/2026/11/12/googles-latest-search-upgrade-promises-better-answers-to-your-most-complicated-questions/)
 
@@ -100,7 +100,7 @@ TechCrunch reports the resignation came days after Huang admitted a romantic aff
 
 Notion says the breach hit **under 1%** of its workspaces: the stolen data included **Notion AI chat transcripts** used for its Insights feature, mostly not labeled with who wrote them. Notion disconnected from Fireworks on November 3, disabled Insights, stopped serving open-weight models through Fireworks, contacted affected customers on November 9, and on November 11 revoked exposed Notion API keys found in affected messages.
 
-**Why it matters to you:** Your AI chats can sit with vendors you’ve never heard of. If you use [Notion AI](/tools/notion-ai/) and were contacted, rotate any passwords, API keys or credentials you pasted into it, and don’t paste secrets into any AI chat. See [Notion AI pricing explained](/blog/notion-ai-pricing-explained-2026/).
+**Why it matters to you:** Your AI chats can sit with vendors you’ve never heard of. If you use [Notion AI](/tools/notion-ai/) and were contacted, rotate any passwords, API keys or credentials you pasted into it, and don’t paste secrets into any AI chat. See [Notion AI pricing explained](/tools/notion-ai/).
 
 **Sources:** [TechCrunch](https://techcrunch.com/2026/11/12/cyberattack-on-fireworks-ai-allowed-hackers-to-access-notion-customers-chat-transcripts/) · [Notion](https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor)
 
@@ -139,7 +139,7 @@ Google pitches it for tool selection, policy checks, model routing and grading. 
 
 **Short answer:** United says it will restrict unauthorized third-party AI agents and assistants from booking flights and managing reservations, both on its own platforms and through travel agencies and aggregators. It warns that sharing account logins with AI assistants can lead to unintended purchases, account changes or MileagePlus use, and that some federal rules, like check-in declarations about bags, need a human. TechCrunch notes banks including Bank of America recently told customers not to share passwords with AI assistants.
 
-**Why it matters to you:** AI agents that book travel for you will keep hitting walls like this. Don’t hand your airline or bank login to an AI agent; see [how to create an AI agent without coding](/blog/how-to-create-an-ai-agent-without-coding/) for safer setups.
+**Why it matters to you:** AI agents that book travel for you will keep hitting walls like this. Don’t hand your airline or bank login to an AI agent; see how to create an AI agent without coding for safer setups.
 
 **Sources:** [TechCrunch](https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/) · [CNBC](https://www.cnbc.com/2026/11/11/united-airlines-ai-agents.html)
 
@@ -149,7 +149,7 @@ Google pitches it for tool selection, policy checks, model routing and grading. 
 
 If you use Notion AI, check your admin notices about the Fireworks breach, which exposed chats in under 1% of workspaces. For API users, Gemini 4 Hydrogen is a cheaper default for everyday work. Keep Argon or Carbon for the hardest jobs, and note their prices rise Dec 1.
 
-- Notion AI's plans and data options: [Notion AI review](/blog/notion-ai-review-2026/).
+- Notion AI's plans and data options: [Notion AI review](/tools/notion-ai/).
 - Gemini model prices compared: [AI model comparison](/models/).
 
 ---

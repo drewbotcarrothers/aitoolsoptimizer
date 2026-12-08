@@ -47,7 +47,7 @@ On the same day, CNBC reported that some Anthropic investors now expect its IPO 
 
 The backdrop: the Nasdaq fell more than **5%** on Thursday, November 5, its steepest drop in 19 months, on fears that the midterm results will slow the data center buildout (CNBC, Reuters).
 
-**Why it matters to you:** Both companies are spending enormous sums on compute. Cooler money doesn’t raise your bill today, but it adds pressure to earn more per user, so watch for plan, price and usage-limit changes. Compare options in our [ChatGPT pricing guide](/blog/chatgpt-pricing-explained-2026/), [Claude pricing guide](/blog/claude-pricing-explained-2026/), [ChatGPT alternatives](/blog/chatgpt-alternatives-2026/) and the [models page](/models/).
+**Why it matters to you:** Both companies are spending enormous sums on compute. Cooler money doesn’t raise your bill today, but it adds pressure to earn more per user, so watch for plan, price and usage-limit changes. Compare options in our [ChatGPT pricing guide](/tools/chatgpt/), [Claude pricing guide](/tools/claude/), [ChatGPT alternatives](/blog/chatgpt-alternatives/) and the [models page](/models/).
 
 **Sources:** [Bloomberg](https://www.bloomberg.com/news/articles/2026-11-06/openai-completes-11-billion-portion-of-funding-at-1-25-trillion-value) · [TechCrunch](https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/) · [The Verge](https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation) · [CNBC](https://www.cnbc.com/2026/11/06/investors-brace-for-anthropic-valuation-1point5-trillion-a-stretch.html) · [CNA / Reuters](https://www.channelnewsasia.com/business/openai-gets-11-billion-funding-125-trillion-valuation-source-says-6532301)
 
@@ -135,8 +135,8 @@ Google Health’s Blood Pressure Trends feature gives monthly “High” or “N
 
 There's nothing to change in your toolkit today. The RSA results don't break 2048-bit or larger keys, and the smartwatch hypertension study is research, not a product feature. Airbnb's travel agent is planned for the first half of 2027. For trip planning now, use a general assistant and check every booking detail yourself.
 
-- Assistants for trip planning: [ChatGPT vs Gemini for travel planning](/blog/chatgpt-vs-gemini-for-travel-planning-2026/).
-- When you need cited sources: [Perplexity review](/blog/perplexity-review-2026/).
+- Assistants for trip planning: ChatGPT vs Gemini for travel planning.
+- When you need cited sources: [Perplexity review](/tools/perplexity/).
 
 ---
 

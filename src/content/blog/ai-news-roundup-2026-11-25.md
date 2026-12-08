@@ -40,7 +40,7 @@ The rule comes with it. Under a new **Workspace AI Tools Addendum**, AI agents o
 
 Google’s developer guide adds that Scaled tier MCP usage for Gmail, Calendar and Drive has no daily free allowance and is billed from the first request. Admins get agent access controls, human-in-the-loop confirmation rules for sensitive actions (like reading external files or sharing data), automatic data loss prevention and agent audit logs. The Addendum also bars using agents to scrape Workspace APIs or to store certain derived data for long periods.
 
-**Why it matters to you:** If you connect [Gemini](/tools/gemini/), [Claude](/tools/claude/) or an automation tool like [Zapier](/tools/zapier/), [n8n](/tools/n8n/) or [Make](/tools/make/) to Gmail, Drive or Calendar, how it connects is now set by Google. Light use stays free. Agents that call the REST APIs directly get capped from Feb 1, and heavy agent use can start costing money from Apr 1. New to the protocol? Start with [what MCP is](/blog/what-is-model-context-protocol-2026/).
+**Why it matters to you:** If you connect [Gemini](/tools/gemini/), [Claude](/tools/claude/) or an automation tool like [Zapier](/tools/zapier/), [n8n](/tools/n8n/) or [Make](/tools/make/) to Gmail, Drive or Calendar, how it connects is now set by Google. Light use stays free. Agents that call the REST APIs directly get capped from Feb 1, and heavy agent use can start costing money from Apr 1. New to the protocol? Start with [what MCP is](/blog/what-is-model-context-protocol/).
 
 **Sources:** [Google Workspace Updates](https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html) · [Google for Developers: usage tiers and quotas](https://developers.google.com/workspace/guides/quota-usage-tiers) · [Workspace AI Tools Addendum](https://workspace.google.com/terms/ai-tools/)
 
@@ -64,7 +64,7 @@ With research partner Onava, OpenAI lab-tested small proteins built from 3D desi
 
 Apps can send notifications or sit in your menu bar or system tray. There are three permission levels: **default** (what a browser can do), **app permissions** (things like global shortcuts and notifications) and **full computer access** (run programs and read, change or delete files). Claude asks again after every update, and full access is only for apps you made or, on Team and Enterprise, apps from your organization. Anthropic doesn’t review apps, and app requests count toward your plan’s usage limits. Enterprise has it off until an owner turns it on.
 
-**Why it matters to you:** It’s the easiest way yet to turn a Claude-built helper into a real desktop tool, with no packaging or API key. Keep full access for apps you trust, and see [Claude Pro vs. Max](/blog/claude-pro-vs-max-2026/) if usage limits are a worry.
+**Why it matters to you:** It’s the easiest way yet to turn a Claude-built helper into a real desktop tool, with no packaging or API key. Keep full access for apps you trust, and see [Claude Pro vs. Max](/blog/claude-pro-vs-max/) if usage limits are a worry.
 
 **Sources:** [Claude (Anthropic)](https://claude.com/resources/articles/install-as-app) · [The Verge](https://www.theverge.com/ai-artificial-intelligence/1041882/anthropic-artifact-desktop-apps-mac-windows)
 
@@ -86,7 +86,7 @@ Apps can send notifications or sit in your menu bar or system tray. There are th
 
 **Short answer:** A way to keep a business’s prompts and replies protected even while the model is working on them. On Nov 25, Sam Altman said on X that OpenAI is testing Private Inference with a small group of customers. OpenAI labels it an alpha and says it uses confidential computing (sealed-off hardware) plus strict, verifiable controls. It joins Zero Data Retention with Private Safety Processing, which began rolling out in September, as part of OpenAI Private Intelligence.
 
-**Why it matters to you:** If privacy rules have kept sensitive work off frontier AI, this is the piece to watch. For now it’s a small alpha with no date for wider access. Our guide to [writing an AI data retention policy](/blog/how-to-write-an-ai-data-retention-policy-with-ai-2026/) can help you decide what you’d send in the meantime.
+**Why it matters to you:** If privacy rules have kept sensitive work off frontier AI, this is the piece to watch. For now it’s a small alpha with no date for wider access. Our guide to writing an AI data retention policy can help you decide what you’d send in the meantime.
 
 **Sources:** [The Next Web](https://thenextweb.com/news/openai-private-inference-testing-customers) · [OpenAI Private Intelligence](https://openai.com/form/private-intelligence-interest/)
 
@@ -96,7 +96,7 @@ Apps can send notifications or sit in your menu bar or system tray. There are th
 
 **Short answer:** It’s Midjourney’s new anime-focused model, built with Spellbrush and live since Nov 24 (type `--niji 8` in Discord or pick Niji 8 in the web Version menu). The Niji team calls it the fastest and most coherent Niji model yet, with better spatial prompt following, enough for simple comic pages. A new **edit** feature replaces Niji 6’s character reference, letting you pose the same character into new backgrounds. Short prompts now give more variety and longer prompts less. No benchmarks were published.
 
-**Why it matters to you:** If you make anime-style art or comics in [Midjourney](/tools/midjourney/), consistent characters are back, but expect old prompts to give different results. Check costs in [Midjourney pricing explained](/blog/midjourney-pricing-explained-2026/).
+**Why it matters to you:** If you make anime-style art or comics in [Midjourney](/tools/midjourney/), consistent characters are back, but expect old prompts to give different results. Check costs in [Midjourney pricing explained](/tools/midjourney/).
 
 **Sources:** [Niji Journey blog](https://nijijourney.com/blog/niji-8) · [Midjourney updates](https://www.midjourney.com/updates/announcements)
 
@@ -106,9 +106,9 @@ Apps can send notifications or sit in your menu bar or system tray. There are th
 
 If you have any AI agent, chatbot connector or automation touching Gmail, Drive or Calendar, list what it is and ask the vendor whether it uses Google’s Workspace MCP servers before Feb 1, 2027. Before you click “allow” on any connector or installed app, check what it can do on its own, and save full computer access for tools you built or fully trust. Teams with strict privacy rules can register interest in OpenAI’s alpha, but plan today’s work around the controls you already have.
 
-- Get the basics first: [what the Model Context Protocol is](/blog/what-is-model-context-protocol-2026/).
-- Picking a workflow tool for agents: [Make vs. n8n for AI](/blog/make-vs-n8n-for-ai-2026/).
-- Which assistant fits your Google apps: [Gemini vs. ChatGPT for Google Workspace](/blog/gemini-vs-chatgpt-for-google-workspace-2026/).
+- Get the basics first: [what the Model Context Protocol is](/blog/what-is-model-context-protocol/).
+- Picking a workflow tool for agents: [Make vs. n8n for AI](/blog/make-vs-n8n-for-ai/).
+- Which assistant fits your Google apps: Gemini vs. ChatGPT for Google Workspace.
 
 ---
 

@@ -30,7 +30,7 @@ flowchart TD
   q1 -->|Perform a script you wrote| el["ElevenLabs, then Descript if you edit"]
 ```
 
-Study workflows that use the same notebook, including quizzes, are in [how to study with Gemini Notebook](/blog/gemini-notebook-study-workflows/). The rename from NotebookLM is [NotebookLM is now Gemini Notebook](/blog/notebooklm-is-now-gemini-notebook/). Credit math for the narration path is [ElevenLabs pricing explained](/blog/elevenlabs-pricing-explained-2026/).
+Study workflows that use the same notebook, including quizzes, are in [how to study with Gemini Notebook](/blog/gemini-notebook-study-workflows/). The rename from NotebookLM is [NotebookLM is now Gemini Notebook](/blog/notebooklm-is-now-gemini-notebook/). Credit math for the narration path is [ElevenLabs pricing explained](/tools/elevenlabs/).
 
 ## Path A: a notebook episode from the PDF
 
@@ -69,7 +69,7 @@ This is the path when you want a publishable narration.
 
 A two-host show you script yourself is still Path C. Generate each host, then edit. It is more work than an Audio Overview, and you control the words. That is the reason to do it.
 
-[HeyGen](/tools/heygen/) is the wrong tool if you only need audio. It makes a presenter video. Creator is $29/month. See [best AI tools for YouTubers](/blog/best-ai-tools-for-youtubers-2026/) if the PDF is becoming a video, not a listen.
+[HeyGen](/tools/heygen/) is the wrong tool if you only need audio. It makes a presenter video. Creator is $29/month. See [best AI tools for YouTubers](/blog/best-ai-tools-for-youtubers/) if the PDF is becoming a video, not a listen.
 
 ## Limits that apply to every path
 
@@ -79,7 +79,7 @@ A two-host show you script yourself is still Path C. Generate each host, then ed
 - **Language.** Speechify Premium documents 60-plus languages. An Audio Overview follows the sources you uploaded. If the PDF is in one language, do not expect a polished translation unless the product offers that control and you turned it on.
 - **Region.** Gemini Notebook's free plan is for supported countries. If the product is missing, Plus will not conjure it.
 
-Students building a weekly habit around this should start with the notebook and the free Speechify voices, then read [best AI tools for students](/blog/best-ai-tools-for-students-2026/). Paying for Plus, Speechify Premium, and ElevenLabs in the same month is three products for one PDF.
+Students building a weekly habit around this should start with the notebook and the free Speechify voices, then read [best AI tools for students](/blog/best-ai-tools-for-students/). Paying for Plus, Speechify Premium, and ElevenLabs in the same month is three products for one PDF.
 
 ## FAQ
 

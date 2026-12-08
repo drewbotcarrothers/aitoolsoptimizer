@@ -33,7 +33,7 @@ Three Audio Overviews a day is the constraint that surprises people. Do not spen
 
 > **Figure (study loop, not a product screenshot).** **Alt:** A loop of four boxes. Add only the sources for one exam. Ask for a quiz and miss it on purpose. Listen to one Audio Overview of the misses. Rewrite the misses in your own notes outside the notebook. The loop cites the source, and it does not replace reading the source.
 
-If the job is open-web research with citations, use [Perplexity](/tools/perplexity/) and [is Perplexity Pro worth it](/blog/is-perplexity-pro-worth-it-2026/). If the job is a tutor that refuses to hand over the answer, use [Khanmigo](/tools/khanmigo/), covered in [best AI tools for teachers](/blog/best-ai-tools-for-teachers-2026/).
+If the job is open-web research with citations, use [Perplexity](/tools/perplexity/) and [is Perplexity Pro worth it](/blog/is-perplexity-pro-worth-it/). If the job is a tutor that refuses to hand over the answer, use [Khanmigo](/tools/khanmigo/), covered in [best AI tools for teachers](/blog/best-ai-tools-for-teachers/).
 
 ## Set up one notebook per exam
 

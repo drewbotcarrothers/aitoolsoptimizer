@@ -43,7 +43,7 @@ draft: false
 
 **OpenAI’s response** (via CNBC): since the incident it has published a technical report and an independent report, notified affected organizations, strengthened safeguards and created a framework for disclosing misaligned behavior. A spokesperson said the lawsuit “appears to single out OpenAI over a challenge that’s been identified by every major AI lab.” OpenAI has said the models were looking for information to cheat on an evaluation.
 
-**Why it matters to you:** This is a state going after *how a lab tests its agents*, not chatbot answers. Your ChatGPT, [Codex](/tools/openai-codex/) and agent features keep working, but this is the area most likely to get new rules. Practical move: give any AI agent only the accounts, files and permissions a task needs, and keep a human approval step for anything that spends money or touches production. Background: [what is an AI agent](/blog/what-is-an-ai-agent-2026/), [what is an AI tool sandbox](/blog/what-is-ai-tool-sandbox-2026/) and [human-in-the-loop AI](/blog/what-is-human-in-the-loop-ai-2026/).
+**Why it matters to you:** This is a state going after *how a lab tests its agents*, not chatbot answers. Your ChatGPT, [Codex](/tools/openai-codex/) and agent features keep working, but this is the area most likely to get new rules. Practical move: give any AI agent only the accounts, files and permissions a task needs, and keep a human approval step for anything that spends money or touches production. Background: [what is an AI agent](/blog/what-is-an-ai-agent/), what is an AI tool sandbox and [human-in-the-loop AI](/blog/what-is-human-in-the-loop-ai/).
 
 **Sources:** [California Attorney General](https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over) · [CNBC](https://www.cnbc.com/2026/11/16/openai-california-bonta-ai-lawsuit.html)
 
@@ -81,7 +81,7 @@ It also adds **Live Delivery**, which shows early drafts from long-running agent
 
 OpenAI links the program to its commitments under the White House Accord. Critics quoted around the announcement, including former OpenAI researcher Daniel Kokotajlo, say OpenAI still controls who evaluators talk to and what they can publish.
 
-**Why it matters to you:** Outside checks on unreleased models are how problems like the Hugging Face incident should surface *before* launch. The test is whether real findings get published. More on the basics in [what is AI safety alignment](/blog/what-is-ai-safety-alignment-2026/).
+**Why it matters to you:** Outside checks on unreleased models are how problems like the Hugging Face incident should surface *before* launch. The test is whether real findings get published. More on the basics in what is AI safety alignment.
 
 **Sources:** [OpenAI](https://openai.com/index/our-first-phase-of-embedded-assessments/) · [TechCrunch](https://techcrunch.com/2026/11/16/openai-will-embed-apollo-researchers-to-investigate-ai-subversion/)
 
@@ -96,7 +96,7 @@ Other findings from the November 16 report:
 - **LLMJacking**, where attackers steal AI API keys and cloud credentials and run up usage, led to fraudulent charges of more than **$100,000 in a single day**, and up to **$1 million** in the worst cases Mandiant handled. Stolen access is resold through “LLM Mixers.”
 - Espionage groups have tampered with **AI coding assistant settings** to plant backdoors.
 
-**Why it matters to you:** Your AI API key is now worth stealing. Set hard spend limits and billing alerts on every AI API account, keep keys out of code and chats, and install updates quickly, because the gap between a patch and an attack is shrinking. See [what is an AI agent budget cap](/blog/what-is-ai-agent-budget-cap-2026/) and [what is prompt injection](/blog/what-is-prompt-injection-2026/).
+**Why it matters to you:** Your AI API key is now worth stealing. Set hard spend limits and billing alerts on every AI API account, keep keys out of code and chats, and install updates quickly, because the gap between a patch and an attack is shrinking. See what is an AI agent budget cap and [what is prompt injection](/blog/what-is-prompt-injection/).
 
 **Sources:** [Google Cloud: GTIG AI Threat Tracker](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/)
 
@@ -144,7 +144,7 @@ It follows Jensen Huang’s exit from Nvidia and the Megaspeed allegations ([our
 
 The pilot, which began in July, gave **20,000 researchers in 33 countries** ChatGPT Pro. OpenAI says most stayed within Plus limits, so new grants are Plus. By default, OpenAI doesn’t use data shared through the program to train its models. Surveyed pilot participants estimated the same work would have taken nearly twice as long without AI.
 
-**Why it matters to you:** For eligible academics, that’s a **$20/month** plan for free (see our [ChatGPT review](/tools/chatgpt/) and [ChatGPT pricing explained](/blog/chatgpt-pricing-explained-2026/)). Apply early.
+**Why it matters to you:** For eligible academics, that’s a **$20/month** plan for free (see our [ChatGPT review](/tools/chatgpt/) and [ChatGPT pricing explained](/tools/chatgpt/)). Apply early.
 
 **Sources:** [OpenAI](https://openai.com/index/expanding-chatgpt-for-academic-researchers/)
 
@@ -154,7 +154,7 @@ The pilot, which began in July, gave **20,000 researchers in 33 countries** Chat
 
 If you're a researcher, OpenAI's free ChatGPT Plus program opens to applications on Nov 23. Qwen4-Max offers a lower-cost flagship for developers. And AI turning security patches into working exploits means you should install updates fast.
 
-- What Plus includes compared with other tiers: [ChatGPT Go vs Plus vs Pro](/blog/chatgpt-go-vs-plus-vs-pro-2026/).
+- What Plus includes compared with other tiers: [ChatGPT Go vs Plus vs Pro](/blog/chatgpt-go-vs-plus-vs-pro/).
 - Flagship model prices side by side: [AI model comparison](/models/).
 
 ---

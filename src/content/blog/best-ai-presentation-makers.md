@@ -11,7 +11,7 @@ draft: false
 
 **Draft the story in [Gamma](/tools/gamma/) if you want a finished-looking deck in a browser. Stay inside PowerPoint or Google Slides with [Plus AI](/tools/plus-ai/) if that is where the file has to live. Use [Beautiful.ai](/tools/beautiful-ai/) when every slide must obey a layout system. Use [Canva](/tools/canva/) when the deck is one asset in a pile of social graphics.**
 
-Prices are US list prices last verified October 16, 2026. We did not score slide taste. The fit table records where each product puts the file and what the published plan includes. A pitch that can be a new card deck from an outline you wrote, versus Smart Slides and a PowerPoint file, is [Gamma vs Beautiful.ai for pitch decks](/blog/gamma-vs-beautiful-ai-for-pitch-decks-2026/).
+Prices are US list prices last verified October 16, 2026. We did not score slide taste. The fit table records where each product puts the file and what the published plan includes. A pitch that can be a new card deck from an outline you wrote, versus Smart Slides and a PowerPoint file, is Gamma vs Beautiful.ai for pitch decks.
 
 ## Which presentation tool to open
 
@@ -105,7 +105,7 @@ Magic Studio features change under fair-use limits. Confirm the current AI allow
 
 1. Write the argument in six lines before you open the tool. The model will not find your point.
 2. Generate once. Then delete half the slides. AI decks are long because length is cheap.
-3. Replace every invented statistic. If you need research, use a cited assistant and the method in [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude-2026/), or a search-visibility tool from the [SEO guide](/blog/best-ai-seo-tools-2026/) if the deck is about your own rankings.
+3. Replace every invented statistic. If you need research, use a cited assistant and the method in [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude/), or a search-visibility tool from the [SEO guide](/blog/best-ai-seo-tools/) if the deck is about your own rankings.
 4. Put real screenshots and your logo in yourself. Do not ask the model to imitate a product UI and then present it as the product.
 5. If the file must survive someone else’s template, rebuild the keeper slides in Plus AI or export to PowerPoint and fix the master.
 

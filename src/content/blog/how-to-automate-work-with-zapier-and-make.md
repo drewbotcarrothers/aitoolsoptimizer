@@ -32,7 +32,7 @@ flowchart TD
   human --> plan["Buy the tier that covers the count"]
 ```
 
-Product reviews: [Zapier](/blog/zapier-review-2026/) and [Make](/blog/make-com-review-2026/). Agents that are a role rather than a flowchart are in [how to create an AI agent without coding](/blog/how-to-create-an-ai-agent-without-coding/).
+Product reviews: [Zapier](/tools/zapier/) and [Make](/tools/make/). Agents that are a role rather than a flowchart are in how to create an AI agent without coding.
 
 ## Build 1: a lead lands in a sheet and a private Slack note
 
@@ -62,11 +62,11 @@ The Slack message should ask a person to send the reply, or it should save a dra
 
 A Path or a Filter on Zapier can skip junk without spending a task. Use that for "email is empty" and "label is other." A router on Make can do the same split without a credit for the router itself.
 
-Team features are not required for this build. Zapier Team at $69/month annual is shared folders, roles, and SAML SSO. Make Teams starts at $29/month annual at the 10,000-credit tier. Buy them when a second person must edit the connection, not when the first Zap feels important. If your company needs Make at scale, start with [how Make Enterprise pricing works](/blog/make-enterprise-pricing-explained-2026/).
+Team features are not required for this build. Zapier Team at $69/month annual is shared folders, roles, and SAML SSO. Make Teams starts at $29/month annual at the 10,000-credit tier. Buy them when a second person must edit the connection, not when the first Zap feels important. If your company needs Make at scale, start with [how Make Enterprise pricing works](/tools/make/).
 
 ## Where n8n, Lindy, and Manus fit
 
-[n8n](/tools/n8n/) charges cloud plans per workflow execution, and the self-hosted Community Edition is free. Cloud Starter was €20/month billed annually in the currency displayed to us. Use n8n when a developer will own the scenario or the data has to stay on your server. The review is [n8n Cloud](/blog/n8n-cloud-review-2026/). This guide does not convert that euro price into dollars.
+[n8n](/tools/n8n/) charges cloud plans per workflow execution, and the self-hosted Community Edition is free. Cloud Starter was €20/month billed annually in the currency displayed to us. Use n8n when a developer will own the scenario or the data has to stay on your server. The review is [n8n Cloud](/tools/n8n/). This guide does not convert that euro price into dollars.
 
 [Lindy](/tools/lindy/) and [Manus](/tools/manus/) are agents. Use them when you cannot draw the modules in advance. Lindy's trial is $50 in credits for 7 days, no card, then Team from $49.99/month. Manus Free includes 300 refresh credits a day, and Pro starts at $20/month. They are a worse fit than Zapier for a flow a client will ask you to diagram.
 

@@ -50,7 +50,7 @@ Two details matter more than the top scores. First, at **High** effort Fable 5.2
 
 Anthropic’s prerelease claims include solving two open black-hole physics problems, designing three working electronic devices and formalizing Fermat’s Last Theorem in **30 hours** with about 1,000 Fable 5.2 agents. This week, eligible paid plans get extra Fable usage (one to three Fable resets, and Fable counted for up to 50% of weekly limits on Pro and standard Team seats). Developers can use `claude-fable-5-2` on the Claude Platform, AWS, Google Cloud and Microsoft Azure.
 
-**Why it matters to you:** The price cut makes Fable easier to justify for long agent runs, but it’s not your new default. Anthropic recommends starting with Opus 5.5 and moving up only when a task needs it. See our [Claude pricing guide](/blog/claude-pricing-explained-2026/), [Anthropic API pricing](/blog/anthropic-api-pricing-explained-2026/) and [Claude Code review](/blog/claude-code-review-2026/).
+**Why it matters to you:** The price cut makes Fable easier to justify for long agent runs, but it’s not your new default. Anthropic recommends starting with Opus 5.5 and moving up only when a task needs it. See our [Claude pricing guide](/tools/claude/), [Anthropic API pricing](/blog/anthropic-api-pricing-explained/) and [Claude Code review](/tools/claude-code/).
 
 **Sources:** [Anthropic](https://www.anthropic.com/claude-fable-and-mythos-5-2) · [Claude pricing docs](https://platform.claude.com/docs/en/about-claude/pricing) · [The Verge](https://www.theverge.com/ai-artificial-intelligence/1030005/anthropic-claude-fable-mythos-5-2) · [VentureBeat](https://venturebeat.com/technology/anthropic-releases-claude-fable-5-2-and-mythos-5-2-pairing-new-record-high-benchmarks-with-20-api-cost-reduction)
 
@@ -70,7 +70,7 @@ Anthropic’s prerelease claims include solving two open black-hole physics prob
 
 Ember’s cached input is **$0.004** per million tokens, 60% cheaper than its rivals’, and it uses fewer output tokens, which is where the per-task savings come from. Its weak spot is knowledge: it declines to answer 64% of AA-Omniscience questions, which keeps its hallucination rate at 17.4%. Meta’s pitch: “Muse Wonder plans, Muse Ember handles the volume.”
 
-**Why it matters to you:** If you run lots of small agent steps, a cheaper sub-agent model cuts the bill more than a cheaper flagship does. See [Meta AI](/tools/meta-ai/) and our [Meta AI pricing guide](/blog/meta-ai-pricing-explained-2026/).
+**Why it matters to you:** If you run lots of small agent steps, a cheaper sub-agent model cuts the bill more than a cheaper flagship does. See [Meta AI](/tools/meta-ai/) and our [Meta AI pricing guide](/tools/meta-ai/).
 
 **Sources:** [Meta](https://dev.meta.ai/models/muse-ember) · [TechCrunch](https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/) · [Artificial Analysis](https://artificialanalysis.ai/articles/meta-s-muse-ember-is-the-cheapest-model-scoring-36-on-the-intelligence-index)
 
@@ -97,7 +97,7 @@ Ember’s cached input is **$0.004** per million tokens, 60% cheaper than its ri
 
 Google didn’t publish absolute specs, prices or regions for either system.
 
-**Why it matters to you:** Long-context and private-data workloads are where cloud AI is heading, and this is the hardware behind [Gemini](/tools/gemini/) and Google Cloud. See our [Gemini pricing guide](/blog/gemini-pricing-explained-2026/).
+**Why it matters to you:** Long-context and private-data workloads are where cloud AI is heading, and this is the hardware behind [Gemini](/tools/gemini/) and Google Cloud. See our [Gemini pricing guide](/tools/gemini/).
 
 **Sources:** [Google](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/) · [The Verge](https://www.theverge.com/ai-artificial-intelligence/1029670/google-announced-two-new-versions-of-its-eighth-gen-ai-chips) · [SiliconANGLE](https://siliconangle.com/2026/11/09/google-advances-agentic-ai-custom-silicon-expanding-tpu-family-with-8tx-and-8i-max/)
 
@@ -107,7 +107,7 @@ Google didn’t publish absolute specs, prices or regions for either system.
 
 **Short answer:** Yes, as of today. OpenAI says ChatGPT Enterprise is available in **AWS Marketplace**, so organizations can buy it through their existing AWS billing and apply eligible spend toward AWS commitments. AWS buyers get the same models and features as buying from OpenAI directly, including ChatGPT Work, Codex and dots, and eligible customers can also get ChatGPT for Healthcare and ChatGPT for Financial Services. OpenAI says more than **1.2 billion** people use ChatGPT each week.
 
-**Why it matters to you:** If your company already runs on AWS, getting [ChatGPT](/tools/chatgpt/) Enterprise approved may now be a procurement step, not a new vendor contract. See our [ChatGPT Enterprise pricing guide](/blog/chatgpt-enterprise-pricing-explained-2026/).
+**Why it matters to you:** If your company already runs on AWS, getting [ChatGPT](/tools/chatgpt/) Enterprise approved may now be a procurement step, not a new vendor contract. See our [ChatGPT Enterprise pricing guide](/tools/chatgpt/).
 
 **Sources:** [OpenAI](https://openai.com/index/chatgpt-enterprise-aws-marketplace/)
 
@@ -128,7 +128,7 @@ Google didn’t publish absolute specs, prices or regions for either system.
 Model prices keep splitting into tiers. Meta's Muse Ember is very cheap for simple tasks, while Claude Fable 5.2 sits at the premium end. Match the model to the job: cheap models for drafts and sorting, premium models for hard reasoning. If you buy through AWS, you can now get ChatGPT Enterprise on your existing AWS bill.
 
 - Per-token prices side by side: [AI model comparison](/models/).
-- Anthropic's model rates: [Anthropic API pricing explained](/blog/anthropic-api-pricing-explained-2026/).
+- Anthropic's model rates: [Anthropic API pricing explained](/blog/anthropic-api-pricing-explained/).
 
 ---
 

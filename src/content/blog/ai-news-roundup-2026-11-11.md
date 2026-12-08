@@ -18,7 +18,7 @@ draft: false
 - **Runway** opened **Praxis-1**, its 27B world action model for robots, under **Apache 2.0**.
 - **New York** opened **RAISE Act** registration for large frontier AI developers, due **January 1, 2027**.
 
-**Today’s take:** Claude is turning into an office suite. If you already pay for [Claude](/tools/claude/) (Pro is **$20 a month**, or **$17** on annual billing, per our [Claude pricing guide](/blog/claude-pricing-explained-2026/)), you just got an AI spreadsheet and a team whiteboard at no extra cost. Use them for simple trackers and planning boards before you pay for another app. But Anthropic says Sheets is basic for now, so real Excel work still belongs in Excel.
+**Today’s take:** Claude is turning into an office suite. If you already pay for [Claude](/tools/claude/) (Pro is **$20 a month**, or **$17** on annual billing, per our [Claude pricing guide](/tools/claude/)), you just got an AI spreadsheet and a team whiteboard at no extra cost. Use them for simple trackers and planning boards before you pay for another app. But Anthropic says Sheets is basic for now, so real Excel work still belongs in Excel.
 
 <div class="video-embed" style="position:relative;width:100%;max-width:960px;aspect-ratio:16/9;margin:1.5rem 0;border-radius:12px;overflow:hidden;background:#000;">
   <iframe src="https://www.youtube-nocookie.com/embed/eB-yYtGd80A" title="Claude Sheets: Do You Still Need Excel?" style="position:absolute;inset:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -47,7 +47,7 @@ draft: false
 
 TechCrunch frames this as Anthropic and OpenAI racing to turn their chatbots into office suites against Microsoft and Google.
 
-**Why it matters to you:** If you pay for Claude, test Sheets and Whiteboards on one real tracker or planning session this week. They may replace a separate whiteboard or simple spreadsheet tool. Keep [Microsoft Copilot](/tools/microsoft-copilot/) or Excel for heavy formula work; see [best AI for Excel and Google Sheets](/blog/best-ai-for-excel-and-google-sheets-2026/), [ChatGPT vs Claude for Excel analysis](/blog/chatgpt-vs-claude-for-excel-analysis-2026/), [Claude Team pricing](/blog/claude-team-pricing-explained-2026/) and our [Claude review](/blog/claude-review-2026/). For meeting notes, compare [the best AI meeting notetakers](/blog/best-ai-meeting-notetakers/).
+**Why it matters to you:** If you pay for Claude, test Sheets and Whiteboards on one real tracker or planning session this week. They may replace a separate whiteboard or simple spreadsheet tool. Keep [Microsoft Copilot](/tools/microsoft-copilot/) or Excel for heavy formula work; see [best AI for Excel and Google Sheets](/blog/best-ai-for-excel-and-google-sheets/), [ChatGPT vs Claude for Excel analysis](/blog/chatgpt-vs-claude-for-excel-analysis/), [Claude Team pricing](/tools/claude/) and our [Claude review](/tools/claude/). For meeting notes, compare [the best AI meeting notetakers](/blog/best-ai-meeting-notetakers/).
 
 **Sources:** [Claude (Anthropic)](https://claude.com/resources/articles/sheets-whiteboards-data) · [Claude: interactive connectors](https://claude.com/resources/articles/interactive-connectors-full-tool) · [TechCrunch](https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/)
 
@@ -90,7 +90,7 @@ The catch: it’s **Token Plan only** (no pay-as-you-go), and the preview runs f
 
 **Short answer:** The first post-trained model on its ERNIE 5.5 Flash Base: **280B** total parameters with **14B** active and a **1M-token** context, aimed at coding, 3D modeling, knowledge work and content creation. The API is live on Baidu’s Qianfan platform, and Baidu says the weights “will be open-sourced under Apache 2.0 soon”. Baidu calls it an intermediate checkpoint whose capabilities may still fall short in places.
 
-**Why it matters to you:** A large model with a small active size is cheaper to run, so if the weights ship it becomes another self-hosting option. Until then it’s API-only. New to open weights? Start with [what open-source AI means](/blog/what-is-open-source-ai-2026/).
+**Why it matters to you:** A large model with a small active size is cheaper to run, so if the weights ship it becomes another self-hosting option. Until then it’s API-only. New to open weights? Start with [what open-source AI means](/blog/what-is-open-source-ai/).
 
 **Sources:** [Baidu ERNIE](https://ernie.baidu.com/release/ernie-5-5-flash-preview/)
 
@@ -119,7 +119,7 @@ The catch: it’s **Token Plan only** (no pay-as-you-go), and the preview runs f
 
 It’s on GitHub, Hugging Face (with LeRobot support) and vLLM-Omni, and runs on NVIDIA hardware from H100/B200 data center GPUs to an RTX 5090 or Jetson Thor.
 
-**Why it matters to you:** [Runway](/tools/runway/), best known for AI video, is handing robotics developers a free commercial model. See our [Runway review](/blog/runway-review-2026/).
+**Why it matters to you:** [Runway](/tools/runway/), best known for AI video, is handing robotics developers a free commercial model. See our [Runway review](/tools/runway/).
 
 **Sources:** [Runway](https://runway.com/news/company-news/praxis-1-is-now-available)
 
@@ -139,8 +139,8 @@ It’s on GitHub, Hugging Face (with LeRobot support) and vLLM-Omni, and runs on
 
 If you pay for Claude, Sheets, Whiteboards and Data are now included on every paid plan. Try them before you pay for a separate spreadsheet or whiteboard AI. Qwen4-Max's preview ends after Nov 25, so don't build anything on it yet.
 
-- What each Claude plan includes: [Claude pricing explained](/blog/claude-pricing-explained-2026/).
-- Is Claude the right assistant for you: [Claude review](/blog/claude-review-2026/).
+- What each Claude plan includes: [Claude pricing explained](/tools/claude/).
+- Is Claude the right assistant for you: [Claude review](/tools/claude/).
 
 ---
 

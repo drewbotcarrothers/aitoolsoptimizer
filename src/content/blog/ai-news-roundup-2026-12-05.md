@@ -100,7 +100,7 @@ The cases stem from incidents the companies disclosed themselves: OpenAI said in
 
 **Short answer:** **$78 billion.** Cognition said on **Dec 3** it raised more than **$3 billion**, led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir, three months after it was valued at $48 billion (TechCrunch). Cognition says its revenue run rate grew from nearly **$900 million** in September to more than **$1.4 billion**, and that Devin sessions are up to 40% more cost-efficient. It plans to focus on Devin Bots that work like a team of coworkers and on security; about 20% of Devin sessions now involve security work.
 
-**Why it matters to you:** Coding agents are where AI money is flowing. If you use [Devin](/tools/devin-desktop/), expect more team-style bots and security scanning, and check our [Devin pricing breakdown](/blog/devin-desktop-pricing-explained-2026/) before you scale up.
+**Why it matters to you:** Coding agents are where AI money is flowing. If you use [Devin](/tools/devin-desktop/), expect more team-style bots and security scanning, and check our [Devin pricing breakdown](/tools/devin-desktop/) before you scale up.
 
 **Sources:** [Cognition](https://cognition.com/blog/cognition-at-78b) · [TechCrunch](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/)
 
@@ -130,8 +130,8 @@ The cases stem from incidents the companies disclosed themselves: OpenAI said in
 
 If you’ve been sending sensitive documents or bulk tasks to a paid cloud model, this is a good week to test a local model on a copy of that work and see which jobs it handles well enough. Keep the frontier subscriptions for the hard problems, and check anything important, whoever or whatever wrote it. If you buy AI tools for a team, add encryption plans and agent safeguards to the questions you ask vendors.
 
-- Learn what “open weights” actually lets you do in our explainer on [what open-source AI really means](/blog/what-is-open-source-ai-2026/).
-- See why output tokens drive your bill in our guide to [how AI tokens are counted and priced](/blog/what-are-ai-tokens-explained-2026/).
+- Learn what “open weights” actually lets you do in our explainer on [what open-source AI really means](/blog/what-is-open-source-ai/).
+- See why output tokens drive your bill in our guide to [how AI tokens are counted and priced](/blog/what-are-ai-tokens-explained/).
 - Compare context windows and token prices across providers on our [AI model comparison page](/models/).
 
 ---

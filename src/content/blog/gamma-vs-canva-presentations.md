@@ -49,7 +49,7 @@ Gamma's own approximate costs: about 1–3 credits to generate a card, and image
 
 Magic Studio limits are fair-use limits, not a published "N slides per month" cap. Do not treat "10× Free" as a number of decks. Check the allowance inside the product if slide generation is the only feature you came for.
 
-**Choose Canva** when the person making the deck also makes the social cut and the handout, and the brand kit should be the same. **Leave Canva** when you wanted a dedicated slide generator and you will never open the rest of the editor. Gamma Plus at $9 is the tighter bill for that person. A real-estate version of this split is in [best AI tools for real estate agents](/blog/best-ai-tools-for-real-estate-agents-2026/).
+**Choose Canva** when the person making the deck also makes the social cut and the handout, and the brand kit should be the same. **Leave Canva** when you wanted a dedicated slide generator and you will never open the rest of the editor. Gamma Plus at $9 is the tighter bill for that person. A real-estate version of this split is in [best AI tools for real estate agents](/blog/best-ai-tools-for-real-estate-agents/).
 
 ## Where people pick the wrong one
 
@@ -75,7 +75,7 @@ Magic Studio limits are fair-use limits, not a published "N slides per month" ca
 
 1. Write six lines of argument before you generate. The tool will not find the point.
 2. Generate once. Delete half the slides. Length is cheap, so the draft is long.
-3. Replace every statistic the model introduced. If the deck depends on research, use a cited assistant and the method in [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude-2026/).
+3. Replace every statistic the model introduced. If the deck depends on research, use a cited assistant and the method in [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude/).
 4. Put real screenshots and your logo in yourself.
 5. If someone else must own the file in PowerPoint, rebuild the keepers there instead of emailing a link they cannot govern.
 

@@ -112,9 +112,9 @@ Siri AI is in beta on Apple Intelligence devices running iOS 27.2 or later (and 
 
 The labs slowing down won’t change the tools you use this week, so choose them for what they do today instead of waiting on the next model. The changes you can act on now are small: look for Google’s new training switch in My Activity, and if you or your team built anything on OpenAI’s Agent Builder or Evals, confirm it still runs. When an AI answer cites a news outlet, open the link before you trust or share it.
 
-- Weigh today’s Claude on its current strengths in our [Claude review](/blog/claude-review-2026/).
-- Understand what labs mean by alignment with our [AI safety and alignment explainer](/blog/what-is-ai-safety-alignment-2026/).
-- See what powers photo and video search like Clipstral in [what embeddings are](/blog/what-is-embeddings-in-ai-2026/).
+- Weigh today’s Claude on its current strengths in our [Claude review](/tools/claude/).
+- Understand what labs mean by alignment with our AI safety and alignment explainer.
+- See what powers photo and video search like Clipstral in [what embeddings are](/blog/what-is-embeddings-in-ai/).
 
 ---
 

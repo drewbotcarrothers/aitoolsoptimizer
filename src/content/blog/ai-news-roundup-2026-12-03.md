@@ -121,7 +121,7 @@ The enhanced Salesforce plugin, the Tableau plugin and MuleSoft MCP Bridge are a
 
 **Short answer:** Yes, in preview. On **Dec 3**, Google added `system_input` steps to the Gemini API’s Interactions API, so developers can send new system instructions or add and remove function tools in the middle of a session without invalidating the prompt cache. It works with all Gemini 4 models (Carbon, Neon and Hydrogen), costs nothing extra beyond normal input tokens, and the newest instruction wins when rules conflict. Google says apps should still authorize every tool call on the backend.
 
-**Why it matters to you:** If you build long-running [Gemini](/tools/gemini/) agents, you may cut cost and latency when permissions change mid-task. New to the concept? See [what a system prompt is](/blog/what-is-a-system-prompt-2026/).
+**Why it matters to you:** If you build long-running [Gemini](/tools/gemini/) agents, you may cut cost and latency when permissions change mid-task. New to the concept? See [what a system prompt is](/blog/what-is-a-system-prompt/).
 
 **Sources:** [Google blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/) · [Gemini API release notes](https://aistudio.google.com/docs/changelog)
 
@@ -141,8 +141,8 @@ The enhanced Salesforce plugin, the Tableau plugin and MuleSoft MCP Bridge are a
 
 Security is the common thread today: the encryption under the internet is getting an earlier upgrade, and attackers are already using agents to look for loose keys. For most people that means turning on automatic updates and moving on. If you build with AI APIs or run company systems, this is a good week to rotate old keys, ask vendors when they’ll be post-quantum, and make sure your coding tools don’t depend on one model you can’t swap out.
 
-- Check how your editor stacks up against other options in our [Cursor alternatives guide](/blog/cursor-alternatives-2026/).
-- Set up safer AI workflows with our list of [AI tools for security engineers](/blog/best-ai-tools-for-security-engineers-2026/).
+- Check how your editor stacks up against other options in our [Cursor alternatives guide](/blog/cursor-alternatives/).
+- Set up safer AI workflows with our list of AI tools for security engineers.
 - Compare prices and context windows across providers on our [AI model comparison page](/models/).
 
 ---

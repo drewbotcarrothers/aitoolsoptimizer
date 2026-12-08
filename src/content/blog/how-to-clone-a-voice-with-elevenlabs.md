@@ -20,11 +20,11 @@ Answer these before you open the product:
 1. **Whose voice is it?** Yours, or someone who has agreed in writing if money, ads, or a public post is involved. A tool that accepts an upload is not permission.
 2. **Will the audio earn money or promote a product?** Then Free is the wrong plan to publish from. Starter is the first plan with a commercial license.
 3. **Do you need a professional clone, or a quick instant clone?** Professional Voice Cloning starts on Creator. Scale includes 3 professional clones. Business includes 10. Do not expect the professional feature on Free or Starter.
-4. **Is a library voice enough?** If it is, do not buy Creator. Starter at $6/month already covers commercial narration. The plan ladder is [ElevenLabs review](/blog/elevenlabs-review-2026/).
+4. **Is a library voice enough?** If it is, do not buy Creator. Starter at $6/month already covers commercial narration. The plan ladder is [ElevenLabs review](/tools/elevenlabs/).
 
 > **Figure (consent diagram, not a product screenshot).** **Alt:** Three gates in a row. Permission from the person. Then the plan: instant cloning on lower tiers, Professional Voice Cloning from Creator at $22 a month. Then the license: commercial publish starts at Starter, $6 a month. A blocked path shows a public figure, a client, or a coworker with no agreement.
 
-If the voice is a recording you can simply clean, stop and use [Descript](/tools/descript/). If the contract has to quote a price per character, use [Murf AI](/tools/murf-ai/). That path is in [ElevenLabs alternatives](/blog/elevenlabs-alternatives-2026/). To use a cloned voice in an app, check [how the ElevenLabs API bills text to speech](/blog/elevenlabs-api-pricing-explained-2026/) before you wire it in.
+If the voice is a recording you can simply clean, stop and use [Descript](/tools/descript/). If the contract has to quote a price per character, use [Murf AI](/tools/murf-ai/). That path is in [ElevenLabs alternatives](/blog/elevenlabs-alternatives/). To use a cloned voice in an app, check [how the ElevenLabs API bills text to speech](/blog/elevenlabs-api-pricing-explained/) before you wire it in.
 
 ## What the plans allow you to do
 
@@ -59,8 +59,8 @@ Keep the project. Regenerating a paragraph later spends credits again. Fix the l
 
 - A celebrity, a politician, a coworker, or a client who has not agreed.
 - A support line that pretends the clone is the real person. ElevenAgents is a disclosed voice-agent product. Impersonation is not a feature.
-- A song. That is [Suno](/tools/suno/), reviewed in [Suno review](/blog/suno-review-2026/).
-- A face. [HeyGen](/tools/heygen/) Creator at $29/month includes voice cloning for avatar video. Compare presenters in [HeyGen vs Synthesia](/blog/heygen-vs-synthesia-2026/).
+- A song. That is [Suno](/tools/suno/), reviewed in [Suno review](/tools/suno/).
+- A face. [HeyGen](/tools/heygen/) Creator at $29/month includes voice cloning for avatar video. Compare presenters in [HeyGen vs Synthesia](/blog/heygen-vs-synthesia/).
 - Listening to a PDF. [Speechify](/tools/speechify/) is the listening tool.
 
 The faceless YouTube path that uses a narrator without pretending the voice is a specific private person is [how to start a faceless YouTube channel](/blog/start-faceless-youtube-channel-with-ai/).

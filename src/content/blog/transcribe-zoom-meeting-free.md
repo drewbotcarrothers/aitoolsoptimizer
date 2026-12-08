@@ -23,7 +23,7 @@ Steps and limits below come from Zoom's help center, read October 24, 2026, and 
 
 > **Figure (three-path diagram, not a product screenshot).** **Alt:** Path one stays inside Zoom and saves a text file if Transcript is in the More menu. Path two invites Fathom and keeps the notes in Fathom. Path three records to the computer, then uploads the audio to Otter or tl;dv. A paid Zoom cloud transcript is shown as a separate path you do not need for these three.
 
-The paid comparison of these notetakers is [Otter vs Fireflies vs Fathom vs Granola](/blog/best-ai-meeting-notetakers/). A wider free-plan list, including Meet and Teams, is [the best free AI note takers in 2026](/blog/best-free-ai-note-takers-2026/).
+The paid comparison of these notetakers is [Otter vs Fireflies vs Fathom vs Granola](/blog/best-ai-meeting-notetakers/). A wider free-plan list, including Meet and Teams, is [the best free AI note takers in 2026](/blog/best-free-ai-note-takers/).
 
 ## Method 1: Zoom's meeting transcript, saved as text
 

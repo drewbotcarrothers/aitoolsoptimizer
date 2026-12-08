@@ -24,11 +24,11 @@ Prices below are US list prices. Voice, music, and editor prices were taken from
 | 5. Music | Beds and stingers you have rights to | [Suno](/tools/suno/) | Pro is $8/month on yearly billing ($11 monthly) for commercial rights |
 | 6. Thumbnails | Type and stills | [Canva](/tools/canva/) | Free is enough for many thumbnails. Pro is $18/month or $180/year |
 | 7. Shorts | Cut one long video into clips | [Opus Clip](/tools/opusclip/) | Free is 60 credits/month. Starter is $15/month |
-| 8. A presenter, still faceless to the camera you own | Avatar video | [HeyGen](/tools/heygen/) | Creator is $29/month. See [HeyGen vs Synthesia](/blog/heygen-vs-synthesia-2026/) |
+| 8. A presenter, still faceless to the camera you own | Avatar video | [HeyGen](/tools/heygen/) | Creator is $29/month. See [HeyGen vs Synthesia](/blog/heygen-vs-synthesia/) |
 
 > **Figure (production diagram, not a product screenshot).** **Alt:** A line of six boxes. Research notes go into ChatGPT or Claude and come out as a script plus a source list. The script goes to ElevenLabs. The voice file goes to CapCut or invideo. Suno supplies music only on a plan with commercial rights. Opus Clip cuts Shorts from the finished long video. A human checks facts before upload.
 
-Voice options in more depth are in [best AI voice generators](/blog/best-ai-voice-generators/). Clip generators and avatar tools are in [best AI video generators](/blog/best-ai-video-generators-2026/). Thumbnail stills that are generated rather than designed sit in [the image-generator guide](/blog/ai-image-generators-beginners-guide/).
+Voice options in more depth are in [best AI voice generators](/blog/best-ai-voice-generators/). Clip generators and avatar tools are in [best AI video generators](/blog/best-ai-video-generators/). Thumbnail stills that are generated rather than designed sit in [the image-generator guide](/blog/ai-image-generators-beginners-guide/).
 
 ## Step 1: Pick a series, not a niche adjective
 
@@ -66,7 +66,7 @@ Copyright still applies to music, footage, and a cloned voice. ElevenLabs and Su
 
 [invideo AI](/tools/invideo-ai/) is a prompt-to-video seat, not a confirmed permanent free plan. Starter is $20/seat monthly or $10/seat on annual billing, with 400 credits. Use it when you want a draft timeline. Use CapCut when you want control of every cut.
 
-[HeyGen](/tools/heygen/) is optional. It is the right tool when the video is a presenter and you do not want to film. It is the wrong default for a screen tutorial. The head-to-head with Synthesia is [HeyGen vs Synthesia](/blog/heygen-vs-synthesia-2026/).
+[HeyGen](/tools/heygen/) is optional. It is the right tool when the video is a presenter and you do not want to film. It is the wrong default for a screen tutorial. The head-to-head with Synthesia is [HeyGen vs Synthesia](/blog/heygen-vs-synthesia/).
 
 ## Step 4: Publish one repeatable episode, then cut Shorts
 
@@ -114,7 +114,7 @@ Script help can stay on a free assistant. The two licenses people skip are voice
 
 ### Should I use an AI avatar?
 
-Use [HeyGen](/tools/heygen/) or [Synthesia](/tools/synthesia/) when the format is a person speaking to camera and filming is the bottleneck. Skip the avatar when the value is a screen recording, a chart, or a document. Compare the two in [HeyGen vs Synthesia](/blog/heygen-vs-synthesia-2026/).
+Use [HeyGen](/tools/heygen/) or [Synthesia](/tools/synthesia/) when the format is a person speaking to camera and filming is the bottleneck. Skip the avatar when the value is a screen recording, a chart, or a document. Compare the two in [HeyGen vs Synthesia](/blog/heygen-vs-synthesia/).
 
 ## Last verified
 

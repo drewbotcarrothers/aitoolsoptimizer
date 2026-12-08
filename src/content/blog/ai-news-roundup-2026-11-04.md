@@ -49,7 +49,7 @@ OpenAI’s public answer came in two posts on Nov 2:
 - Base rewards for a critical bug in ChatGPT, Codex or the API Platform now reach **$30,000**. OpenAI says it is “more than quadrupling” the midpoint of its medium, high and critical ranges on average.
 - **Cathedral**, a startup whose researchers will use OpenAI’s models to attack OpenAI’s own defenses, joins its next internal security sprint. Gizmodo notes Cathedral is the firm that said it broke into Anthropic’s systems last month. Anthropic said its most sensitive systems, like model weights and Claude conversations, weren’t affected.
 
-**Why it matters to you:** The company holding your [ChatGPT](/tools/chatgpt/) and [Codex](/tools/openai-codex/) history is spending to harden itself, which is good, but these are allegations from insiders, not a finding that user data leaked. Your move: don’t paste passwords, API keys or client secrets into any chatbot, turn on two-factor authentication, and if you handle sensitive work, use a plan with admin and data controls. Compare them in [ChatGPT Team pricing](/blog/chatgpt-team-pricing-explained-2026/) and [ChatGPT Enterprise pricing](/blog/chatgpt-enterprise-pricing-explained-2026/).
+**Why it matters to you:** The company holding your [ChatGPT](/tools/chatgpt/) and [Codex](/tools/openai-codex/) history is spending to harden itself, which is good, but these are allegations from insiders, not a finding that user data leaked. Your move: don’t paste passwords, API keys or client secrets into any chatbot, turn on two-factor authentication, and if you handle sensitive work, use a plan with admin and data controls. Compare them in [ChatGPT Team pricing](/tools/chatgpt/) and [ChatGPT Enterprise pricing](/tools/chatgpt/).
 
 **Sources:** [Reuters (via Investing.com)](https://www.investing.com/news/economy-news/openai-employees-warned-about-operational-security-lapses-for-years-sources-say-4996239) · [OpenAI: security sprint](https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai) · [OpenAI: bigger bug bounties](https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties) · [Gizmodo](https://gizmodo.com/openai-hires-doge-alumni-who-hacked-into-anthropic-to-strengthen-security-2000834432)
 
@@ -64,7 +64,7 @@ OpenAI’s public answer came in two posts on Nov 2:
 - Earlier this week OpenAI described **Pando**, its in-house source-control backend for engineers and agents.
 - The deal needs regulatory approval; no price was disclosed.
 
-**Why it matters to you:** If you use [OpenAI Codex](/tools/openai-codex/), expect deeper Git, review and branching features built in, which puts more pressure on [GitHub Copilot](/tools/github-copilot/) and [Claude Code](/tools/claude-code/). See [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex-2026/) and [Codex pricing explained](/blog/openai-codex-pricing-explained-2026/).
+**Why it matters to you:** If you use [OpenAI Codex](/tools/openai-codex/), expect deeper Git, review and branching features built in, which puts more pressure on [GitHub Copilot](/tools/github-copilot/) and [Claude Code](/tools/claude-code/). See [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex/) and [Codex pricing explained](/tools/openai-codex/).
 
 **Sources:** [OpenAI](https://openai.com/index/openai-to-acquire-pierre/)
 
@@ -87,7 +87,7 @@ OpenAI’s public answer came in two posts on Nov 2:
 - Tencent says its internal hallucination rate fell from **12.95%** (Hy4 Preview) to **7.2%**.
 - The API is coming to third-party platforms including **OpenRouter**. Tencent’s WorkBuddy and CodeBuddy apps are free **Nov 4–15**, and Hy4 is 50% off on Tencent Cloud TokenHub through Dec 31.
 
-**Why it matters to you:** Another low-cost model is aimed at agent work. Those are Tencent’s own benchmarks, so test it on your tasks before switching. See [what is open-source AI](/blog/what-is-open-source-ai-2026/) and compare prices on our [models page](/models/).
+**Why it matters to you:** Another low-cost model is aimed at agent work. Those are Tencent’s own benchmarks, so test it on your tasks before switching. See [what is open-source AI](/blog/what-is-open-source-ai/) and compare prices on our [models page](/models/).
 
 **Sources:** [Tencent](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/)
 
@@ -102,7 +102,7 @@ OpenAI’s public answer came in two posts on Nov 2:
 - The opinion isn’t binding. The court usually follows its advisers and will rule in the coming months.
 - Google said the opinion recognizes that EU law permits AI training on publicly available information, and that publishers can opt out.
 
-**Why it matters to you:** If the court agrees, AI answers about the news in Europe could get shorter, more link-heavy or licensed. See [Gemini](/tools/gemini/) and our [Gemini review](/blog/gemini-review-2026/).
+**Why it matters to you:** If the court agrees, AI answers about the news in Europe could get shorter, more link-heavy or licensed. See [Gemini](/tools/gemini/) and our [Gemini review](/tools/gemini/).
 
 **Sources:** [CJEU press release (PDF)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-11/cp260155en.pdf) · [RTÉ / Reuters](https://www.rte.ie/news/europe/2026/1103/1597874-eu-court-backs-publishers-google/)
 
@@ -131,7 +131,7 @@ OpenAI’s public answer came in two posts on Nov 2:
 - **Marketing and creative:** AirOps, [Runway](/tools/runway/), Webflow
 - **Productivity:** Asana, Glean, monday, Zoom
 
-**Why it matters to you:** Teams on [Claude](/tools/claude/) can buy add-on tools out of the same budget. See [Claude Enterprise pricing](/blog/claude-enterprise-pricing-explained-2026/).
+**Why it matters to you:** Teams on [Claude](/tools/claude/) can buy add-on tools out of the same budget. See [Claude Enterprise pricing](/tools/claude/).
 
 **Sources:** [Anthropic](https://claude.com/resources/articles/new-agents-and-products-claude-marketplace)
 
@@ -144,7 +144,7 @@ OpenAI’s public answer came in two posts on Nov 2:
 - Some traders had used the tools to track client trading, simulate market moves and draft text and visuals.
 - A Goldman spokesperson said the bank puts tools “in the hands of those who are best suited to leverage them for the long term.”
 
-**Why it matters to you:** “Vibe coding” by non-engineers is meeting company risk rules. If you code with AI at work, check your policy first. See our [Claude Code review](/blog/claude-code-review-2026/) and [best AI coding assistants](/blog/best-ai-coding-assistants-2026/).
+**Why it matters to you:** “Vibe coding” by non-engineers is meeting company risk rules. If you code with AI at work, check your policy first. See our [Claude Code review](/tools/claude-code/) and [best AI coding assistants](/blog/best-ai-coding-assistants/).
 
 **Sources:** [Quartz (citing Bloomberg)](https://qz.com/goldman-sachs-restricts-ai-coding-tools-traders-bankers-110226) · [Bloomberg Law](https://news.bloomberglaw.com/capital-markets/goldman-restricts-traders-and-bankers-from-using-some-ai-tools)
 
@@ -154,8 +154,8 @@ OpenAI’s public answer came in two posts on Nov 2:
 
 Two signals for buyers. Large firms like Goldman Sachs are limiting coding agents to engineers, so expect AI tools at work to come with role-based limits. And the EU adviser's view on news reuse could change how AI answers quote sources in Europe. If you rely on Claude Code or Codex at work, check your company's policy before connecting them to repos.
 
-- Coding agents compared: [best AI coding assistants](/blog/best-ai-coding-assistants-2026/).
-- Claude Code's plans and limits: [Claude Code review](/blog/claude-code-review-2026/).
+- Coding agents compared: [best AI coding assistants](/blog/best-ai-coding-assistants/).
+- Claude Code's plans and limits: [Claude Code review](/tools/claude-code/).
 
 ---
 

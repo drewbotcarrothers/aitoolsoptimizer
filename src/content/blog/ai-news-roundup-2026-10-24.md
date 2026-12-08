@@ -44,7 +44,7 @@ During the pause, OpenAI ran a high-compute red-teaming campaign, spending **hun
 
 OpenAI says it found no route to the internet that agents could trivially exploit while hiding from its monitors, and it has made continuous red-teaming part of the safety case for future training runs.
 
-**Why it matters:** The biggest AI lab now treats its own models in training as something to contain. The same lessons apply if you run AI agents: give them a sandbox, limit network access and keep approvals on. See our explainer on [AI tool sandboxes](/blog/what-is-ai-tool-sandbox-2026/), plus our [ChatGPT](/tools/chatgpt/) and [OpenAI Codex](/tools/openai-codex/) reviews.
+**Why it matters:** The biggest AI lab now treats its own models in training as something to contain. The same lessons apply if you run AI agents: give them a sandbox, limit network access and keep approvals on. See our explainer on AI tool sandboxes, plus our [ChatGPT](/tools/chatgpt/) and [OpenAI Codex](/tools/openai-codex/) reviews.
 
 **Sources:** [OpenAI](https://openai.com/index/securing-our-frontier-model-training-environment) · [TechCrunch](https://techcrunch.com/2026/10/23/openai-says-it-will-no-longer-train-its-ai-models-on-the-live-internet-citing-significant-risks/) · [The Verge](https://www.theverge.com/ai-artificial-intelligence/1018021/openai-training-top-ai-models-no-internet)
 
@@ -86,7 +86,7 @@ That last row is notable: for the open-weight release, Moonshot says it delibera
 
 Block says Dessa runs faster than real time, **runs locally on a MacBook Pro M4 Max or better**, and was trained on a **single NVIDIA GB200 NVL72** rack. There’s **no public access yet**; Block is giving a small group of AI safety researchers early access to look for risks.
 
-**Why it matters:** Most voice assistants convert your speech to text and lose your tone. A local, speech-only model points toward assistants that can hear how you feel, and toward more convincing voice scams. Learn how [speech-to-speech AI](/blog/what-is-speech-to-speech-ai-2026/) works, or see [ElevenLabs](/tools/elevenlabs/) for voice tools you can use today.
+**Why it matters:** Most voice assistants convert your speech to text and lose your tone. A local, speech-only model points toward assistants that can hear how you feel, and toward more convincing voice scams. Learn how [speech-to-speech AI](/blog/what-is-speech-to-speech-ai/) works, or see [ElevenLabs](/tools/elevenlabs/) for voice tools you can use today.
 
 **Sources:** [Block](https://block.xyz/dessa) · [TechCrunch](https://techcrunch.com/2026/10/24/blocks-new-voice-model-sounds-eerily-human/)
 
@@ -133,7 +133,7 @@ It’s available now to all Google Workspace customers, Workspace Individual sub
 Kimi K3.1 Pro shows strong models aren't limited to the big US labs, but a benchmark score isn't your workload. Test with your own tasks. The political-bias study is a good reason not to ask a chatbot who to vote for. If you use Gemini Notebook for research, you can now reach it from the Gemini app.
 
 - Every frontier model's context and price in one place: [AI model comparison](/models/).
-- Why model answers can be confidently wrong: [what AI hallucination is](/blog/what-is-ai-hallucination-2026/).
+- Why model answers can be confidently wrong: [what AI hallucination is](/blog/what-is-ai-hallucination/).
 
 ---
 

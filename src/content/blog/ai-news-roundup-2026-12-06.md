@@ -105,8 +105,8 @@ She asked AI developers for three things: give independent evaluators access **b
 
 If you use AI for security work, especially anything touching encryption, write down which tasks you depend on today and have a backup plan, because both the labs and the government are tightening what these models will do. Everyone else has a simpler job: keep software updated, since AI is finding bugs faster than ever. And if you’re choosing between assistants, weigh how each company handles outside scrutiny and compute limits, not just benchmark scores.
 
-- Compare security-focused options in our guide to the [best AI tools for security engineers](/blog/best-ai-tools-for-security-engineers-2026/).
-- See how the major assistants differ on price and limits in our [ChatGPT alternatives roundup](/blog/chatgpt-alternatives-2026/).
+- Compare security-focused options in our guide to the best AI tools for security engineers.
+- See how the major assistants differ on price and limits in our [ChatGPT alternatives roundup](/blog/chatgpt-alternatives/).
 - Check context windows and token prices across providers on our [AI model comparison page](/models/).
 
 ---

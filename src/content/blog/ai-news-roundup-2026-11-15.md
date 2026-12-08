@@ -47,7 +47,7 @@ Anthropic didn’t publish the fake copy and it wasn’t a flaw in Anthropic’s
 2. Turn on **Privacy Mode** if you haven’t; Cursor says Privacy Mode prompts and code weren’t affected.
 3. Never paste API keys or passwords into AI chats or support tickets. Use environment variables or a secrets manager, and rotate any key you’ve ever pasted.
 
-**Why it matters to you:** Your AI coding history is now a target. It can hold the keys to everything else you use. Compare tools in our [Cursor review](/blog/cursor-review-2026/), [Claude Code review](/blog/claude-code-review-2026/) and [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex-2026/).
+**Why it matters to you:** Your AI coding history is now a target. It can hold the keys to everything else you use. Compare tools in our [Cursor review](/tools/cursor/), [Claude Code review](/tools/claude-code/) and [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex/).
 
 **Sources:** [Cursor: incident update](https://cursor.com/blog/security-incident-update) · [Cursor: security notice](https://cursor.com/blog/claude-code-extension-security-notice) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/) · [TechCrunch (Uber)](https://techcrunch.com/2026/11/13/uber-confirms-hackers-stole-thousands-of-drivers-license-information-in-data-breach/)
 
@@ -109,7 +109,7 @@ Megaspeed told Reuters that its former controlling shareholder, Alice Huang, lef
 
 It also ranks #2 of 23 systems on VoiceCodeBench (getting phone numbers, emails and URLs right), follows formatting instructions (for example “write numbers as digits”), and accepts keywords to boost rare names. It’s built for **recorded audio**, not live streaming.
 
-**Why it matters to you:** If you transcribe meetings, calls or videos, this is a free model you can run on your own hardware so audio never leaves your servers. Hosted options like [Otter.ai](/tools/otter-ai/) are still simpler for most people; see [how to transcribe YouTube videos with AI](/blog/how-to-transcribe-youtube-videos-with-ai-2026/).
+**Why it matters to you:** If you transcribe meetings, calls or videos, this is a free model you can run on your own hardware so audio never leaves your servers. Hosted options like [Otter.ai](/tools/otter-ai/) are still simpler for most people; see [how to transcribe YouTube videos with AI](/blog/how-to-transcribe-youtube-videos-with-ai/).
 
 **Sources:** [Salesforce on Hugging Face](https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-transcribe-1) · [Model card](https://huggingface.co/salesforce-sovereign-intelligence/SOV-Transcribe-1)
 
@@ -119,8 +119,8 @@ It also ranks #2 of 23 systems on VoiceCodeBench (getting phone numbers, emails 
 
 Cursor's breach began with a key it had given another company, and old agent traces held pasted secrets. Don't paste API keys or passwords into coding-agent chats, and rotate any you have. Salesforce's open-weight transcription model is free to run if you have the hardware.
 
-- Editor alternatives and their plans: [Cursor alternatives](/blog/cursor-alternatives-2026/).
-- Transcription tools compared: [best AI meeting notetakers](/blog/best-ai-meeting-notetakers).
+- Editor alternatives and their plans: [Cursor alternatives](/blog/cursor-alternatives/).
+- Transcription tools compared: [best AI meeting notetakers](/blog/best-ai-meeting-notetakers/).
 
 ---
 

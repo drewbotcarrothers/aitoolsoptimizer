@@ -63,7 +63,7 @@ It’s unclear whether the halt is temporary while Nvidia and its partners work 
 
 Several AI agents set goals, plan steps, run common hacking tools and report back. Depending on its setup and the target’s defenses, ARTEX can go from reconnaissance to **persistent, privileged access in minutes**. It doesn’t invent new attacks. Microsoft says the most reliable sign is behavior: lots of varied requests at machine speed. In November, China-based ThreatBook claimed ownership and began selling “ARTEX Pro”; Help Net Security notes Microsoft doesn’t link the company to the attacks.
 
-**Why it matters to you:** AI makes old attacks faster, so the basics matter more. Microsoft’s advice: cut what’s exposed to the internet, lock down credentials and secrets (no keys in repos), and limit how far an intruder can move. Our guide to [AI tools for security operations](/blog/best-ai-tools-for-security-ops-2026/) covers the defensive side.
+**Why it matters to you:** AI makes old attacks faster, so the basics matter more. Microsoft’s advice: cut what’s exposed to the internet, lock down credentials and secrets (no keys in repos), and limit how far an intruder can move. Our guide to AI tools for security operations covers the defensive side.
 
 **Sources:** [Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/) · [Help Net Security](https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers/)
 
@@ -80,7 +80,7 @@ DFly2 works with natively sparse models (Tencent’s Hy4 and Hy4 flash, **DeepSe
 | Throughput vs. DSpark, two 64K-context sets (matched per-user speed) | **+62%** and **+81%** |
 | End-to-end speedup vs. normal decoding (greedy, one user) | **2.97x** |
 
-**Why it matters to you:** If you self-host open models or choose providers for them, faster long-context decoding can mean cheaper, snappier agent runs. These are Tencent’s own numbers. For background, see [what open-source AI really means](/blog/what-is-open-source-ai-2026/).
+**Why it matters to you:** If you self-host open models or choose providers for them, faster long-context decoding can mean cheaper, snappier agent runs. These are Tencent’s own numbers. For background, see [what open-source AI really means](/blog/what-is-open-source-ai/).
 
 **Sources:** [Tencent AngelSpec (GitHub)](https://github.com/Tencent/AngelSpec) · [DFly2 paper (Hugging Face)](https://huggingface.co/papers/2611.34776) · [MarkTechPost](https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/)
 
@@ -114,8 +114,8 @@ ISSCC runs **Feb 14–18, 2027** in San Francisco, and Huawei’s four papers ar
 
 The model you pay for depends on chips, rules and data centers you never see, and today’s news shows that chain can slow down or stop with little warning. Pick your AI tools based on what ships and works today, not on promised releases, and keep at least one fallback model from a different provider in your workflow. If you run agents or self-host, spend this quiet week on the boring work: rotate old API keys and review what your setup exposes to the internet.
 
-- If cheap APIs are part of your stack: [DeepSeek pricing explained](/blog/deepseek-pricing-explained-2026/).
-- Need a backup assistant from another company? See our [ChatGPT alternatives guide](/blog/chatgpt-alternatives-2026/).
+- If cheap APIs are part of your stack: [DeepSeek pricing explained](/tools/deepseek/).
+- Need a backup assistant from another company? See our [ChatGPT alternatives guide](/blog/chatgpt-alternatives/).
 - Compare model prices, context sizes and open-weight status on our [AI models page](/models/).
 
 ---

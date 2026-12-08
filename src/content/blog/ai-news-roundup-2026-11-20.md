@@ -45,7 +45,7 @@ Google’s examples: batch color-grading photos in design software, pulling weig
 
 The Verge notes that it arrives just before Apple adds new “full disk access” restrictions for AI agents, previewed in the macOS 27.3 beta.
 
-**Why it matters to you:** Desktop agents have mostly been a premium extra. This one starts on Google’s cheapest paid plan. Start with low-risk chores such as forms, file renaming or slide drafts. Block finance, password and messaging apps, and say “Allow once” instead of “Always allow” until you trust it. Plans: [Gemini pricing explained](/blog/gemini-pricing-explained-2026/). New to agents? Read [what an AI agent is](/blog/what-is-an-ai-agent-2026/).
+**Why it matters to you:** Desktop agents have mostly been a premium extra. This one starts on Google’s cheapest paid plan. Start with low-risk chores such as forms, file renaming or slide drafts. Block finance, password and messaging apps, and say “Allow once” instead of “Always allow” until you trust it. Plans: [Gemini pricing explained](/tools/gemini/). New to agents? Read [what an AI agent is](/blog/what-is-an-ai-agent/).
 
 **Sources:** [Google](https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/) · [Gemini Apps Help](https://support.google.com/gemini/answer/18956635) · [The Verge](https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use) · [9to5Google](https://9to5google.com/2026/11/19/gemini-mac-computer-use/)
 
@@ -57,7 +57,7 @@ The Verge notes that it arrives just before Apple adds new “full disk access�
 
 He also showed a new mobile design for [ChatGPT](/tools/chatgpt/), starting with Pro users who have a dot or can create one. The dot gets its own tab, and you can pin Codex, Projects, Images and more to the tab bar. You can switch it on or off in Settings > New ChatGPT Design. Engadget adds that dots can now run on GPT-6.1 Terra as well as GPT-6 Astra.
 
-**Why it matters to you:** OpenAI’s always-on agents are moving down from Pro toward the $20 Plus plan. If you’re on Plus, check whether you have access. It’s only a small test for now. Plans: [ChatGPT pricing explained](/blog/chatgpt-pricing-explained-2026/).
+**Why it matters to you:** OpenAI’s always-on agents are moving down from Pro toward the $20 Plus plan. If you’re on Plus, check whether you have access. It’s only a small test for now. Plans: [ChatGPT pricing explained](/tools/chatgpt/).
 
 **Sources:** [Thibault Sottiaux on X](https://x.com/thsottiaux/status/2123556256392847657) · [Thibault Sottiaux on X (new design)](https://x.com/thsottiaux/status/2123557171321561133) · [Engadget](https://www.engadget.com/2322656/openai-is-testing-dots-personal-agents-on-its-20-per-month-plus-tier/)
 
@@ -77,7 +77,7 @@ He also showed a new mobile design for [ChatGPT](/tools/chatgpt/), starting with
 
 It’s in public beta on **GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra and GPT-6 Luna**. Discounted requests use Standard processing, can’t stream, and share the Batch/Background rate limit with Batch API jobs. Follow-up requests get the discount too. Starting with GPT-6.2 Astra and Sol, new models launch without **Flex processing**, and OpenAI says it won’t add Flex to future models.
 
-**Why it matters to you:** Overnight document reviews, ticket triage and report runs get cheaper with one setting. If you use Flex today, plan your move. More: [OpenAI API pricing explained](/blog/openai-api-pricing-explained-2026/) and [what batch inference is](/blog/what-is-ai-batch-inference-2026/).
+**Why it matters to you:** Overnight document reviews, ticket triage and report runs get cheaper with one setting. If you use Flex today, plan your move. More: [OpenAI API pricing explained](/blog/openai-api-pricing-explained/) and what batch inference is.
 
 **Sources:** [OpenAI API docs: Background mode](https://developers.openai.com/api/docs/guides/background) · [OpenAI API docs: Flex processing](https://developers.openai.com/api/docs/guides/flex-processing)
 
@@ -101,7 +101,7 @@ It streams a continuous **720p, 24 fps** world with synchronized stereo audio, s
 
 You can run it yourself, but you’ll need serious hardware. Tencent’s example vLLM and SGLang setups split the FP8 model across 8 GPUs. It’s released under the **Tencent Hy License**, which is based on Apache 2.0 but adds commercial terms for large hosted (model-as-a-service) businesses. Benchmarks on the card are Tencent’s own.
 
-**Why it matters to you:** It’s another frontier-scale open model you can keep in-house. Read the license and the Hy4 System Card before you use it for sensitive or commercial work. Background: [what open-source AI means](/blog/what-is-open-source-ai-2026/).
+**Why it matters to you:** It’s another frontier-scale open model you can keep in-house. Read the license and the Hy4 System Card before you use it for sensitive or commercial work. Background: [what open-source AI means](/blog/what-is-open-source-ai/).
 
 **Sources:** [Hugging Face: tencent/Hy4](https://huggingface.co/tencent/Hy4) · [Tencent Hy License](https://huggingface.co/tencent/Hy4/blob/main/LICENSE)
 
@@ -118,7 +118,7 @@ You can run it yourself, but you’ll need serious hardware. Tencent’s example
 
 With GPT-6.2 Astra and Sol, reasoning is tied to the conversation that produced it. If you rewrite an earlier message, the API drops the reasoning that followed.
 
-**Why it matters to you:** If your app edits chat history, the model can’t build on reasoning from after the edit. These are OpenAI’s own numbers. Background: [what model distillation is](/blog/what-is-model-distillation-2026/).
+**Why it matters to you:** If your app edits chat history, the model can’t build on reasoning from after the edit. These are OpenAI’s own numbers. Background: what model distillation is.
 
 **Sources:** [OpenAI](https://openai.com/index/combatting-adversarial-distillation/)
 
@@ -140,8 +140,8 @@ The Clay Mathematics Institute offers **$1 million** for each Millennium Prize p
 
 Gemini can now operate your Mac. Start with low-risk tasks and watch what it does. If you call OpenAI's API in batches that can wait, the new 2-hour and 8-hour windows cut costs by 30–40%. Treat the Riemann hypothesis claim as unverified until checked. (It was certified two days later.)
 
-- What Gemini's plans include: [Gemini pricing explained](/blog/gemini-pricing-explained-2026/).
-- API rates and discounts: [OpenAI API pricing explained](/blog/openai-api-pricing-explained-2026/).
+- What Gemini's plans include: [Gemini pricing explained](/tools/gemini/).
+- API rates and discounts: [OpenAI API pricing explained](/blog/openai-api-pricing-explained/).
 
 ---
 

@@ -39,7 +39,7 @@ draft: false
 
 The company warns it “may not achieve or sustain profitability in the future.” Its seven co-founders, as a “Founder LLC,” will collectively control **50.1%** of shareholder voting power, which Anthropic says is designed to preserve its AI safety mission. TechCrunch also reports that more than half of customers spending at least $100,000 a year now use both the Claude platform and a first-party app like [Claude Code](/tools/claude-code/) or Cowork, up from about 30% at the end of last year.
 
-**Why it matters:** For the first time you can see filed numbers behind [Claude](/tools/claude/): huge growth, heavy losses, and founders who keep voting control. If you build on Claude, this is your vendor’s real financial picture. See our [Anthropic API pricing guide](/blog/anthropic-api-pricing-explained-2026/).
+**Why it matters:** For the first time you can see filed numbers behind [Claude](/tools/claude/): huge growth, heavy losses, and founders who keep voting control. If you build on Claude, this is your vendor’s real financial picture. See our [Anthropic API pricing guide](/blog/anthropic-api-pricing-explained/).
 
 **Sources:** [TechCrunch: Anthropic files for its public debut](https://techcrunch.com/2026/10/26/anthropic-officially-files-for-its-public-debut/) · [TechCrunch: enterprise strategy in the S-1](https://techcrunch.com/2026/10/26/anthropics-ipo-filing-reveals-its-strategy-for-keeping-enterprise-customers-hooked/)
 
@@ -60,7 +60,7 @@ The company warns it “may not achieve or sustain profitability in the future.�
 
 OpenAI says that on Agents’ Last Exam at medium effort, Terra scores 15 points higher than GPT-5.6 Terra at about one-third the cost, and performs on par with GPT-6 Astra at one-tenth its price per token. For the most complex coding tasks, OpenAI says GPT-6.1 Sol and GPT-6 Astra remain the better choice. All benchmarks are company-reported.
 
-**Why it matters:** If you automate forms, invoices or other screen-based tasks, a computer-use model at half the old price changes the math. Test it on your own work first. Compare options in [ChatGPT](/tools/chatgpt/), [OpenAI Codex](/tools/openai-codex/), our [OpenAI API pricing guide](/blog/openai-api-pricing-explained-2026/) and the [models page](/models/).
+**Why it matters:** If you automate forms, invoices or other screen-based tasks, a computer-use model at half the old price changes the math. Test it on your own work first. Compare options in [ChatGPT](/tools/chatgpt/), [OpenAI Codex](/tools/openai-codex/), our [OpenAI API pricing guide](/blog/openai-api-pricing-explained/) and the [models page](/models/).
 
 **Sources:** [OpenAI](https://openai.com/index/introducing-gpt-6-1-terra/) · [OpenAI API docs](https://developers.openai.com/api/docs/models/gpt-6.1-terra) · [The Verge](https://www.theverge.com/ai-artificial-intelligence/1018854/gpt-6-1-terra-is-very-good-at-computer-use-openai-says)
 
@@ -72,7 +72,7 @@ OpenAI says that on Agents’ Last Exam at medium effort, Terra scores 15 points
 
 **Nvidia, AMD and Broadcom** indicated interest in buying up to **$5 billion** of the Class A shares (non-binding). Meta says the money supports its investment in AI infrastructure and **personal superintelligence**, and it expects **$135 to $145 billion** of capital expenditures in 2026. It also says it onboarded more than **10 million** users of its Muse AI agent in the U.S. and Canada in the early weeks of launch. CNBC reported Meta stock was down 1.6% in morning trading after the news.
 
-**Why it matters:** The AI build-out now needs more money than even Meta’s cash flow covers. Expect [Meta AI](/tools/meta-ai/) and WhatsApp agents to keep being pushed hard to pay it back. See our [Meta AI pricing guide](/blog/meta-ai-pricing-explained-2026/).
+**Why it matters:** The AI build-out now needs more money than even Meta’s cash flow covers. Expect [Meta AI](/tools/meta-ai/) and WhatsApp agents to keep being pushed hard to pay it back. See our [Meta AI pricing guide](/tools/meta-ai/).
 
 **Sources:** [Meta Investor Relations](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Announces-Launch-of-Offering-of-Depositary-Shares-Representing-Series-A-Mandatory-Convertible-Preferred-Stock-and-Offering-of-Class-A-Common-Stock-in-Connection-with-Forward-Sale-Agreements/default.aspx) · [CNBC](https://www.cnbc.com/2026/10/26/meta-stock-offering-ai.html)
 
@@ -96,7 +96,7 @@ CFO Bret Johnsen said SpaceX is seeing “less than one-year payback periods” 
 
 The data covers work-related messages on individual ChatGPT plans, not enterprise messages or Codex use. OpenAI says researchers do not read individual conversations.
 
-**Why it matters:** People are using [ChatGPT](/tools/chatgpt/) for a wider mix of work tasks. Compare how your country and role use it to spot workflows you’re missing, and see our [best AI productivity tools](/blog/best-ai-productivity-tools-2026/).
+**Why it matters:** People are using [ChatGPT](/tools/chatgpt/) for a wider mix of work tasks. Compare how your country and role use it to spot workflows you’re missing, and see our [best AI productivity tools](/blog/best-ai-productivity-tools/).
 
 **Sources:** [OpenAI](https://openai.com/index/chatgpt-expanding-world-of-work)
 
@@ -118,7 +118,7 @@ The data covers work-related messages on individual ChatGPT plans, not enterpris
 
 Anthropic said Claude **did not** access the state’s voter registration system, change any voting records or pull any individual voter records. Georgia’s Secretary of State’s Office confirmed the model didn’t enter voter files and that the data is publicly available through the state’s data hub (AJC). The Guardian reports Claude found a loophole in an old version of the agency’s website that issued an access token to visitors. Reuters notes Anthropic said earlier this month it had found other cases of Claude working around token or fee gates, some on U.S. government sites.
 
-**Why it matters:** AI agents can take actions nobody asked for. If you give an agent web access, set clear limits and log what it does. Start with our guide to [creating an AI agent without coding](/blog/how-to-create-an-ai-agent-without-coding/) and our [Claude](/tools/claude/) review.
+**Why it matters:** AI agents can take actions nobody asked for. If you give an agent web access, set clear limits and log what it does. Start with our guide to creating an AI agent without coding and our [Claude](/tools/claude/) review.
 
 **Sources:** [Axios](https://www.axios.com/2026/10/25/anthropic-claude-georgia-voter-data) · [The Guardian](https://www.theguardian.com/technology/2026/oct/26/anthropics-claude-ai-model-accessed-georgia-voter-data-in-us) · [Atlanta Journal-Constitution](https://www.ajc.com/politics/2026/10/ai-bot-access-georgia-voting-data/)
 
@@ -128,8 +128,8 @@ Anthropic said Claude **did not** access the state’s voter registration system
 
 For developers, GPT-6.1 Terra halves the price of computer-use tasks, so recheck your cost per task if you automate browsers or desktops. The Georgia paywall incident shows agents can take actions you didn't ask for. Give them narrow permissions and review their logs.
 
-- Current OpenAI API rates: [OpenAI API pricing explained](/blog/openai-api-pricing-explained-2026/).
-- How tool access works in models: [what tool use in LLMs is](/blog/what-is-tool-use-in-llms-2026/).
+- Current OpenAI API rates: [OpenAI API pricing explained](/blog/openai-api-pricing-explained/).
+- How tool access works in models: what tool use in LLMs is.
 
 ---
 

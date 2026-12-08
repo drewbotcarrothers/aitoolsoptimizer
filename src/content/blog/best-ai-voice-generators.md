@@ -22,7 +22,7 @@ Prices were last verified October 16, 2026. We did not run a blind listening tes
 | Developer building a voice agent | ElevenLabs API plans, or [Murf](/tools/murf-ai/) API | Murf real-time TTS is $0.01 per 1,000 characters; studio-quality TTS is $0.03 |
 | Clean up a human recording | [Descript](/tools/descript/) | Hobbyist $16/person/month annual |
 | Listen to documents | [Speechify](/tools/speechify/) | Premium $29/month billed monthly. Yearly is advertised as 60% less; the exact annual dollar price was not confirmed |
-| An avatar that speaks on camera | [HeyGen](/tools/heygen/) | Creator $29/month, includes voice cloning. See [AI video generators](/blog/best-ai-video-generators-2026/) |
+| An avatar that speaks on camera | [HeyGen](/tools/heygen/) | Creator $29/month, includes voice cloning. See [AI video generators](/blog/best-ai-video-generators/) |
 | A song, not a voiceover | [Suno](/tools/suno/) | Pro $8/month billed yearly. Free output has no commercial rights |
 
 > **Figure (voice-workflow diagram, not a product screenshot).** **Alt:** Script goes to ElevenLabs or Murf for a generated voice, or to Descript if a person already recorded it. The audio then goes to a video editor. Speechify is a separate path for listening. Suno is a separate path for music. Cloning requires permission from the person whose voice you use.
@@ -47,7 +47,7 @@ Yearly billing exists; confirm the discounted monthly equivalent on the pricing 
 
 **Who Starter is for:** a creator publishing monetized videos who can live inside 30,000 credits. **Who Creator is for:** anyone who needs a professional clone. Do not expect that feature on Free or Starter. **Who Pro and above is for:** API products and teams, not a single YouTube channel, unless the credit math says otherwise.
 
-ElevenLabs is also the voice layer in front of avatar video. If the face matters as much as the voice, compare [HeyGen and Synthesia](/blog/best-ai-video-generators-2026/) instead of buying a higher ElevenLabs tier alone.
+ElevenLabs is also the voice layer in front of avatar video. If the face matters as much as the voice, compare [HeyGen and Synthesia](/blog/best-ai-video-generators/) instead of buying a higher ElevenLabs tier alone.
 
 ### What to do with it
 
@@ -69,7 +69,7 @@ ElevenLabs is also the voice layer in front of avatar video. If the face matters
 
 New API accounts get $10 in credit in the plan description we checked, with 5 concurrent requests. Purchased credit does not expire. A 1,000-character script at studio quality is about $0.03, so the $10 credit is a large number of short reads. Enterprise API adds options such as higher concurrency and professional voice cloning.
 
-Murf’s Help Center describes a free Studio workspace with 10 minutes of generation and no downloads. **We could not verify current Studio subscription prices**, because that tab did not render. Use Murf’s pricing page for Studio seats, and use the API table above only for API work. Do not treat ElevenLabs Starter ($6) and an unknown Murf Studio price as equivalent. Short IVR prompts, where Murf’s API rate is the point and neither product is your phone system, are [ElevenLabs vs Murf for IVR prompts](/blog/elevenlabs-vs-murf-for-ivr-prompts-2026/).
+Murf’s Help Center describes a free Studio workspace with 10 minutes of generation and no downloads. **We could not verify current Studio subscription prices**, because that tab did not render. Use Murf’s pricing page for Studio seats, and use the API table above only for API work. Do not treat ElevenLabs Starter ($6) and an unknown Murf Studio price as equivalent. Short IVR prompts, where Murf’s API rate is the point and neither product is your phone system, are ElevenLabs vs Murf for IVR prompts.
 
 ## Descript, when the voice is yours
 
@@ -86,7 +86,7 @@ Annual billing saves up to 35% versus monthly at these published rates. Hobbyist
 
 ## Speechify, for ears rather than microphones
 
-[Speechify](/tools/speechify/) Premium is $29/month on monthly billing, with 1,000+ natural voices and 60+ languages. Free is 10 voices at up to 1.5× speed and text-to-speech only. The company says yearly billing saves 60% versus monthly. Until you see the annual charge, budget the $29 figure or read the checkout total. Speechify is for students and anyone who would rather hear a document. It is not the commercial voiceover stack. Some of these tools can also change a recorded voice; [speech-to-speech AI, explained](/blog/what-is-speech-to-speech-ai-2026/) covers that audio-in, audio-out workflow.
+[Speechify](/tools/speechify/) Premium is $29/month on monthly billing, with 1,000+ natural voices and 60+ languages. Free is 10 voices at up to 1.5× speed and text-to-speech only. The company says yearly billing saves 60% versus monthly. Until you see the annual charge, budget the $29 figure or read the checkout total. Speechify is for students and anyone who would rather hear a document. It is not the commercial voiceover stack. Some of these tools can also change a recorded voice; [speech-to-speech AI, explained](/blog/what-is-speech-to-speech-ai/) covers that audio-in, audio-out workflow.
 
 ## A fit table you can audit
 

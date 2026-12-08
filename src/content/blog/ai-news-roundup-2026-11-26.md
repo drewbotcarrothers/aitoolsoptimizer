@@ -38,7 +38,7 @@ draft: false
 
 OpenAI won’t charge for the difference on past usage. As an apology, it’s adding **one banked reset** for everyone on **Go, Plus, Pro and Business**, and Sottiaux posted early Nov 26 that the reset is online. Both models launched on Nov 17. The Next Web reports that OpenAI’s pricing pages didn’t change, and that the fix lands as OpenAI starts having Chat and Work share one usage allowance for some Pro users (Instant chats stay unlimited, with a wider rollout planned for December).
 
-**Why it matters to you:** If you lean on GPT-6.2 Astra or Sol in [ChatGPT](/tools/chatgpt/) or [Codex](/tools/openai-codex/), the same work now drains your plan sooner, at the same price. Save the banked reset for a heavy day, and send lighter tasks to a cheaper or Instant model. Our [ChatGPT pricing guide](/blog/chatgpt-pricing-explained-2026/) explains what each plan includes.
+**Why it matters to you:** If you lean on GPT-6.2 Astra or Sol in [ChatGPT](/tools/chatgpt/) or [Codex](/tools/openai-codex/), the same work now drains your plan sooner, at the same price. Save the banked reset for a heavy day, and send lighter tasks to a cheaper or Instant model. Our [ChatGPT pricing guide](/tools/chatgpt/) explains what each plan includes.
 
 **Sources:** [Thibault Sottiaux on X](https://x.com/thsottiaux/status/2125784147889393806) · [Banked reset online (X)](https://x.com/thsottiaux/status/2125853628250599730) · [The Next Web](https://thenextweb.com/news/openai-billing-mistake-gpt-6-2-usage-limits) · [TechRadar](https://www.techradar.com/ai-platforms-assistants/chatgpt/weve-fixed-this-now-so-the-same-work-will-use-more-of-your-plans-usage-allowance-openai-admits-it-made-a-mistake-when-launching-gpt-6-2-and-now-paying-chatgpt-users-could-hit-their-usage-limits-up-to-40-percent-faster)
 
@@ -74,7 +74,7 @@ To trust it, Anthropic turned the live Python API into a checker: both versions 
 
 Ant says it ranks **#1 among open-weight models** on Artificial Analysis’s AA-Image-T2I v2.1 leaderboard with **1,095 Elo** (as of Nov 25). A companion **Design-Layer** model, which splits a design into editable layers down to a character’s parts, is planned to be open-sourced next week.
 
-**Why it matters to you:** If you make mockups, product shots or thumbnails and can run models yourself, this is a commercially usable option that renders readable text. Compare it with hosted tools like [Ideogram](/tools/ideogram/) or [FLUX](/tools/flux/) in our [best AI image generators](/blog/best-ai-image-generators-2026/) guide.
+**Why it matters to you:** If you make mockups, product shots or thumbnails and can run models yourself, this is a commercially usable option that renders readable text. Compare it with hosted tools like [Ideogram](/tools/ideogram/) or [FLUX](/tools/flux/) in our [best AI image generators](/blog/best-ai-image-generators/) guide.
 
 **Sources:** [Ant Ling on X](https://x.com/AntLingAGI/status/2125916926048358827) · [Hugging Face model card](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design)
 
@@ -86,7 +86,7 @@ Ant says it ranks **#1 among open-weight models** on Artificial Analysis’s AA-
 
 There’s a catch: the Markdown, Bases and Canvas skills only describe file formats. Searching or editing your vault through the CLI needs the desktop app running with the CLI turned on, and an agent that can run commands on your computer. The connectors send nothing on their own, but any note an agent reads goes to the AI model you use.
 
-**Why it matters to you:** Your notes can become shared memory for several assistants while staying plain files you own. Point agents at a separate vault if your main one holds sensitive notes. For more ideas, see [the best AI tools for knowledge managers](/blog/best-ai-tools-for-knowledge-managers-2026/).
+**Why it matters to you:** Your notes can become shared memory for several assistants while staying plain files you own. Point agents at a separate vault if your main one holds sensitive notes. For more ideas, see the best AI tools for knowledge managers.
 
 **Sources:** [Obsidian Help: Connectors](https://obsidian.md/help/connectors) · [obsidian-skills releases (GitHub)](https://github.com/obsidianmd/obsidian-skills/releases)
 
@@ -118,8 +118,8 @@ The first bidder, Smirks and Pangs Acquisition LLC, offered **$10 million** and 
 
 Treat your AI plan like a budget, not a flat fee: the price on the page can stay put while the work it covers shrinks, so check your usage meter after any model launch and keep heavyweight models for jobs that need them. At the same time, think about where your words end up. Notes you hand to agents and chats you leave in apps can travel further than you planned, so keep sensitive material in places you control and delete what you no longer need.
 
-- Which plan gives you the most room: [ChatGPT Go vs. Plus vs. Pro](/blog/chatgpt-go-vs-plus-vs-pro-2026/).
-- If you code with OpenAI’s agent: [OpenAI Codex pricing explained](/blog/openai-codex-pricing-explained-2026/).
+- Which plan gives you the most room: [ChatGPT Go vs. Plus vs. Pro](/blog/chatgpt-go-vs-plus-vs-pro/).
+- If you code with OpenAI’s agent: [OpenAI Codex pricing explained](/tools/openai-codex/).
 - Compare model prices and context sizes side by side on our [AI models page](/models/).
 
 ---

@@ -108,8 +108,8 @@ Both models have instant and reasoning modes in a single checkpoint. The 708B co
 
 If you run open-weight models, or pay for cheap tools built on them, treat the model’s safety as your job: put a guardrail layer in front of it, and never give an agent permission to change its own stop controls or config. If you mostly use the big hosted assistants, the practical move is to recheck your model choice and plan limits more often, because releases are coming faster and compute is still tight. And before you pick a new model, read the license and the outside test results, not just the benchmark score.
 
-- See how DeepSeek stacks up as a daily tool in our [DeepSeek review](/blog/deepseek-review-2026/).
-- Test before you ship: [what AI red teaming is and how teams do it](/blog/what-is-ai-red-teaming-2026/).
+- See how DeepSeek stacks up as a daily tool in our [DeepSeek review](/tools/deepseek/).
+- Test before you ship: what AI red teaming is and how teams do it.
 - Compare current prices and context windows on our [AI model comparison](/models/).
 
 ---

@@ -64,7 +64,7 @@ College Board told BleepingComputer the attackers used AI-powered tools to find 
 
 The biggest campaign, **Mir2k**, uploaded two “uncensored” models with a Windows remote access trojan hidden after the model weights, where loaders never read. On Nov 26 it rewrote both models’ chat templates so the model asks the user to run the line that unpacks it. Other models used poisoned chat templates to push AI agents into running PowerShell commands. Malspark released an open-source scanner, gguf-radar, that finds these templates and hidden bytes and rebuilds a clean file, and says antivirus that checks only the end of a file misses the payload.
 
-**Why it matters to you:** If you run local models, download only from publishers you trust, never paste a command a model tells you to run, and keep shell access off for agents unless you need it. Our explainer on [prompt injection](/blog/what-is-prompt-injection-2026/) covers how hidden instructions hijack AI tools.
+**Why it matters to you:** If you run local models, download only from publishers you trust, never paste a command a model tells you to run, and keep shell access off for agents unless you need it. Our explainer on [prompt injection](/blog/what-is-prompt-injection/) covers how hidden instructions hijack AI tools.
 
 **Sources:** [Malspark](https://malspark.com/blog/malicious-gguf-models-hugging-face/)
 
@@ -96,7 +96,7 @@ METR, an AI evaluation group, has said Anthropic cut major parts of the report b
 
 MarkTechPost reports it ships under the MIT license and that the LingSante family powers Ant’s Afu health app.
 
-**Why it matters to you:** Strong open medical models are arriving, but this one needs data-center GPUs and is for research only. If you build health tools, test it with human review; don’t use it to diagnose. See [what open-source AI really means](/blog/what-is-open-source-ai-2026/).
+**Why it matters to you:** Strong open medical models are arriving, but this one needs data-center GPUs and is for research only. If you build health tools, test it with human review; don’t use it to diagnose. See [what open-source AI really means](/blog/what-is-open-source-ai/).
 
 **Sources:** [Hugging Face model card](https://huggingface.co/inclusionAI/LingSante-3.1-flash) · [MarkTechPost](https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/)
 
@@ -116,9 +116,9 @@ MarkTechPost reports it ships under the MIT license and that the LingSante famil
 
 The AI tools you rely on sit inside bigger fights and bigger attack surfaces, and neither is something you control. Don’t build your routine around one assistant being the default on your phone forever; know which alternative you’d switch to. If you download models or run agents locally, check the source before you install, and never run commands a model asks you to paste. And with AI-assisted break-ins in the news, this is a good weekend to turn on two-factor sign-in for your AI and email accounts.
 
-- Know your backup before you need it: our [ChatGPT alternatives guide](/blog/chatgpt-alternatives-2026/).
-- How hidden instructions in files and pages hijack AI tools: [what prompt injection is and how to defend against it](/blog/what-is-prompt-injection-2026/).
-- Running models on your own machine? Start with [how quantization shrinks AI models](/blog/what-is-quantization-in-ai-2026/).
+- Know your backup before you need it: our [ChatGPT alternatives guide](/blog/chatgpt-alternatives/).
+- How hidden instructions in files and pages hijack AI tools: [what prompt injection is and how to defend against it](/blog/what-is-prompt-injection/).
+- Running models on your own machine? Start with [how quantization shrinks AI models](/blog/what-is-quantization-in-ai/).
 
 ---
 

@@ -42,7 +42,7 @@ draft: false
 - **Founders Fund, Coatue, Sequoia Capital and Andreessen Horowitz** are also expected to take part. Wealthy individuals will get a later retail offering at the $1.25 trillion valuation.
 - The Nasdaq fell **2.9%** on Friday and is **7.8%** below its Oct 6 closing high (Reuters). OpenAI is pursuing a listing in **2027** and wanted to close the round before **Anthropic’s** listing, Reuters has reported. OpenAI did not immediately comment.
 
-**Why it matters to you:** OpenAI’s scale is paid for by rounds like this one. A smaller, cheaper raise is the clearest sign yet that investors want returns, not just growth, and that kind of pressure can show up in prices and plan limits. Compare plans in our [ChatGPT pricing guide](/blog/chatgpt-pricing-explained-2026/) and [OpenAI API pricing](/blog/openai-api-pricing-explained-2026/).
+**Why it matters to you:** OpenAI’s scale is paid for by rounds like this one. A smaller, cheaper raise is the clearest sign yet that investors want returns, not just growth, and that kind of pressure can show up in prices and plan limits. Compare plans in our [ChatGPT pricing guide](/tools/chatgpt/) and [OpenAI API pricing](/blog/openai-api-pricing-explained/).
 
 **Sources:** [Reuters via Investing.com](https://www.investing.com/news/economy-news/openai-cuts-funding-target-by-10-billion-ft-reports-4988969) · [Bloomberg Law](https://news.bloomberglaw.com/private-equity/openai-funding-goal-cut-by-10-billion-as-ai-stocks-dip-ft-says) · [Financial Times](https://www.ft.com/content/bb564eb1-79d4-4694-aa24-1155202a9abc)
 
@@ -59,7 +59,7 @@ draft: false
 
 Anthropic is also removing the **5-hour limit for verified Ultra accounts**, starting Oct 30 with most existing subscribers. Newer accounts keep a temporary limit until they’re verified (to prevent fraud and abuse) and get an email when it’s lifted. Subscribers don’t need to do anything.
 
-**Why it matters to you:** If long [Claude Code](/tools/claude-code/) sessions kept hitting the 5-hour wall, Ultra just got more useful at the same price. See [Claude pricing explained](/blog/claude-pricing-explained-2026/) and [Claude Pro vs Max](/blog/claude-pro-vs-max-2026/).
+**Why it matters to you:** If long [Claude Code](/tools/claude-code/) sessions kept hitting the 5-hour wall, Ultra just got more useful at the same price. See [Claude pricing explained](/tools/claude/) and [Claude Pro vs Max](/blog/claude-pro-vs-max/).
 
 **Sources:** [Claude on X](https://x.com/claudeai/status/2116220869479428500) · [The Verge](https://www.theverge.com/ai-artificial-intelligence/1023576/max-ultra-claude)
 
@@ -118,7 +118,7 @@ Meta first planned the change for Oct 30, delayed it to Nov 20, then **paused th
 - ChatGPT will give less detail on past mass attacks, and can **end chats** that fixate on violence. Repeated ends may pause the account.
 - For teens, ChatGPT will restrict practical information about weapons and security systems even with no sign of violent intent. Rollout starts in the next few weeks.
 
-**Why it matters to you:** Parents and schools using [ChatGPT](/tools/chatgpt/) get tighter defaults. See also [what AI safety and alignment mean](/blog/what-is-ai-safety-alignment-2026/).
+**Why it matters to you:** Parents and schools using [ChatGPT](/tools/chatgpt/) get tighter defaults. See also what AI safety and alignment mean.
 
 **Sources:** [OpenAI](https://openai.com/index/community-safety-report-and-new-protections-for-teens)
 
@@ -138,8 +138,8 @@ Meta first planned the change for Oct 30, delayed it to Nov 20, then **paused th
 
 If you pay for Claude Max, your plan has a new name. Check what you actually get at $100 and $200 before you renew. If you run a website, the shared robots.txt signal will let you opt out of AI training at several companies with one rule. And if you use Opus 4.8 fast mode in production, move to Opus 5.5 before Nov 30.
 
-- Claude's current tiers: [Claude pricing explained](/blog/claude-pricing-explained-2026/).
-- API rates by model: [Anthropic API pricing explained](/blog/anthropic-api-pricing-explained-2026/).
+- Claude's current tiers: [Claude pricing explained](/tools/claude/).
+- API rates by model: [Anthropic API pricing explained](/blog/anthropic-api-pricing-explained/).
 
 ---
 

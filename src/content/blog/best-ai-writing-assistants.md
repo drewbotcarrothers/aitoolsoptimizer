@@ -24,7 +24,7 @@ This is a job guide, not a blind ranking. Prices are US list prices last verifie
 | On-brand marketing at team scale | [Jasper](/tools/jasper/) | Brand voice, knowledge, and audiences are plan features |
 | Notes and docs that stay in one workspace | [Notion AI](/tools/notion-ai/) | AI sits on the pages you already keep |
 | Fiction | [Sudowrite](/tools/sudowrite/) | Built for story, not blog posts |
-| A post that also has to rank | [Writesonic](/tools/writesonic/) or a dedicated SEO tool | Writesonic is now an AI-search visibility product. See the [SEO tools guide](/blog/best-ai-seo-tools-2026/) |
+| A post that also has to rank | [Writesonic](/tools/writesonic/) or a dedicated SEO tool | Writesonic is now an AI-search visibility product. See the [SEO tools guide](/blog/best-ai-seo-tools/) |
 
 > **Figure (writing-stack diagram, not a product screenshot).** **Alt:** A stack of three layers. Layer 1, always on: Grammarly for grammar and tone. Layer 2, drafting: Claude or ChatGPT. Layer 3, only if needed: QuillBot for paraphrase, Jasper for brand systems, Sudowrite for fiction, or an SEO tool for search.
 
@@ -61,15 +61,15 @@ Most knowledge workers need an editor that follows them and one drafter.
 
 Notion’s Free and Plus plans are not the AI product. Notion’s pricing page puts Notion Agent and AI Meeting Notes on **Business at $20 per seat per month**. Custom Agents are a separate credit add-on at $10 per 1,000 credits on Business and Enterprise.
 
-If your writing is mostly slides, switch guides: [Gamma vs Beautiful.ai vs Plus AI vs Canva](/blog/best-ai-presentation-makers/). If your writing is mostly code, use [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex-2026/).
+If your writing is mostly slides, switch guides: [Gamma vs Beautiful.ai vs Plus AI vs Canva](/blog/best-ai-presentation-makers/). If your writing is mostly code, use [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex/).
 
 ### A professional stack that stays cheap
 
 1. Grammarly Free or Pro for the last pass.
-2. One drafter: Claude Pro **or** ChatGPT Plus, not both, until one of them fails a job you repeat. The choice is spelled out in [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude-2026/).
+2. One drafter: Claude Pro **or** ChatGPT Plus, not both, until one of them fails a job you repeat. The choice is spelled out in [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude/).
 3. Nothing else until a team asks for brand control or a CMS workflow.
 
-A handbook page that must reuse locked sentences is [ChatGPT vs Claude for handbook pages](/blog/chatgpt-vs-claude-for-handbook-pages-2026/). The person who keeps the canonical copy in the wiki, and does not publish it, is [best AI tools for docs ops](/blog/best-ai-tools-for-docs-ops-2026/).
+A handbook page that must reuse locked sentences is ChatGPT vs Claude for handbook pages. The person who keeps the canonical copy in the wiki, and does not publish it, is best AI tools for docs ops.
 
 ## Marketing teams
 
@@ -77,7 +77,7 @@ A handbook page that must reuse locked sentences is [ChatGPT vs Claude for handb
 
 [Copy.ai](/tools/copy-ai/) is a go-to-market workflow product, not a student editor. Chat is $29/month or $24/month billed annually for 5 seats. The workflow plans start at Growth for $1,000/month billed annually. Do not land there from a blog-post use case.
 
-[Writesonic](/tools/writesonic/) no longer makes sense as “the cheap AI writer.” Starter is $79/month billed annually and is priced for tracking how a brand shows up in ChatGPT and other answer engines. If that is the job, use the [AI SEO tools comparison](/blog/best-ai-seo-tools-2026/). If it is not, skip it.
+[Writesonic](/tools/writesonic/) no longer makes sense as “the cheap AI writer.” Starter is $79/month billed annually and is priced for tracking how a brand shows up in ChatGPT and other answer engines. If that is the job, use the [AI SEO tools comparison](/blog/best-ai-seo-tools/). If it is not, skip it.
 
 ## Fiction
 

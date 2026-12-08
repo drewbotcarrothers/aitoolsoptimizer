@@ -19,7 +19,7 @@ Limits in the table were read from Google's Gemini Notebook plan help page on Oc
 - **Audio Overviews** turn the sources into a spoken summary. Formats on the current help page include Deep Dive, Brief, Critique, and Debate. You can aim them with a prompt. Google says they can be inaccurate or glitch.
 - Flashcards, quizzes, reports, mind maps, and video overviews are in the same product family as the chat.
 - A personal Google account in a supported country can use it in the browser without a Google AI subscription. You need to be over the age of consent that applies where you live.
-- It is not a web search engine. If you wanted cited search of the live web, that is [Perplexity](/tools/perplexity/), covered in [is Perplexity Pro worth it](/blog/is-perplexity-pro-worth-it-2026/). [Gemini](/tools/gemini/) chat is the general assistant. The notebook is the source-bound one.
+- It is not a web search engine. If you wanted cited search of the live web, that is [Perplexity](/tools/perplexity/), covered in [is Perplexity Pro worth it](/blog/is-perplexity-pro-worth-it/). [Gemini](/tools/gemini/) chat is the general assistant. The notebook is the source-bound one.
 
 ## What the plan table shows now
 
@@ -60,7 +60,7 @@ How to use the free caps for a course is [how to use Gemini Notebook for studyin
 
 - It did not become Gemini chat. You still bring the sources. Empty notebook, thin answer.
 - It did not become unlimited because the name sounds like a flagship. Three Audio Overviews a day is the free audio cap in the table.
-- It did not pick up [Claude](/tools/claude/)'s or [ChatGPT](/tools/chatgpt/)'s coding-agent job. Comparing those assistants is [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude-2026/).
+- It did not pick up [Claude](/tools/claude/)'s or [ChatGPT](/tools/chatgpt/)'s coding-agent job. Comparing those assistants is [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude/).
 - A school or work policy that blocked NotebookLM still applies. The rename is not a new vendor review.
 
 ## Who should move up, and who should stay

@@ -47,7 +47,7 @@ You still see the tool calls (such as an edit’s diff), not the code. Press **C
 
 **The catch:** in auto mode, the classifier reviews **the code, not each tool call**, and it can’t see values computed at run time. Anthropic says to keep permission rules or hooks for any call you must control.
 
-**Why it matters to you:** If you pay for Claude Code on a subscription, multi-step jobs can now run as one script, and Claude reads less raw output. That should help with long sessions and usage limits, but Anthropic doesn’t give a figure. Plans and limits: [Claude Code pricing explained](/blog/claude-code-pricing-explained-2026/). New to it? Start with [Claude Code for beginners](/blog/claude-code-for-beginners-2026/), and see [what is tool-calling orchestration](/blog/what-is-tool-calling-orchestration-2026/).
+**Why it matters to you:** If you pay for Claude Code on a subscription, multi-step jobs can now run as one script, and Claude reads less raw output. That should help with long sessions and usage limits, but Anthropic doesn’t give a figure. Plans and limits: [Claude Code pricing explained](/tools/claude-code/). New to it? Start with [Claude Code for beginners](/blog/claude-code-for-beginners/), and see what is tool-calling orchestration.
 
 **Sources:** [Claude Code Docs](https://code.claude.com/docs/en/code-mode) · [@ClaudeDevs on X](https://x.com/ClaudeDevs/status/2122801681939234950)
 
@@ -57,7 +57,7 @@ You still see the tool calls (such as an edit’s diff), not the code. Press **C
 
 **Short answer:** Build and explore interactive 3D worlds in your browser, now with live edits. Google is rolling out a new **Project Genie** experience to eligible **Google AI Ultra** subscribers. Genie 4 lets you type a new prompt while you move around to change the world (shift the weather, drop in a character) and adds **real-time native audio**. Genie 3 stays in the model picker with sessions of up to **3 minutes** per generation (up from 60 seconds), world chaining and 360-degree panorama seeding. A new Project Genie agent builds worlds from a conversation, and a community gallery lets you remix others’ worlds. Everything carries **SynthID** watermarks.
 
-**Why it matters to you:** World models are turning into a paid consumer product. It’s an Ultra perk for now; [Gemini](/tools/gemini/) Pro members can join the waitlist. Plans: [Gemini pricing explained](/blog/gemini-pricing-explained-2026/).
+**Why it matters to you:** World models are turning into a paid consumer product. It’s an Ultra perk for now; [Gemini](/tools/gemini/) Pro members can join the waitlist. Plans: [Gemini pricing explained](/tools/gemini/).
 
 **Sources:** [Google](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/) · [@GoogleDeepMind on X](https://x.com/GoogleDeepMind/status/2123117733709586849)
 
@@ -75,7 +75,7 @@ You still see the tool calls (such as an edit’s diff), not the code. Press **C
 | OpenAI and Anthropic models | Tier 1 or higher |
 | Claude Opus 5, Opus 5.5, Fable | Tier 2 or higher |
 
-**Why it matters to you:** Switching models becomes a one-line change in code you already have, which makes it easier to send cheap tasks to cheap models. Compare per-token prices on our [Models page](/models/) and see [Perplexity pricing explained](/blog/perplexity-pricing-explained-2026/).
+**Why it matters to you:** Switching models becomes a one-line change in code you already have, which makes it easier to send cheap tasks to cheap models. Compare per-token prices on our [Models page](/models/) and see [Perplexity pricing explained](/tools/perplexity/).
 
 **Sources:** [Perplexity Docs](https://docs.perplexity.ai/docs/orchestrator/quickstart) · [Perplexity FAQ](https://docs.perplexity.ai/docs/orchestrator/faq) · [@perplexity_ai on X](https://x.com/perplexity_ai/status/2122785177135096053)
 
@@ -105,7 +105,7 @@ You still see the tool calls (such as an edit’s diff), not the code. Press **C
 
 **Short answer:** Yes. Snap’s new **Easy Lens CLI** lets you describe a Lens in plain language and have [Claude Code](/tools/claude-code/), [Cursor](/tools/cursor/) or [Codex](/tools/openai-codex/) build it with **100+** AR building blocks and **50** AI asset generators. The agent makes previews, sends test builds to your phone, publishes to Snapchat and tracks how the Lens performs. It runs on Mac, Windows and Linux. Lens+ Payouts members can earn from these Lenses; Snap says it paid **$1.8 million** to Lens+ creators last month.
 
-**Why it matters to you:** More platforms now ship a CLI for AI coding agents, so the assistant you already use becomes the way you build for other apps. Compare the three: [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex-2026/).
+**Why it matters to you:** More platforms now ship a CLI for AI coding agents, so the assistant you already use becomes the way you build for other apps. Compare the three: [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex/).
 
 **Sources:** [TechCrunch](https://techcrunch.com/2026/11/18/snapchat-now-lets-developers-build-ar-lenses-with-ai-coding-assistants-like-claude-code-and-cursor/)
 
@@ -125,8 +125,8 @@ You still see the tool calls (such as an edit’s diff), not the code. Press **C
 
 If you use Claude Code, Code Mode is experimental. Try it on a test project before trusting it with parallel tool calls in real work. Perplexity's Orchestrator API puts many models behind one key, which is handy for comparing models without opening several accounts.
 
-- Claude Code's plans and limits: [Claude Code review](/blog/claude-code-review-2026/).
-- Perplexity's paid options: [Perplexity pricing explained](/blog/perplexity-pricing-explained-2026/).
+- Claude Code's plans and limits: [Claude Code review](/tools/claude-code/).
+- Perplexity's paid options: [Perplexity pricing explained](/tools/perplexity/).
 
 ---
 

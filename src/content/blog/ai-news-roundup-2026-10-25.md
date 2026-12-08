@@ -72,7 +72,7 @@ According to the Texas Tribune, the case was filed in Collin County district cou
 
 An OpenAI spokesperson told the Tribune the company has worked with experts to mitigate risks and is “committed to working with Texas and other states on advancing pragmatic AI policies that apply to the entire AI industry — not just one company.”
 
-**Why it matters:** State lawsuits could bring age gates and outside reviews of new models. If teens at home or in your school use [ChatGPT](/tools/chatgpt/), expect the access rules to keep changing. See our [best AI tools for students](/blog/best-ai-tools-for-students-2026/) guide.
+**Why it matters:** State lawsuits could bring age gates and outside reviews of new models. If teens at home or in your school use [ChatGPT](/tools/chatgpt/), expect the access rules to keep changing. See our [best AI tools for students](/blog/best-ai-tools-for-students/) guide.
 
 **Sources:** [Texas Attorney General](https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-sues-openai-and-ceo-sam-altman-lying-users-and-harming-texans) · [Texas Tribune](https://www.texastribune.org/2026/10/23/ken-paxton-chatgpt-openai-lawsuit-texas-attorney-general/)
 
@@ -90,7 +90,7 @@ An OpenAI spokesperson told the Tribune the company has worked with experts to m
 
 The “S&P 493” is the S&P 500 minus Alphabet, Amazon, Apple, Meta, Microsoft, Nvidia and Tesla. Slok says mainstream companies are starting to see token spending “not as a source of growth but as a cost center,” and adds: “AI may be a great calculator, but in business, intelligence is mostly judgment.” TechCrunch reported the note on October 25.
 
-**Why it matters:** If your company is asking what its AI tools actually return, you’re not alone. Measure time saved and results, not just seats bought. Start with our [best AI productivity tools](/blog/best-ai-productivity-tools-2026/) guide.
+**Why it matters:** If your company is asking what its AI tools actually return, you’re not alone. Measure time saved and results, not just seats bought. Start with our [best AI productivity tools](/blog/best-ai-productivity-tools/) guide.
 
 **Sources:** [Apollo](https://www.apollo.com/wealth/insights-news/insights/daily-spark/no-signs-of-ai-payoff-outside-the-tech-sector) · [TechCrunch](https://techcrunch.com/2026/10/25/ai-delivers-zero-financial-payoff-to-most-companies-according-to-apollo-economist/)
 
@@ -102,7 +102,7 @@ The “S&P 493” is the S&P 500 minus Alphabet, Amazon, Apple, Meta, Microsoft,
 
 Digitalisation director Mikael Wettercrantz wrote on the staff intranet that using AI services without agreements can have consequences for information security. The block isn’t total: the Government Offices told SVT that staff can still reach the ChatGPT and Claude language models through **Intric**, its internal AI platform. Sweden’s Tax Agency and the National Board of Institutional Care already have similar blocks, and the Enforcement Authority is preparing a decision.
 
-**Why it matters:** Employers are drawing a hard line between contracted AI tools and consumer chatbots. Check your workplace’s approved-tools list before pasting work data into any AI. See our [Microsoft Copilot](/tools/microsoft-copilot/) review and how to write an [AI data retention policy](/blog/how-to-write-an-ai-data-retention-policy-with-ai-2026/).
+**Why it matters:** Employers are drawing a hard line between contracted AI tools and consumer chatbots. Check your workplace’s approved-tools list before pasting work data into any AI. See our [Microsoft Copilot](/tools/microsoft-copilot/) review and how to write an AI data retention policy.
 
 **Sources:** [Sveriges Radio](https://www.sverigesradio.se/artikel/chat-gpt-och-claude-forbjuder-regeringskansliet) · [SVT](https://www.svt.se/nyheter/inrikes/ai-tjanster-sparras-pa-regeringskansliet) · [Decrypt](https://decrypt.co/381763/sweden-government-offices-block-chatgpt-claude)
 
@@ -133,7 +133,7 @@ Owners can train new tricks in simulation with reinforcement learning, deploy th
 
 **Short answer:** It made the first episode. On **Friday, October 23**, Grok Imagine shared a **7-minute**, AI-generated first episode of an “Odyssey” series on X, crediting the creative collaboration to **Wonder Studios** and director **Dev Walker**, Variety reports. In July, Elon Musk said Grok Imagine would make a full-length, “historically accurate” movie of *The Odyssey* before the end of 2026.
 
-**Why it matters:** AI video is moving from short clips to multi-minute episodes. Expect more AI-made series, and more debate about quality and credit. Compare tools in our [best AI video generators](/blog/best-ai-video-generators-2026/) guide, or read our [Grok](/tools/grok/) and [Runway](/tools/runway/) reviews.
+**Why it matters:** AI video is moving from short clips to multi-minute episodes. Expect more AI-made series, and more debate about quality and credit. Compare tools in our [best AI video generators](/blog/best-ai-video-generators/) guide, or read our [Grok](/tools/grok/) and [Runway](/tools/runway/) reviews.
 
 **Sources:** [Variety](https://variety.com/2026/film/news/elon-musks-grok-ai-generated-odyssey-1236930662/)
 
@@ -143,8 +143,8 @@ Owners can train new tricks in simulation with reinforcement learning, deploy th
 
 Today was legal and political, not product news. If your workplace limits which AI tools staff can use, as Sweden's government now does, check your employer's approved list before you paste work into a chatbot. The lawsuits don't change how the tools work today, but they can change what training data and features look like later.
 
-- If Copilot is the approved tool at work: [Microsoft Copilot pricing explained](/blog/microsoft-copilot-pricing-explained-2026/).
-- Comparing the main assistants: [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude-2026/).
+- If Copilot is the approved tool at work: [Microsoft Copilot pricing explained](/tools/microsoft-copilot/).
+- Comparing the main assistants: [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude/).
 
 ---
 

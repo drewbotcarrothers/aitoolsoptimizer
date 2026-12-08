@@ -59,7 +59,7 @@ Reuters notes that Google began selling TPUs directly to some customers this yea
 
 Agencies can buy at the OneGov discount through GSA’s Multiple Award Schedule today. Anthropic is also launching a program to help agencies roll Claude out.
 
-**Why it matters:** Government is turning into a price war for AI labs. If you work in or sell to the public sector, Claude just got a lot cheaper to pilot. See our [Claude](/tools/claude/) and [Claude Code](/tools/claude-code/) guides, and [Claude Enterprise pricing](/blog/claude-enterprise-pricing-explained-2026/).
+**Why it matters:** Government is turning into a price war for AI labs. If you work in or sell to the public sector, Claude just got a lot cheaper to pilot. See our [Claude](/tools/claude/) and [Claude Code](/tools/claude-code/) guides, and [Claude Enterprise pricing](/tools/claude/).
 
 **Sources:** [Anthropic](https://www.anthropic.com/news/expanding-partnership-gsa)
 
@@ -73,7 +73,7 @@ Agencies can buy at the OneGov discount through GSA’s Multiple Award Schedule 
 - **Apps today:** Google has launched **50+ Connected Apps**. **Adobe**, **Experian**, **Localiza** and **Peloton** are live in Gemini and come to Search in the coming weeks. **Calm** is coming to both.
 - **Also today:** Chrome’s AI autofill can now suggest details from your **Gmail**, like a flight confirmation number. It’s opt-in, rolling out to U.S. users on desktop and in Gemini in Chrome on iOS and Android (TechCrunch).
 
-**Why it matters:** This is SEO for the agent era. If your app isn’t connected, Gemini can’t use it for people. New to MCP? Read [what the Model Context Protocol is](/blog/what-is-model-context-protocol-2026/), or check [Gemini pricing](/blog/gemini-pricing-explained-2026/).
+**Why it matters:** This is SEO for the agent era. If your app isn’t connected, Gemini can’t use it for people. New to MCP? Read [what the Model Context Protocol is](/blog/what-is-model-context-protocol/), or check [Gemini pricing](/tools/gemini/).
 
 **Sources:** [Google](https://blog.google/innovation-and-ai/technology/developers-tools/connected-apps-one-place/) · [TechCrunch](https://techcrunch.com/2026/10/28/as-ai-agents-reshape-the-web-google-opens-gemini-and-search-to-more-apps/) · [TechCrunch on Chrome autofill](https://techcrunch.com/2026/10/28/chromes-ai-powered-autofill-can-now-dig-through-your-gmail-to-fill-out-forms/)
 
@@ -94,7 +94,7 @@ Agencies can buy at the OneGov discount through GSA’s Multiple Award Schedule 
 
 OpenAI says your dot keeps the same context and plugins wherever you reach it, and texting doesn’t give the dot or OpenAI access to your other text conversations.
 
-**Why it matters:** Always-on agents are moving into the apps you already check all day. You can hand off a task from your messages without opening ChatGPT. Learn more in our [OpenAI dots guide](/tools/openai-dots/) and [dots pricing explained](/blog/openai-dots-pricing-explained-2026/).
+**Why it matters:** Always-on agents are moving into the apps you already check all day. You can hand off a task from your messages without opening ChatGPT. Learn more in our [OpenAI dots guide](/tools/openai-dots/) and [dots pricing explained](/tools/openai-dots/).
 
 **Sources:** [ChatGPT Learn](https://learn.chatgpt.com/docs/dots/channels) · [9to5Mac](https://9to5mac.com/2026/10/28/openai-expanding-chatgpt-dot-access-to-imessage-and-rcs/)
 
@@ -115,7 +115,7 @@ OpenAI says your dot keeps the same context and plugins wherever you reach it, a
 
 It works on **recorded audio, not live streams**. Nvidia also released **Granary v2**, an open speech dataset covering **463,062 hours** in **48 languages**. The model is on Hugging Face and ModelScope, with quantized versions for local use “coming soon.” Leaderboard claims are Nvidia’s.
 
-**Why it matters:** Free, high-quality transcription you can run yourself is good news for meeting notes, podcasts and medical dictation, especially if your audio can’t leave your own servers. Compare hosted options in [best AI meeting notetakers](/blog/best-ai-meeting-notetakers/), [Otter.ai](/tools/otter-ai/) and [Fireflies.ai](/tools/fireflies-ai/), or read [what open-source AI means](/blog/what-is-open-source-ai-2026/).
+**Why it matters:** Free, high-quality transcription you can run yourself is good news for meeting notes, podcasts and medical dictation, especially if your audio can’t leave your own servers. Compare hosted options in [best AI meeting notetakers](/blog/best-ai-meeting-notetakers/), [Otter.ai](/tools/otter-ai/) and [Fireflies.ai](/tools/fireflies-ai/), or read [what open-source AI means](/blog/what-is-open-source-ai/).
 
 **Sources:** [Nvidia on Hugging Face](https://huggingface.co/blog/nvidia/nemotron-transcribe-granary) · [TechCrunch](https://techcrunch.com/2026/10/28/voice-ai-in-vogue-nvidia-releases-new-open-transcription-model/)
 
@@ -130,7 +130,7 @@ It works on **recorded audio, not live streams**. Nvidia also released **Granary
 - **Pushback:** Rep. **James Comer**, who chairs the House Oversight Committee, wrote to Governor **Matt Meyer** on Oct. 26 asking for documents. He warned the plan could shield AI companies from responsibility for reckless harm, and floated federal limits on state AI rules.
 - **Timing:** Spotlight Delaware reported the bill is likely to be introduced next year (via Ars). About two-thirds of Fortune 500 companies are incorporated in Delaware.
 
-**Why it matters:** Who is liable when an AI agent signs a contract or causes harm is becoming a real legal question. It’s a draft, not law. Background: [what an AI agent is](/blog/what-is-an-ai-agent-2026/) and why agents need an [escalation policy](/blog/what-is-ai-agent-escalation-policy-2026/).
+**Why it matters:** Who is liable when an AI agent signs a contract or causes harm is becoming a real legal question. It’s a draft, not law. Background: [what an AI agent is](/blog/what-is-an-ai-agent/) and why agents need an escalation policy.
 
 **Sources:** [Ars Technica](https://arstechnica.com/tech-policy/2026/10/no-human-at-the-helm-delaware-plan-would-let-ai-agents-run-entire-businesses/) · [House Oversight letter (PDF)](https://oversight.house.gov/wp-content/uploads/2026/10/Letter-to-Delaware-re-AIC_10.26.26.pdf)
 
@@ -150,7 +150,7 @@ It works on **recorded audio, not live streams**. Nvidia also released **Granary
 
 Group theorists Richard Lyons and Ronald Solomon were consulted, and Axiom plans to publish an errata list. Axiom notes that humans still check that the final formal statement says what it should. The Lean software checks every step of the proof itself.
 
-**Why it matters:** AI agents can now check work no human team could fully re-read, and they found real errors doing it. The same idea applies to auditing code, contracts and research. See yesterday’s [AI math claims](/blog/ai-news-roundup-2026-10-27/), our guide to [AI reasoning models](/blog/what-is-ai-reasoning-models-2026/), and [AI agent orchestration](/blog/what-is-ai-agent-orchestration-2026/).
+**Why it matters:** AI agents can now check work no human team could fully re-read, and they found real errors doing it. The same idea applies to auditing code, contracts and research. See yesterday’s [AI math claims](/blog/ai-news-roundup-2026-10-27/), our guide to [AI reasoning models](/blog/what-is-ai-reasoning-models/), and AI agent orchestration.
 
 **Sources:** [Axiom](https://axiommath.ai/research/the-enormous-theorem-formalized/)
 
@@ -160,8 +160,8 @@ Group theorists Richard Lyons and Ronald Solomon were consulted, and Axiom plans
 
 If you're in US government, the GSA deal cuts Claude Enterprise and API prices by 40%. For everyone else, Google's Connected Apps Platform means more of your apps will soon work inside Gemini and Search through MCP. Nvidia's free open-weight transcription model is an option if you transcribe in many languages and want to run it yourself.
 
-- What MCP is and why it matters: [what the Model Context Protocol is](/blog/what-is-model-context-protocol-2026/).
-- Meeting transcription tools compared: [best AI meeting notetakers](/blog/best-ai-meeting-notetakers).
+- What MCP is and why it matters: [what the Model Context Protocol is](/blog/what-is-model-context-protocol/).
+- Meeting transcription tools compared: [best AI meeting notetakers](/blog/best-ai-meeting-notetakers/).
 
 ---
 

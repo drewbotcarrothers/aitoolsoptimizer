@@ -21,7 +21,7 @@ Prices below were last verified October 16, 2026. Replit’s pricing page did no
 | A full-stack web app you want hosted, with tokens that roll over | [Bolt.new](/tools/bolt-new/) | You need more than 1 million tokens a month or you want the Bolt badge gone. Pro from $25/month |
 | Something you will keep editing in a real environment, with collaborators | [Replit](/tools/replit/) | Starter is free. Core and Pro exist; confirm the price on Replit’s site |
 | A React or Next.js interface, not the whole product | [v0](/tools/v0/) by Vercel | Plus is $30/user/month |
-| A codebase a developer will own for years | [Cursor](/tools/cursor/) or [Claude Code](/tools/claude-code/) | You have left “without coding.” See [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex-2026/) |
+| A codebase a developer will own for years | [Cursor](/tools/cursor/) or [Claude Code](/tools/claude-code/) | You have left “without coding.” See [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex/) |
 
 > **Figure (build-path diagram, not a product screenshot).** **Alt:** Prompt, then three tools. Lovable chats and hosts. Bolt.new chats, shows the code, and hosts on Bolt Cloud. Replit’s Agent builds inside a cloud IDE and publishes. A side path, v0, stops at the interface. An exit path leads to Cursor or Claude Code when a developer takes over.
 

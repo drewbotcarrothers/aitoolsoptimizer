@@ -48,7 +48,7 @@ draft: false
 - The filing carries more than **90 pages** of risk factors. TechCrunch highlights new language: Anthropic’s “internal estimates and our expectations regarding future models, rather than our current models, indicate that we may imminently meet our Responsible Scaling Policy’s definition of ‘dramatically accelerated progress attributable to AI.’” It says no current model has been designated as crossing that line.
 - Anthropic also says it doesn’t expect to safely let Claude fully design and build future frontier models “without meaningful human supervision or understanding,” and is considering policy updates to keep humans in control.
 
-**Why it matters to you:** The company behind [Claude](/tools/claude/) and [Claude Code](/tools/claude-code/) is growing fast but spending far faster on compute. Plans are already moving: since Oct 30, Claude’s Max 20x plan became **Ultra**, and fast mode for Claude Opus 4.8 is set to shut off on **Nov 30** (see our [Oct 31 roundup](/blog/ai-news-roundup-2026-10-31/)). Keep your prompts and workflows portable, and keep a second model you trust. Check what you actually pay in [Claude pricing explained](/blog/claude-pricing-explained-2026/) and the [Anthropic API pricing guide](/blog/anthropic-api-pricing-explained-2026/), and compare API prices on our [models page](/models/).
+**Why it matters to you:** The company behind [Claude](/tools/claude/) and [Claude Code](/tools/claude-code/) is growing fast but spending far faster on compute. Plans are already moving: since Oct 30, Claude’s Max 20x plan became **Ultra**, and fast mode for Claude Opus 4.8 is set to shut off on **Nov 30** (see our [Oct 31 roundup](/blog/ai-news-roundup-2026-10-31/)). Keep your prompts and workflows portable, and keep a second model you trust. Check what you actually pay in [Claude pricing explained](/tools/claude/) and the [Anthropic API pricing guide](/blog/anthropic-api-pricing-explained/), and compare API prices on our [models page](/models/).
 
 **Sources:** [SEC (S-1/A)](https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm) · [CNBC](https://www.cnbc.com/2026/11/02/anthropic-ant-s-1-quarter-financials.html) · [TechCrunch](https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/)
 
@@ -63,7 +63,7 @@ draft: false
 - The Times wants a permanent injunction plus damages. The New York Daily News, Chicago Tribune and Orlando Sentinel filed a similar suit the same day.
 - Perplexity, which isn’t a defendant here, called the suit “disinformation.” Brave hadn’t commented to Ars Technica.
 
-**Why it matters to you:** Many AI search tools rely on third-party search indexes for fresh web results. If this case limits that supply, answers in tools like [Perplexity](/tools/perplexity/) could change. See our [Perplexity review](/blog/perplexity-review-2026/) and [Perplexity alternatives](/blog/perplexity-alternatives-2026/).
+**Why it matters to you:** Many AI search tools rely on third-party search indexes for fresh web results. If this case limits that supply, answers in tools like [Perplexity](/tools/perplexity/) could change. See our [Perplexity review](/tools/perplexity/) and [Perplexity alternatives](/blog/perplexity-alternatives/).
 
 **Sources:** [Ars Technica](https://arstechnica.com/tech-policy/2026/11/nyt-demands-brave-shut-down-its-paywall-blocker-and-end-deals-with-ai-firms/) · [NYT complaint (PDF)](https://nytco-assets.nytimes.com/2026/11/new-york-times-brave-complaint-11-2-26.pdf)
 
@@ -77,7 +77,7 @@ draft: false
 - For scale, Microsoft’s Satya Nadella said in 2023 that Bing had about **3%** of search.
 - Fry also said ads “have not negatively impacted the product or the usage of the product.” OpenAI recently started showing images of sponsored products in ChatGPT.
 
-**Why it matters to you:** If you publish online, AI answers are becoming a real traffic source next to Google. If you research with AI, double-check the sources it cites. Compare [ChatGPT](/tools/chatgpt/) and Perplexity in [ChatGPT vs Perplexity for research](/blog/chatgpt-vs-perplexity-for-research-2026/).
+**Why it matters to you:** If you publish online, AI answers are becoming a real traffic source next to Google. If you research with AI, double-check the sources it cites. Compare [ChatGPT](/tools/chatgpt/) and Perplexity in [ChatGPT vs Perplexity for research](/blog/chatgpt-vs-perplexity-for-research/).
 
 **Sources:** [The Verge](https://www.theverge.com/ai-artificial-intelligence/1025482/openai-says-chatgpt-is-catching-up-to-google-in-search)
 
@@ -90,7 +90,7 @@ draft: false
 - TechCrunch reports the change applies next year, and that schools that restrict AI altogether lose Google Search too, because Google says “Search and AI are deeply integrated.”
 - **Guided Learning**, which coaches students step by step instead of giving final answers, is globally available in Google Classroom starting today. A pilot in Search starts in select U.S. schools later this month.
 
-**Why it matters to you:** Parents and teachers get a clearer on/off switch, but the switch also covers Search. If you use AI for studying, see [Gemini](/tools/gemini/), [ChatGPT vs Gemini for students](/blog/chatgpt-vs-gemini-for-students-2026/) and [the best AI tools for students](/blog/best-ai-tools-for-students-2026/).
+**Why it matters to you:** Parents and teachers get a clearer on/off switch, but the switch also covers Search. If you use AI for studying, see [Gemini](/tools/gemini/), [ChatGPT vs Gemini for students](/blog/chatgpt-vs-gemini-for-students/) and [the best AI tools for students](/blog/best-ai-tools-for-students/).
 
 **Sources:** [Google](https://blog.google/products-and-platforms/products/education/ai-learning-era-updates-2026/) · [TechCrunch](https://techcrunch.com/2026/11/03/google-will-let-schools-disable-its-ai-tools-but-not-without-sacrificing-search/)
 
@@ -105,7 +105,7 @@ draft: false
 - Threads are held in memory, encrypted, not written to disk, and **expire 5 minutes** after the last request.
 - Available on the Claude Platform, AWS, Microsoft Foundry and Google Cloud.
 
-**Why it matters to you:** Long [Claude Code](/tools/claude-code/) sessions should start answering faster, with no change to your bill. Builders of agents get the same speedup by adding one parameter. See [Claude Code pricing explained](/blog/claude-code-pricing-explained-2026/).
+**Why it matters to you:** Long [Claude Code](/tools/claude-code/) sessions should start answering faster, with no change to your bill. Builders of agents get the same speedup by adding one parameter. See [Claude Code pricing explained](/tools/claude-code/).
 
 **Sources:** [Anthropic](https://claude.com/resources/articles/message-threads) · [Claude release notes](https://platform.claude.com/docs/en/release-notes/overview) · [The New Stack](https://thenewstack.io/anthropic-claude-message-threads/)
 
@@ -120,7 +120,7 @@ draft: false
 - On BenchCAD 2.0, a newer internal model averaged **0.875** vs **0.594** for GPT-6 Astra at its highest reasoning setting.
 - OpenAI is expanding work with Chip Ganassi Racing and starting a research collaboration with **Mazda** on aerodynamics and crash safety.
 
-**Why it matters to you:** AI is moving from code into CAD and engineering drawings, but humans still catch the manufacturing details. See [OpenAI Codex](/tools/openai-codex/) and [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex-2026/).
+**Why it matters to you:** AI is moving from code into CAD and engineering drawings, but humans still catch the manufacturing details. See [OpenAI Codex](/tools/openai-codex/) and [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex/).
 
 **Sources:** [OpenAI](https://openai.com/index/accelerating-engineering-for-the-physical-world)
 
@@ -140,7 +140,7 @@ draft: false
 - In Spanish, **32%** of voting answers were a refusal, an error or no answer, versus 14% in English.
 - Anthropic told NPR some Claude safeguards may not have been active because IFPG used an API. IFPG says its comparison found API and web answers comparable.
 
-**Why it matters to you:** For anything with a deadline, like voting, taxes or legal filings, use the chatbot to find the official source, then read that source. See [how to fact-check AI writing](/blog/how-to-fact-check-ai-writing-2026/), [Claude](/tools/claude/) and [Microsoft Copilot](/tools/microsoft-copilot/).
+**Why it matters to you:** For anything with a deadline, like voting, taxes or legal filings, use the chatbot to find the official source, then read that source. See how to fact-check AI writing, [Claude](/tools/claude/) and [Microsoft Copilot](/tools/microsoft-copilot/).
 
 **Sources:** [IFPG](https://innovatingforpublicgood.substack.com/p/new-analysis-finds-ai-platforms-providing) · [NPR](https://www.npr.org/2026/11/02/nx-s1-6025407/chatbots-midterms-voting-advice) · [Quartz](https://qz.com/ai-chatbots-voting-answers-inaccurate-midterms-study-110326)
 
@@ -150,8 +150,8 @@ draft: false
 
 ChatGPT now handles a fifth of Google's search volume. If you use it for search, check its sources, especially for anything time-sensitive: the Election Day study found wrong voting-logistics answers 13.9% of the time. Parents and teachers should note that Google is switching its AI tools off by default for K-12 student accounts.
 
-- AI search tools compared: [Perplexity vs ChatGPT vs Gemini for search](/blog/perplexity-vs-chatgpt-vs-gemini-for-search-2026/).
-- Classroom tools: [best AI tools for teachers](/blog/best-ai-tools-for-teachers-2026/).
+- AI search tools compared: Perplexity vs ChatGPT vs Gemini for search.
+- Classroom tools: [best AI tools for teachers](/blog/best-ai-tools-for-teachers/).
 
 ---
 

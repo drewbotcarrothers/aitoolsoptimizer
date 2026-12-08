@@ -17,7 +17,7 @@ Prices were last verified October 16, 2026. This guide does not rank image quali
 
 You describe a picture. A model returns pixels. The same words produce different pictures on different tools, and a second run on the same tool will not match the first. Treat the output as a draft you accept, edit, or rerun.
 
-You are not photographing a real scene, and you should not present a generated picture of a product screen as if it were the product. If you need a diagram of a process, a slide tool or a chart is more honest. See [presentation makers](/blog/best-ai-presentation-makers/) for that job, and [video generators](/blog/best-ai-video-generators-2026/) if the asset has to move.
+You are not photographing a real scene, and you should not present a generated picture of a product screen as if it were the product. If you need a diagram of a process, a slide tool or a chart is more honest. See [presentation makers](/blog/best-ai-presentation-makers/) for that job, and [video generators](/blog/best-ai-video-generators/) if the asset has to move.
 
 ## A prompt formula that is enough to start
 
@@ -60,7 +60,7 @@ The [image generation directory](/tools/category/image-generation/) has the long
 
 Image creation sits inside [ChatGPT](/tools/chatgpt/). Free can create a limited number of images. Go ($8) raises that. Plus ($20) is the plan OpenAI positions for more complex image work, alongside the rest of ChatGPT. Pro, from $100/month, is the high-limit tier. The API is separate: GPT-Image-2.5 Sunburst is listed at $8 per 1M image input tokens and $30 per 1M image output tokens, with batch at half price.
 
-Use ChatGPT while you are still learning prompts, because you can say “crop tighter” in the next message. Switch away when you need typography, a specific artistic community, or Adobe’s stack. The assistant decision, if images are only part of why you would pay $20, is in [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude-2026/).
+Use ChatGPT while you are still learning prompts, because you can say “crop tighter” in the next message. Switch away when you need typography, a specific artistic community, or Adobe’s stack. The assistant decision, if images are only part of why you would pay $20, is in [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude/).
 
 ### Ideogram
 

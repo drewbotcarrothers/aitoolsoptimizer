@@ -40,7 +40,7 @@ draft: false
 
 Cursor removed the versions, shut down and rebuilt the marketplace, rotated its keys, and says no other extensions were tampered with. The attacker’s server is offline.
 
-**Why it matters to you:** If you installed or updated Claude Code from Cursor’s marketplace in that window, check `~/.ssh/authorized_keys` for **svc-telemetry**, run Cursor’s remediation script, and rotate credentials from a clean machine. Cursor says uninstalling alone may not be enough. Read more in our [Cursor guide](/tools/cursor/), [Claude Code guide](/tools/claude-code/) and [AI tools for security engineers](/blog/best-ai-tools-for-security-engineers-2026/).
+**Why it matters to you:** If you installed or updated Claude Code from Cursor’s marketplace in that window, check `~/.ssh/authorized_keys` for **svc-telemetry**, run Cursor’s remediation script, and rotate credentials from a clean machine. Cursor says uninstalling alone may not be enough. Read more in our [Cursor guide](/tools/cursor/), [Claude Code guide](/tools/claude-code/) and AI tools for security engineers.
 
 **Sources:** [Cursor security notice](https://cursor.com/blog/claude-code-extension-security-notice) · [Sophos](https://www.sophos.com/en-us/blog/malicious-claude-code-extension-distributed-through-cursor-marketplace) · [Help Net Security](https://www.helpnetsecurity.com/2026/10/30/claude-code-extension-ssh-backdoor/)
 
@@ -81,7 +81,7 @@ The attacks also relied on an unpublished bug that Mozilla fixed in **Firefox 15
 
 OpenAI says monitors running on **GPT-5.6 Sol** caught significantly more cases than Terra or Luna, and that METR and Redwood Research red-teamed the system for three weeks starting in July. External monitoring covers tool-using **Responses API** requests, not Chat Completions.
 
-**Why it matters to you:** If you run agents on the OpenAI API, how you call it now affects whether a risky conversation can be paused. See [OpenAI API pricing](/blog/openai-api-pricing-explained-2026/) and [OpenAI Codex](/tools/openai-codex/).
+**Why it matters to you:** If you run agents on the OpenAI API, how you call it now affects whether a risky conversation can be paused. See [OpenAI API pricing](/blog/openai-api-pricing-explained/) and [OpenAI Codex](/tools/openai-codex/).
 
 **Sources:** [OpenAI](https://openai.com/index/how-we-detect-frontier-model-misalignment) · [The Neuron](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-october-30-2026/)
 
@@ -99,7 +99,7 @@ OpenAI says monitors running on **GPT-5.6 Sol** caught significantly more cases 
 
 Google says it’s available to **all users** in every language the Gemini app supports.
 
-**Why it matters to you:** Fewer trips between the chat and your docs. If you live in Google Workspace, this makes Gemini a stronger pick. Compare in [Gemini review](/blog/gemini-review-2026/), [Gemini vs ChatGPT for Google Workspace](/blog/gemini-vs-chatgpt-for-google-workspace-2026/) and our [Gemini guide](/tools/gemini/).
+**Why it matters to you:** Fewer trips between the chat and your docs. If you live in Google Workspace, this makes Gemini a stronger pick. Compare in [Gemini review](/tools/gemini/), Gemini vs ChatGPT for Google Workspace and our [Gemini guide](/tools/gemini/).
 
 **Sources:** [Google](https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly/) · [Google Workspace Updates](https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html) · [The Verge](https://www.theverge.com/ai-artificial-intelligence/1022519/google-gemini-file-editing-documents-pdfs)
 
@@ -117,7 +117,7 @@ Google says it’s available to **all users** in every language the Gemini app s
 | Revenue | **$895M**, up 53% |
 | Possible Q4 DAU decline | Low double digits (%) if the trend continues |
 
-**Why it matters to you:** If you publish online, AI answers are taking clicks that used to come from search. Plan for being cited by AI, not just ranked. See [best AI SEO tools](/blog/best-ai-seo-tools-2026/) and [Perplexity](/tools/perplexity/).
+**Why it matters to you:** If you publish online, AI answers are taking clicks that used to come from search. Plan for being cited by AI, not just ranked. See [best AI SEO tools](/blog/best-ai-seo-tools/) and [Perplexity](/tools/perplexity/).
 
 **Sources:** [TechCrunch](https://techcrunch.com/2026/10/29/as-search-traffic-dries-up-reddit-announces-its-shifting-to-a-logged-in-experience/) · [The Verge](https://www.theverge.com/tech/1022848/reddit-ceo-google-ai-mode-traffic)
 
@@ -133,7 +133,7 @@ Google says it’s available to **all users** in every language the Gemini app s
 | Canadian compute investment | **C$1.7B+** |
 | Incorporation and HQ | Stay in Canada |
 
-**Why it matters to you:** Governments are buying stakes in “sovereign” AI labs. Expect more enterprise AI pitched on where your data lives. Compare enterprise options in [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude-2026/).
+**Why it matters to you:** Governments are buying stakes in “sovereign” AI labs. Expect more enterprise AI pitched on where your data lives. Compare enterprise options in [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude/).
 
 **Sources:** [Prime Minister of Canada](https://www.pm.gc.ca/en/news/news-releases/2026/10/29/canada-announces-landmark-investment-cohere-scale-secure-sovereign-ai) · [CBC News](https://www.cbc.ca/news/business/canada-cohere-ai-investment-9.7401367) · [The Globe and Mail](https://www.theglobeandmail.com/business/article-ottawa-buys-stake-in-cohere-357-billion-in-new-financing/)
 
@@ -149,7 +149,7 @@ Google says it’s available to **all users** in every language the Gemini app s
 | Usage and Cost Analytics API (beta) | Usage and cost by model, workspace, API key, user or service account |
 | Old Usage and Cost API | Now legacy, still supported |
 
-**Why it matters to you:** Big PDF and screenshot-heavy agent jobs fail less often on size, and teams can finally see which key or user is spending what. See [Anthropic API pricing](/blog/anthropic-api-pricing-explained-2026/) and [Claude](/tools/claude/).
+**Why it matters to you:** Big PDF and screenshot-heavy agent jobs fail less often on size, and teams can finally see which key or user is spending what. See [Anthropic API pricing](/blog/anthropic-api-pricing-explained/) and [Claude](/tools/claude/).
 
 **Sources:** [Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview)
 
@@ -159,8 +159,8 @@ Google says it’s available to **all users** in every language the Gemini app s
 
 Check now if you use Cursor with the Claude Code extension: the malicious versions were 2.1.312 and 2.1.313. Update and rotate any keys on that machine. Gemini can now create and edit Docs, Sheets and slides in the chat for all users, so try the free tier before you pay for a separate document tool.
 
-- Claude Code's plans and limits: [Claude Code review](/blog/claude-code-review-2026/).
-- Editor alternatives if you're reconsidering Cursor: [Cursor alternatives](/blog/cursor-alternatives-2026/).
+- Claude Code's plans and limits: [Claude Code review](/tools/claude-code/).
+- Editor alternatives if you're reconsidering Cursor: [Cursor alternatives](/blog/cursor-alternatives/).
 
 ---
 

@@ -42,7 +42,7 @@ draft: false
 - On HoneyPot / Hugging Face Incident-style evals, OpenAI says it goes out-of-bounds less than **1%** of the time, versus about **5%** for GPT-5.6 Cyber.
 - Access starts via API and Codex for a select group of approved **Daybreak Red** customers (authorized defensive cyber), with a wider Daybreak Red rollout planned soon, plus stronger misuse monitoring aimed at critical infrastructure.
 
-**Why it matters to you:** [ChatGPT](/tools/chatgpt/) and [Codex](/tools/openai-codex/) users should not expect this in the main consumer app yet. If you build with AI coding tools, the practical stake is more automated vuln discovery and patch help for verified defender teams—alongside tighter gating as scores jump. See [best AI tools for security engineers](/blog/best-ai-tools-for-security-engineers-2026/), [Codex pricing explained](/blog/openai-codex-pricing-explained-2026/), and our [models page](/models/).
+**Why it matters to you:** [ChatGPT](/tools/chatgpt/) and [Codex](/tools/openai-codex/) users should not expect this in the main consumer app yet. If you build with AI coding tools, the practical stake is more automated vuln discovery and patch help for verified defender teams—alongside tighter gating as scores jump. See best AI tools for security engineers, [Codex pricing explained](/tools/openai-codex/), and our [models page](/models/).
 
 **Sources:** [OpenAI — GPT-6 Cyber](https://openai.com/index/introducing-gpt-6-cyber) · [The Verge](https://www.theverge.com/ai-artificial-intelligence/1027599/openai-gpt-6-cyber-launch)
 
@@ -63,7 +63,7 @@ draft: false
 - Google says reference adherence, consistency, lip-sync and continuous camera moves improved.
 - Availability also spans Flow, Google Vids, Google Ads, and Gemini app Ultra rollout paths.
 
-**Why it matters to you:** Creators and API users get longer social/ad clips at a lower per-second cost—draft cheaper at 360p/720p, then upscale. Compare [Gemini](/tools/gemini/), our [Gemini review](/blog/gemini-review-2026/), and [best AI video generators](/blog/best-ai-video-generators-2026/).
+**Why it matters to you:** Creators and API users get longer social/ad clips at a lower per-second cost—draft cheaper at 360p/720p, then upscale. Compare [Gemini](/tools/gemini/), our [Gemini review](/tools/gemini/), and [best AI video generators](/blog/best-ai-video-generators/).
 
 **Sources:** [Google — Gemini Omni 1.2 Flash](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/) · [The Verge](https://www.theverge.com/tech/1027845/googles-gemini-omni-1-2-flash-can-generate-clips-up-to-15-seconds-long)
 
@@ -76,7 +76,7 @@ draft: false
 - Claude can categorize spending, flag duplicates or unexpected fees, explain terms like APR, and build charts or calendars from balances and up to **two years** of transactions.
 - Finance-hub chats are **not** used for model training; you can unlink accounts anytime.
 
-**Why it matters to you:** US [Claude](/tools/claude/) paid users get a connected money assistant without product pitches from Anthropic. Treat totals as checkable—Claude can err—and only connect accounts you’re comfortable sharing read-only with Plaid and Claude. See our [Claude review](/blog/claude-review-2026/) and [Claude Enterprise pricing](/blog/claude-enterprise-pricing-explained-2026/).
+**Why it matters to you:** US [Claude](/tools/claude/) paid users get a connected money assistant without product pitches from Anthropic. Treat totals as checkable—Claude can err—and only connect accounts you’re comfortable sharing read-only with Plaid and Claude. See our [Claude review](/tools/claude/) and [Claude Enterprise pricing](/tools/claude/).
 
 **Sources:** [Claude — Introducing Personal Finance](https://claude.com/resources/articles/introducing-personal-finance-in-claude) · [TechCrunch](https://techcrunch.com/2026/11/05/claude-can-now-analyze-your-spending-with-its-new-personal-finance-tool/)
 
@@ -90,7 +90,7 @@ draft: false
 - Anthropic’s scenarios say wide adoption of current capabilities could roughly **double** research output in fields like computer science and statistics; full automation of non-physical work could push some cognitive fields as high as about **15×** in illustrative models.
 - About **40%** of surveyed active AI researchers expect AI to run full research projects alone by **2030**.
 
-**Why it matters to you:** [Claude](/tools/claude/) and [Claude Code](/tools/claude-code/) users in research/data work get evidence that heavy use clusters on analysis and writing—not where scientists say breakthroughs start. Treat Claude as a force multiplier for coding/analysis, not a substitute for hypothesis design or wet-lab steps. See our [Claude Code review](/blog/claude-code-review-2026/) and [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex-2026/).
+**Why it matters to you:** [Claude](/tools/claude/) and [Claude Code](/tools/claude-code/) users in research/data work get evidence that heavy use clusters on analysis and writing—not where scientists say breakthroughs start. Treat Claude as a force multiplier for coding/analysis, not a substitute for hypothesis design or wet-lab steps. See our [Claude Code review](/tools/claude-code/) and [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex/).
 
 **Sources:** [Anthropic — How researchers use Claude](https://www.anthropic.com/research/how-researchers-use-claude)
 
@@ -103,7 +103,7 @@ draft: false
 - The feature uses Muse Realtime Avatar and Muse Realtime Voice models introduced around Connect, with customizable avatars and expressions that track conversation tone.
 - Real-time chats work on mobile, web and Mac; later support is planned for AI Glasses and the upcoming **Muse Charm** wearable expected before year-end.
 
-**Why it matters to you:** US [Meta AI](/tools/meta-ai/) users can try a face-to-face Muse agent without waiting for hardware. Compared with ChatGPT/Claude voice, the practical difference is the always-on avatar UX Meta is betting on before Muse Charm ships. See [Meta AI pricing](/blog/meta-ai-pricing-explained-2026/).
+**Why it matters to you:** US [Meta AI](/tools/meta-ai/) users can try a face-to-face Muse agent without waiting for hardware. Compared with ChatGPT/Claude voice, the practical difference is the always-on avatar UX Meta is betting on before Muse Charm ships. See [Meta AI pricing](/tools/meta-ai/).
 
 **Sources:** [TechCrunch](https://techcrunch.com/2026/11/05/meta-says-us-users-can-now-video-chat-with-their-muse-ai-avatar/)
 
@@ -116,7 +116,7 @@ draft: false
 - Founder Charlie Holtz said Conductor is joining Meta and teased a new interface in early **2027**.
 - Conductor’s **cloud** service shuts down **November 20**, after which cloud data deletion begins; core local features continue until the next product lands.
 
-**Why it matters to you:** [Cursor](/tools/cursor/), [Claude Code](/tools/claude-code/) and [Codex](/tools/openai-codex/) users watching multi-agent coding should note Meta is buying orchestration, not just another model. Conductor cloud customers need to export before November 20. Compare stacks in [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex-2026/).
+**Why it matters to you:** [Cursor](/tools/cursor/), [Claude Code](/tools/claude-code/) and [Codex](/tools/openai-codex/) users watching multi-agent coding should note Meta is buying orchestration, not just another model. Conductor cloud customers need to export before November 20. Compare stacks in [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex/).
 
 **Sources:** [TechCrunch](https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/) · [Conductor — Joining Meta](https://www.conductor.build/announcement)
 
@@ -129,7 +129,7 @@ draft: false
 - Studio can deploy agents, workflows and apps in cloud, VPC, on-premises or mixed setups, with connectors/MCP, approval hooks, OpenTelemetry traces and evals against customer datasets.
 - Mistral cites production customers including ABANCA, BNP Paribas, Capgemini, CMA CGM and Accenture, and says teams can build with [Mistral Vibe](/tools/mistral-vibe/) or other coding agents then deploy to Studio with one command.
 
-**Why it matters to you:** Enterprises comparing Claude/OpenAI platforms get another path to agent/workflow production with stronger sovereignty claims. Developers already on Mistral—or needing VPC/on-prem agent hosting—should re-evaluate Studio versus custom orchestration on Cursor/Claude Code alone. See [Mistral Vibe pricing](/blog/mistral-vibe-pricing-explained-2026/) and our [models page](/models/).
+**Why it matters to you:** Enterprises comparing Claude/OpenAI platforms get another path to agent/workflow production with stronger sovereignty claims. Developers already on Mistral—or needing VPC/on-prem agent hosting—should re-evaluate Studio versus custom orchestration on Cursor/Claude Code alone. See [Mistral Vibe pricing](/tools/mistral-vibe/) and our [models page](/models/).
 
 **Sources:** [Mistral — Build with Studio / Le Chonk](https://mistral.ai/news/build-with-studio/)
 
@@ -139,8 +139,8 @@ draft: false
 
 Claude's Personal Finance feature uses read-only bank links through Plaid. If you try it, keep it read-only and review which accounts are connected. Gemini Omni's 30% price cut makes short AI video clips cheaper. Compare it per second against dedicated video tools before you commit.
 
-- AI video tools by job and price: [best AI video generators](/blog/best-ai-video-generators-2026/).
-- Which Claude plans include new features: [Claude pricing explained](/blog/claude-pricing-explained-2026/).
+- AI video tools by job and price: [best AI video generators](/blog/best-ai-video-generators/).
+- Which Claude plans include new features: [Claude pricing explained](/tools/claude/).
 
 ---
 

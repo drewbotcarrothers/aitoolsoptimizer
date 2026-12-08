@@ -135,9 +135,9 @@ Anthropic stresses the study is observational, so it can’t show cause and effe
 
 Agents that act on their own are moving out of premium plans and into the everyday tools people already pay for. Before switching one on, write down the single job you want it to do and what it must always ask you about first, then check after a week whether it actually saved you time. If your company has held back on AI because of where data lives, it’s worth asking your IT team to look again.
 
-- Compare what each ChatGPT plan includes with our [ChatGPT pricing guide](/blog/chatgpt-pricing-explained-2026/).
-- Get the basics on how agents plan and act in [what an AI agent is](/blog/what-is-an-ai-agent-2026/).
-- Weigh the big three assistants in [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude-2026/).
+- Compare what each ChatGPT plan includes with our [ChatGPT pricing guide](/tools/chatgpt/).
+- Get the basics on how agents plan and act in [what an AI agent is](/blog/what-is-an-ai-agent/).
+- Weigh the big three assistants in [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude/).
 
 ---
 

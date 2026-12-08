@@ -45,7 +45,7 @@ draft: false
 | Who gets it | All Gemini app users in the US (web, Android, iOS) | ChatGPT Pro, US, 18+ |
 | Plan price (per our tools pages) | Gemini is free with a Google account; Google AI Plus $4.99, Pro $19.99 | ChatGPT Pro $100, $200 or $500 a month |
 
-**Why it matters to you:** A free, read-only money assistant is a much easier first step than an agent that can check out for you. If you’re in the US, try one question (“what subscriptions am I still paying for, and did any go up this year?”) and then decide whether you want the connection left on. Compare plans in our [Gemini review](/blog/gemini-review-2026/) and [Gemini pricing guide](/blog/gemini-pricing-explained-2026/), see [yesterday’s ChatGPT Wallet story](/blog/ai-news-roundup-2026-11-13/), and check [which AI subscription is worth paying for](/blog/which-ai-subscription-is-worth-paying-for/).
+**Why it matters to you:** A free, read-only money assistant is a much easier first step than an agent that can check out for you. If you’re in the US, try one question (“what subscriptions am I still paying for, and did any go up this year?”) and then decide whether you want the connection left on. Compare plans in our [Gemini review](/tools/gemini/) and [Gemini pricing guide](/tools/gemini/), see [yesterday’s ChatGPT Wallet story](/blog/ai-news-roundup-2026-11-13/), and check [which AI subscription is worth paying for](/blog/which-ai-subscription-is-worth-paying-for/).
 
 **Sources:** [Google: Connect Google Wallet to Gemini](https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/) · [Plaid](https://plaid.com/blog/google-wallet-gemini-plaid/) · [Android Central](https://www.androidcentral.com/apps-software/ai/gemini-can-now-tap-into-google-wallet-to-help-manage-your-money) · [Engadget](https://www.engadget.com/2316384/google-now-lets-people-connect-gemini-to-their-bank-accounts/)
 
@@ -65,7 +65,7 @@ draft: false
 
 Tool fees are charged **on top of** tokens; `deepseek-flash` is $0.30 in / $1.20 out per million tokens at peak, half that off-peak (see our [Models page](/models/)).
 
-**Why it matters to you:** You can build a chat app with search, document reading and voice on one inexpensive API instead of wiring up three or four vendors. Budget for the per-search fee, because it applies whether you call search yourself or the model decides to search. More in our [DeepSeek review](/blog/deepseek-review-2026/) and [DeepSeek pricing guide](/blog/deepseek-pricing-explained-2026/).
+**Why it matters to you:** You can build a chat app with search, document reading and voice on one inexpensive API instead of wiring up three or four vendors. Budget for the per-search fee, because it applies whether you call search yourself or the model decides to search. More in our [DeepSeek review](/tools/deepseek/) and [DeepSeek pricing guide](/tools/deepseek/).
 
 **Sources:** [DeepSeek API news](https://api-docs.deepseek.com/news/news261113/) · [DeepSeek change log](https://api-docs.deepseek.com/updates) · [DeepSeek pricing](https://api-docs.deepseek.com/quick_start/pricing)
 
@@ -87,7 +87,7 @@ How it works: when a model’s weights are first set up with the Philox random-n
 
 **Short answer:** LangChain raised a **$300M Series C at a $3B valuation**, led by CapitalG, with GIC, DFJ Growth, IVP and Sapphire Ventures, plus Salesforce Ventures, Insight Venture Partners, QuantumLight, MongoDB Ventures, Sequoia, Amplify and Benchmark. It says **more than 7,000 organizations** use **LangSmith**, its platform to run, improve and govern AI agents, and that Workday cut the time to deploy a new agent from five months to under a day. More LangSmith features are due at a release event on **Friday, November 20**.
 
-**Why it matters to you:** The money is moving to the layer that keeps agents reliable and under control, not just the models. If your team runs agents, look at how you handle [agent budget caps](/blog/what-is-ai-agent-budget-cap-2026/) and [agent orchestration](/blog/what-is-ai-agent-orchestration-2026/), and watch the November 20 release.
+**Why it matters to you:** The money is moving to the layer that keeps agents reliable and under control, not just the models. If your team runs agents, look at how you handle agent budget caps and agent orchestration, and watch the November 20 release.
 
 **Sources:** [LangChain](https://www.langchain.com/blog/series-c) · [TechCrunch](https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/)
 
@@ -97,7 +97,7 @@ How it works: when a model’s weights are first set up with the Philox random-n
 
 **Short answer:** Several banks have rejected orders from institutional investors in **mainland China and Hong Kong**, or consider allocations unlikely, Bloomberg reports, with some people involved citing **ITAR**, the US export-control rules for defense-related goods. Anthropic declined to comment. **Goldman Sachs** and **Morgan Stanley** lead the offering with 20 other banks, and the stock is expected to trade on Nasdaq as **ANT** after pricing on **November 18**.
 
-**Why it matters to you:** Frontier AI labs are increasingly treated as strategic national assets, right down to who can own their shares. Our [Claude](/tools/claude/) page and [Anthropic API pricing guide](/blog/anthropic-api-pricing-explained-2026/) cover what you can use today; the IPO terms were in our [November 11 roundup](/blog/ai-news-roundup-2026-11-11/).
+**Why it matters to you:** Frontier AI labs are increasingly treated as strategic national assets, right down to who can own their shares. Our [Claude](/tools/claude/) page and [Anthropic API pricing guide](/blog/anthropic-api-pricing-explained/) cover what you can use today; the IPO terms were in our [November 11 roundup](/blog/ai-news-roundup-2026-11-11/).
 
 **Sources:** [Bloomberg](https://www.bloomberg.com/news/articles/2026-11-13/anthropic-ipo-share-orders-from-china-are-said-to-be-rebuffed) · [The Decoder](https://the-decoder.com/banks-bar-chinese-and-hong-kong-investors-from-anthropic-ipo-over-us-export-controls/)
 
@@ -107,8 +107,8 @@ How it works: when a model’s weights are first set up with the Philox random-n
 
 Letting Gemini read your Google Wallet spending is optional. Turn it on only if you want budgeting help, and check which accounts are linked. DeepSeek's app features are now in its API, which makes it a cheaper option for developers who need search and file reading.
 
-- DeepSeek's API and app pricing: [DeepSeek pricing explained](/blog/deepseek-pricing-explained-2026/).
-- What Gemini's free and paid plans include: [Gemini review](/blog/gemini-review-2026/).
+- DeepSeek's API and app pricing: [DeepSeek pricing explained](/tools/deepseek/).
+- What Gemini's free and paid plans include: [Gemini review](/tools/gemini/).
 
 ---
 

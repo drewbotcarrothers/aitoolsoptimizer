@@ -51,7 +51,7 @@ Anthropic’s [settings docs](https://code.claude.com/docs/en/settings) say Clau
 5. Keep secrets out of commands; reference variables such as `$DB_URL` from a secrets manager.
 6. Approve patterns like `Bash(npm run:*)` instead of single commands, and add `.claude/`, `.cursor/` and `.gemini/` folders to your pre-commit and CI secret scanning.
 
-**Why it matters to you:** The fastest way to work with an AI coding agent is to stop approving every command, and that’s exactly where the leak happens. Compare agents and their permission models in our [Claude Code review](/blog/claude-code-review-2026/), [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex-2026/) and [best AI tools for security engineers](/blog/best-ai-tools-for-security-engineers-2026/).
+**Why it matters to you:** The fastest way to work with an AI coding agent is to stop approving every command, and that’s exactly where the leak happens. Compare agents and their permission models in our [Claude Code review](/tools/claude-code/), [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex/) and best AI tools for security engineers.
 
 **Sources:** [The Hacker News](https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html) · [Claude Code docs: settings](https://code.claude.com/docs/en/settings) · [TechWatch summary of the Apiiro research](https://techwatch.info/articles/claude-code-dont-ask-again-settings-local-json-secrets-github-apiiro-cyber)
 
@@ -71,7 +71,7 @@ Anthropic’s [settings docs](https://code.claude.com/docs/en/settings) say Clau
 
 One large investor told the FT Anthropic will price “very conservatively, call it $1.5tn”; others expected about **$1.3T**. Reuters earlier reported the roadshow was expected the week of November 9. Anthropic has applied to list on Nasdaq as **ANT**.
 
-**Why it matters to you:** A public Anthropic reports results every quarter, which adds pressure on [Claude](/tools/claude/) pricing and usage limits. See our [Claude pricing guide](/blog/claude-pricing-explained-2026/) and [Claude alternatives](/blog/claude-alternatives-2026/).
+**Why it matters to you:** A public Anthropic reports results every quarter, which adds pressure on [Claude](/tools/claude/) pricing and usage limits. See our [Claude pricing guide](/tools/claude/) and [Claude alternatives](/blog/claude-alternatives/).
 
 **Sources:** [The Decoder (citing the FT)](https://the-decoder.com/anthropic-pushes-ahead-with-pre-thanksgiving-ipo-despite-tech-selloff-accepts-lower-valuation/) · [Seeking Alpha](https://seekingalpha.com/article/4964841-wall-street-brunch-anthropic-ipo-goes-on-the-road) · [Reuters via StreetInsider](https://www.streetinsider.com/Reuters/Exclusive-AI+backlash+could+threaten+Anthropic+IPO+timing%2C+potential+investors+say/27302044.html)
 
@@ -88,7 +88,7 @@ One large investor told the FT Anthropic will price “very conservatively, call
 
 In the harder two-company “Lighthouse” range, Daybreak completed **27 of 31** objectives in under three hours; DeepSeek completed **21**. DeepSeek made most of its progress only after 100 million tokens, so short tests underestimate open models. Vals notes the same models can help defenders find and fix holes first.
 
-**Why it matters to you:** Restricting the best cyber model doesn’t stop cheap open ones from getting close, so leaked keys like the Claude Code files above are easier to exploit than ever. More on [DeepSeek](/tools/deepseek/) in our [DeepSeek review](/blog/deepseek-review-2026/).
+**Why it matters to you:** Restricting the best cyber model doesn’t stop cheap open ones from getting close, so leaked keys like the Claude Code files above are easier to exploit than ever. More on [DeepSeek](/tools/deepseek/) in our [DeepSeek review](/tools/deepseek/).
 
 **Sources:** [The Decoder](https://the-decoder.com/the-gap-between-open-and-closed-ai-models-in-cyber-capabilities-keeps-shrinking/) · [Vals AI CyberOffense leaderboard](https://www.vals.ai/benchmarks/cyber_offense)
 
@@ -133,7 +133,7 @@ In the harder two-company “Lighthouse” range, Daybreak completed **27 of 31*
 
 **Short answer:** To build it itself. Crusoe confirmed on November 6, 2026 that it sold its unfinished southeast Wyoming project to Google. Google didn’t disclose the price but plans to invest **$17 billion** to develop the campus, which was planned to scale to **10 gigawatts**. Crusoe had tried and failed to land Google as a customer for the site, and Google reportedly raised concerns about cost and timeline. Crusoe, recently valued at $30.9 billion, is still developing another Google campus near Amarillo, Texas.
 
-**Why it matters to you:** AI compute is consolidating with the biggest clouds, which shapes the supply and pricing behind tools like [Gemini](/tools/gemini/). See our [Gemini pricing guide](/blog/gemini-pricing-explained-2026/).
+**Why it matters to you:** AI compute is consolidating with the biggest clouds, which shapes the supply and pricing behind tools like [Gemini](/tools/gemini/). See our [Gemini pricing guide](/tools/gemini/).
 
 **Sources:** [TechCrunch](https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/) · [Crusoe](https://www.crusoe.ai/resources/newsroom/crusoe-wyoming-data-center-campus-update)
 
@@ -143,8 +143,8 @@ In the harder two-company “Lighthouse” range, Daybreak completed **27 of 31*
 
 If you use Claude Code, check that `.claude/settings.local.json` isn't committed to a public repo. Add it to `.gitignore` and rotate any key it held. The Into the Unknown results show agents still fail at open-ended research, so treat their output as a draft that needs checking.
 
-- How Claude Code works and what it costs: [Claude Code review](/blog/claude-code-review-2026/).
-- Why AI output needs verification: [what AI hallucination is](/blog/what-is-ai-hallucination-2026/).
+- How Claude Code works and what it costs: [Claude Code review](/tools/claude-code/).
+- Why AI output needs verification: [what AI hallucination is](/blog/what-is-ai-hallucination/).
 
 ---
 

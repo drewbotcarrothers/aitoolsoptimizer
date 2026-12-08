@@ -40,7 +40,7 @@ draft: false
 
 Access today is through Z.ai’s **GLM Coding Plan**, its ZCode tool and Z.ai Chat; for users with weekly quotas, Z.ai says GLM-5.4 comes with **50% more quota** than GLM-5.3. The model adds vision and aims at what Z.ai calls “Generalized Coding”: code that makes videos, games, 3D shaders and CAD models. The Next Web notes Z.ai did **not** publish benchmark scores for GLM-5.4 itself.
 
-**Why it matters to you:** It is the second “more thinking, not more parameters” release in a week, after Thinking Machines’ [Inkling 2 Mini](/blog/ai-news-roundup-2026-11-21/). Looping can make a model cheaper to host, but you can’t compare it yet. Use the [models page](/models/) for verified list prices, and see [what AI reasoning models are](/blog/what-is-ai-reasoning-models-2026/) and [what a KV cache is](/blog/what-is-kv-cache-2026/) for the background.
+**Why it matters to you:** It is the second “more thinking, not more parameters” release in a week, after Thinking Machines’ [Inkling 2 Mini](/blog/ai-news-roundup-2026-11-21/). Looping can make a model cheaper to host, but you can’t compare it yet. Use the [models page](/models/) for verified list prices, and see [what AI reasoning models are](/blog/what-is-ai-reasoning-models/) and what a KV cache is for the background.
 
 **Sources:** [Z.ai](https://z.ai/blog/glm-5.4) · [The Next Web](https://thenextweb.com/news/zai-glm-5-4-loop-transformer-coding-model) · [Zhipu docs](https://docs.bigmodel.cn/cn/guide/models/glm-5.4)
 
@@ -52,7 +52,7 @@ Access today is through Z.ai’s **GLM Coding Plan**, its ZCode tool and Z.ai Ch
 
 Amazon did not state a price. TechCrunch, citing Bloomberg, reports **$7.5 billion**, and adds that Amazon is preparing to sell Trainium chips to customers as an alternative to Nvidia. This follows [Saturday’s report](/blog/ai-news-roundup-2026-11-21/) that a deal was near.
 
-**Why it matters to you:** Cheaper inference is how AI prices come down. If software makes models run well on non-Nvidia chips, more AI services can be priced and hosted outside Nvidia’s ecosystem. The price is reported, not confirmed, and the deal hasn’t closed. Background: [AI inference vs. training](/blog/what-is-ai-inference-vs-training-2026/).
+**Why it matters to you:** Cheaper inference is how AI prices come down. If software makes models run well on non-Nvidia chips, more AI services can be priced and hosted outside Nvidia’s ecosystem. The price is reported, not confirmed, and the deal hasn’t closed. Background: [AI inference vs. training](/blog/what-is-ai-inference-vs-training/).
 
 **Sources:** [Amazon](https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization) · [TechCrunch](https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/)
 
@@ -95,7 +95,7 @@ Astra worked alone in a sandbox with Lean, Mathlib and a shell. The run took **9
 
 It works across all Gemini 4 models, and existing file size and page limits still apply. Google’s tip: skim a whole file cheaply as extracted text, then zoom in on one page at high resolution.
 
-**Why it matters to you:** If you build with [Gemini](/tools/gemini/) by the token, this is a direct way to cut cost on long documents. See [what AI tokens are](/blog/what-are-ai-tokens-explained-2026/) and [Gemini vs. Claude for long PDFs](/blog/gemini-vs-claude-for-long-pdfs-2026/).
+**Why it matters to you:** If you build with [Gemini](/tools/gemini/) by the token, this is a direct way to cut cost on long documents. See [what AI tokens are](/blog/what-are-ai-tokens-explained/) and Gemini vs. Claude for long PDFs.
 
 **Source:** [Google blog](https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/)
 
@@ -117,7 +117,7 @@ These are allegations in complaints, not court findings.
 
 If you send large PDFs or spreadsheets to the Gemini API, file slicing can cut costs because you pay only for the pages or cells you send. GLM-5.4's claims are self-reported, so test it before you switch. The Grok lawsuits are allegations, but they're a good reason not to upload other people's photos to any AI image tool.
 
-- Gemini's plans and API context: [Gemini pricing explained](/blog/gemini-pricing-explained-2026/).
+- Gemini's plans and API context: [Gemini pricing explained](/tools/gemini/).
 - Model prices and context windows: [AI model comparison](/models/).
 
 ---

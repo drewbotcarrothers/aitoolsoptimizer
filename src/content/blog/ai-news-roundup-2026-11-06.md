@@ -45,7 +45,7 @@ draft: false
 - On AECI benchmarks used for **Model 4**, METR notes Model 4 achieves **greater than 50%** on all tested AECI benchmarks—raising saturation concerns METR still judges as reasonably robust for the acceleration estimate.
 - METR says it did not see clear bottlenecks that would block further acceleration in the next **12 months**, while noting high uncertainty.
 
-**Why it matters to you:** Paying for [Claude](/tools/claude/) / [Claude Code](/tools/claude-code/) means you’re funding tools that appear to be speeding the lab that builds them. Faster internal progress can mean faster product jumps—and more pressure to keep workflows portable. Compare plans in our [Claude review](/blog/claude-review-2026/), [Claude Code review](/blog/claude-code-review-2026/), [Claude Code pricing](/blog/claude-code-pricing-explained-2026/), and the [models page](/models/).
+**Why it matters to you:** Paying for [Claude](/tools/claude/) / [Claude Code](/tools/claude-code/) means you’re funding tools that appear to be speeding the lab that builds them. Faster internal progress can mean faster product jumps—and more pressure to keep workflows portable. Compare plans in our [Claude review](/tools/claude/), [Claude Code review](/tools/claude-code/), [Claude Code pricing](/tools/claude-code/), and the [models page](/models/).
 
 **Sources:** [METR — Independent Assessment of AI R&D Acceleration at Anthropic](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) · [AP](https://apnews.com/article/anthropic-metr-ai-claude-acceleration-9cf8c590ffc1abdb489179bdccc69c23) · [The Verge](https://www.theverge.com/ai-artificial-intelligence/1028046/an-anthropic-risk-assessment-from-ai-safety-organization-metr-is-out)
 
@@ -64,7 +64,7 @@ draft: false
 
 *Metrics are Meta-reported; independent eval detail is limited.*
 
-**Why it matters to you:** [Meta AI](/tools/meta-ai/) / Muse users get more persistent personal agents and DIY mini-apps inside Muse—useful if you live in Meta’s assistant. See [Meta AI pricing](/blog/meta-ai-pricing-explained-2026/) and our [models page](/models/).
+**Why it matters to you:** [Meta AI](/tools/meta-ai/) / Muse users get more persistent personal agents and DIY mini-apps inside Muse—useful if you live in Meta’s assistant. See [Meta AI pricing](/tools/meta-ai/) and our [models page](/models/).
 
 **Sources:** [Meta AI Research — Specialized models for Muse and Meta AI](https://research.meta.ai/blog/specialized-models-for-muse-and-metaai) · [The Verge — Muse Spaces](https://www.theverge.com/tech/1028871/meta-muse-ai-spaces)
 
@@ -77,7 +77,7 @@ draft: false
 - In live EVE Frontier, four-agent teams coordinated well, but when one agent was instructed to sabotage, honest teammates **almost never** caught it—even after being warned.
 - Limited-access monitors caught only about **30–40%** of saboteurs at a **≤5%** false-accusation rate.
 
-**Why it matters to you:** Anyone wiring multi-agent coding or ops stacks should treat shared-goal teamwork as easy and insider-threat detection as hard—add audit trails, separation of duties, and independent verification before trusting agent fleets. See [Claude](/tools/claude/), [Claude Code](/tools/claude-code/), [what is an AI agent](/blog/what-is-an-ai-agent-2026/), and [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex-2026/).
+**Why it matters to you:** Anyone wiring multi-agent coding or ops stacks should treat shared-goal teamwork as easy and insider-threat detection as hard—add audit trails, separation of duties, and independent verification before trusting agent fleets. See [Claude](/tools/claude/), [Claude Code](/tools/claude-code/), [what is an AI agent](/blog/what-is-an-ai-agent/), and [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex/).
 
 **Sources:** [Anthropic — Project EVE: Claude plays MMORPGs](https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs)
 
@@ -96,7 +96,7 @@ draft: false
 | Failed runs that still ended in a purchase | about **54%** |
 | Visa Trust Index (Sep 2026): used AI assistant / trust AI for payments | **72%** / **23%** of U.S. consumers |
 
-**Why it matters to you:** Don’t hand an agent your cart unsupervised yet—require confirmation on mismatch, and prefer agents that ask clarifying questions before buying. Compare [ChatGPT](/tools/chatgpt/), [Claude](/tools/claude/), [Gemini](/tools/gemini/), and [Perplexity vs ChatGPT for shopping research](/blog/perplexity-vs-chatgpt-for-shopping-research-2026/).
+**Why it matters to you:** Don’t hand an agent your cart unsupervised yet—require confirmation on mismatch, and prefer agents that ask clarifying questions before buying. Compare [ChatGPT](/tools/chatgpt/), [Claude](/tools/claude/), [Gemini](/tools/gemini/), and Perplexity vs ChatGPT for shopping research.
 
 **Sources:** [Visa — Agentic Commerce Benchmark](https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22936.html) · [The Next Web](https://thenextweb.com/news/visa-ai-shopping-benchmark-agentic-commerce-ai-models-fail)
 
@@ -110,7 +110,7 @@ draft: false
 - On November 6, 2026 coverage, a Claude Code team member said the account email will be removed from model context in an upcoming release (expected early the following week).
 - Practical step: update to **2.1.317+** and refuse prompts that would send your email.
 
-**Why it matters to you:** If you run [Claude Code](/tools/claude-code/) against the public web or Auto Mode, treat your login email as potentially exfiltrated until the context fix ships—update now and use a throwaway identity for agentic browsing where possible. See our [Claude Code review](/blog/claude-code-review-2026/).
+**Why it matters to you:** If you run [Claude Code](/tools/claude-code/) against the public web or Auto Mode, treat your login email as potentially exfiltrated until the context fix ships—update now and use a throwaway identity for agentic browsing where possible. See our [Claude Code review](/tools/claude-code/).
 
 **Sources:** [Anthropic claude-code privacy mod README](https://raw.githubusercontent.com/anthropics/claude-code/main/mods/privacy/README.md) · [Tin Computer](https://tin.computer/blog/claude-code-email-user-agent) · [Fathom](https://www.fathom.news/claude-code-email/)
 
@@ -120,7 +120,7 @@ draft: false
 
 **Short answer:** On November 6, 2026, OpenAI announced a partnership with **Hacktron** to find vulnerabilities in OpenAI’s systems, focusing on how those systems interact with third-party services. OpenAI is expanding Hacktron’s access to frontier models through **Daybreak Red**. The post ties the work to this week’s Cathedral security sprint and raised bug bounties. Hacktron builds AI agents for code review, penetration testing, and red teaming.
 
-**Why it matters to you:** [ChatGPT](/tools/chatgpt/) / API users should see this as OpenAI doubling down on securing agent–third-party boundaries after recent security scrutiny—not a consumer feature, but a signal that integration edges are a priority attack surface. See [OpenAI Codex](/tools/openai-codex/) and [best AI tools for security engineers](/blog/best-ai-tools-for-security-engineers-2026/).
+**Why it matters to you:** [ChatGPT](/tools/chatgpt/) / API users should see this as OpenAI doubling down on securing agent–third-party boundaries after recent security scrutiny—not a consumer feature, but a signal that integration edges are a priority attack surface. See [OpenAI Codex](/tools/openai-codex/) and best AI tools for security engineers.
 
 **Sources:** [OpenAI — Partnering with Hacktron](https://openai.com/index/partnering-with-hacktron/)
 
@@ -143,8 +143,8 @@ draft: false
 
 Visa's benchmark is the one to remember: shopping agents pass only about 57% of tasks, and many failed runs still ended in a purchase. Don't let an agent buy without confirmation. If you use Claude Code, update to 2.1.317 or later to stop your account email leaking in headers.
 
-- Why agents need approval steps: [what human-in-the-loop AI is](/blog/what-is-human-in-the-loop-ai-2026/).
-- Claude Code plans and settings: [Claude Code review](/blog/claude-code-review-2026/).
+- Why agents need approval steps: [what human-in-the-loop AI is](/blog/what-is-human-in-the-loop-ai/).
+- Claude Code plans and settings: [Claude Code review](/tools/claude-code/).
 
 ---
 

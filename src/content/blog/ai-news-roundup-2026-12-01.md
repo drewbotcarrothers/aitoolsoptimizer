@@ -120,9 +120,9 @@ The models were tested **with their cyber safeguards disabled**, so AISI says th
 
 The cost of capable AI keeps falling, and so does the cost of attacking with it. If you pay for coding agents, run a short trial of a cheaper model on your own tasks before your next renewal, and put a hard spending cap in place before you give any agent more freedom. If you look after a network, treat today’s cyber results as a reason to finish the security clean-up you’ve been putting off.
 
-- Learn how to judge an open model’s terms with our [open-source AI explainer](/blog/what-is-open-source-ai-2026/).
-- Set limits before an agent runs up a bill with [what an AI agent budget cap is](/blog/what-is-ai-agent-budget-cap-2026/).
-- Compare coding agents side by side in our [best AI coding assistants guide](/blog/best-ai-coding-assistants-2026/).
+- Learn how to judge an open model’s terms with our [open-source AI explainer](/blog/what-is-open-source-ai/).
+- Set limits before an agent runs up a bill with what an AI agent budget cap is.
+- Compare coding agents side by side in our [best AI coding assistants guide](/blog/best-ai-coding-assistants/).
 
 ---
 

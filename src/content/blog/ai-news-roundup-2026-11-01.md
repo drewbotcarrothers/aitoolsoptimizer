@@ -45,7 +45,7 @@ draft: false
 - In an email to subscribers seen by **BleepingComputer**, OpenAI said it will test a **combined Chat and Work experience** in the coming weeks with a small group of users. **Codex** stays a separate experience in the ChatGPT desktop app.
 - OpenAI had already **doubled Work and Codex allowances** for its Pro 100, Pro 200 and Pro 500 plans, effective Oct 29, BleepingComputer reports.
 
-**Why it matters to you:** If you code with [Codex](/tools/openai-codex/) all day, those runs will come out of the same budget as your advanced [ChatGPT](/tools/chatgpt/) chats. Use Instant for quick questions and save heavier models for work that needs them. Compare plans in our [ChatGPT pricing guide](/blog/chatgpt-pricing-explained-2026/) and [Codex pricing explained](/blog/openai-codex-pricing-explained-2026/).
+**Why it matters to you:** If you code with [Codex](/tools/openai-codex/) all day, those runs will come out of the same budget as your advanced [ChatGPT](/tools/chatgpt/) chats. Use Instant for quick questions and save heavier models for work that needs them. Compare plans in our [ChatGPT pricing guide](/tools/chatgpt/) and [Codex pricing explained](/tools/openai-codex/).
 
 **Sources:** [OpenAI Help Center](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) · [BleepingComputer](https://www.bleepingcomputer.com/news/artificial-intelligence/openai-says-its-doubling-pro-usage-limits-and-bringing-work-features-to-chat/)
 
@@ -60,7 +60,7 @@ draft: false
 - Its rule: “take as little human attention as possible, and give as much value as possible.” It acts only when asked or when a rule the team wrote allows it.
 - The public code differs from DeepSeek’s internal version, and some ideas in the design article aren’t built yet. Bloomberg reports the agent is aimed at Anthropic’s Claude Code (via The Next Web).
 
-**Why it matters to you:** Agents that sit in your team chat and open PRs are coming from every direction. This one is free to study, but it’s research code, so review it before you run it. Compare [DeepSeek](/tools/deepseek/), [Claude Code](/tools/claude-code/) and others in [the best AI coding assistants](/blog/best-ai-coding-assistants-2026/).
+**Why it matters to you:** Agents that sit in your team chat and open PRs are coming from every direction. This one is free to study, but it’s research code, so review it before you run it. Compare [DeepSeek](/tools/deepseek/), [Claude Code](/tools/claude-code/) and others in [the best AI coding assistants](/blog/best-ai-coding-assistants/).
 
 **Sources:** [GitHub (DeepSeek)](https://github.com/deepseek-ai/dsh-superagent-prototype) · [The Next Web](https://thenextweb.com/news/deepseek-super-agent-open-source-coding-agent) · [South China Morning Post](https://www.scmp.com/tech/article/3372884/deepseek-unveils-ai-super-agent-coding-race-openai-anthropic)
 
@@ -110,7 +110,7 @@ Approved Research organizations can use it in **Work and Codex**, and in the API
 - The chain combined an interactive graph (which loaded the MathLive math library) with ChatGPT’s HTML Preview.
 - Reported Oct 18; OpenAI reproduced it Oct 21, rated it **P1**, fixed it Oct 26 across two web frontends, and paid a **$5,000** bounty.
 
-**Why it matters to you:** The fix was on OpenAI’s side. The lesson is broader: a share link from a trusted AI site is still a link from a stranger. See [ChatGPT](/tools/chatgpt/) and our [AI tools for security teams](/blog/best-ai-tools-for-security-engineers-2026/).
+**Why it matters to you:** The fix was on OpenAI’s side. The lesson is broader: a share link from a trusted AI site is still a link from a stranger. See [ChatGPT](/tools/chatgpt/) and our AI tools for security teams.
 
 **Sources:** [Parameter](https://www.parameter.ai/labs/we-found-a-gap-at-openai)
 
@@ -124,7 +124,7 @@ Approved Research organizations can use it in **Work and Codex**, and in the API
 - Safeguards included human approval of the plan, an emergency button that cut the rig’s motors, and no agent access to the equipment code. When a glitch broke the coordinates, the agent spotted the error but wouldn’t edit the code, so a separate **Opus 5** agent made the fix.
 - The surgery took slightly over an hour (about 45 minutes is typical). The mouse is recovering; seizure results are pending, and the work isn’t peer-reviewed.
 
-**Why it matters to you:** Agents are moving from planning experiments to running equipment. Notice which guardrails held and which needed a workaround. See [Claude](/tools/claude/) and [what an AI agent is](/blog/what-is-an-ai-agent-2026/).
+**Why it matters to you:** Agents are moving from planning experiments to running equipment. Notice which guardrails held and which needed a workaround. See [Claude](/tools/claude/) and [what an AI agent is](/blog/what-is-an-ai-agent/).
 
 **Sources:** [WIRED](https://www.wired.com/story/an-ai-agent-did-brain-surgery-on-live-mouse/) · [The Decoder](https://the-decoder.com/a-claude-model-autonomously-chose-a-gene-therapy-and-operated-on-a-mouse-brain-with-no-human-decision-making/)
 
@@ -134,7 +134,7 @@ Approved Research organizations can use it in **Work and Codex**, and in the API
 
 **Short answer:** Inference demand. Bloomberg reports Baseten is nearing about **$2 billion** in two tranches, valuing it at **$26 billion** and then **$30 billion**, led by existing investor Sands Capital. Baseten was valued at **$13 billion** in June after raising $1.5 billion. Rival Fireworks AI raised $1.5 billion in July at $17.5 billion. Baseten didn’t comment.
 
-**Why it matters to you:** Companies that run open and custom models for others are drawing big money, which can mean more choice and lower prices for running AI apps. Learn the basics in [AI inference vs training](/blog/what-is-ai-inference-vs-training-2026/).
+**Why it matters to you:** Companies that run open and custom models for others are drawing big money, which can mean more choice and lower prices for running AI apps. Learn the basics in [AI inference vs training](/blog/what-is-ai-inference-vs-training/).
 
 **Sources:** [Bloomberg via Investing.com](https://www.investing.com/news/company-news/baseten-seeks-30bn-valuation-in-new-2-billion-funding-round--bloomberg-4988882) · [Bloomberg](https://www.bloomberg.com/news/articles/2026-10-30/baseten-set-for-30-billion-valuation-with-new-funding)
 
@@ -144,8 +144,8 @@ Approved Research organizations can use it in **Work and Codex**, and in the API
 
 From December, ChatGPT Plus, Pro and Business users get one usage allowance shared between ChatGPT and Codex. If you code heavily in Codex, chat usage can now eat into it. The share-link bug was fixed on Oct 26, but treat shared chats as public and don't share anything private.
 
-- What each ChatGPT tier includes: [ChatGPT Go vs Plus vs Pro](/blog/chatgpt-go-vs-plus-vs-pro-2026/).
-- Codex alternatives: [best AI coding assistants](/blog/best-ai-coding-assistants-2026/).
+- What each ChatGPT tier includes: [ChatGPT Go vs Plus vs Pro](/blog/chatgpt-go-vs-plus-vs-pro/).
+- Codex alternatives: [best AI coding assistants](/blog/best-ai-coding-assistants/).
 
 ---
 

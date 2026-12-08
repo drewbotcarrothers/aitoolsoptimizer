@@ -46,7 +46,7 @@ The trigger was a study by HD Moore at the security firm **Dragos** (published N
 
 OpenRouter says it’s now running the researchers’ tests on its own, checking network paths for forwarding to third parties, and requiring validation before any endpoint gets ZDR back.
 
-**Why it matters to you:** Every hop between you and the model can see your full prompt. Dragos’ advice: go direct to a first-tier provider for sensitive work, pin your upstream providers instead of taking a router’s default pool, steer clear of reseller marketplaces, and seed your own canary credentials. Background: [what an AI model router is](/blog/what-is-ai-model-router-2026/), [AI data retention policies](/blog/what-is-ai-data-retention-policy-2026/) and [prompt canaries](/blog/what-is-ai-prompt-injection-canary-2026/). Compare first-party prices on the [models page](/models/).
+**Why it matters to you:** Every hop between you and the model can see your full prompt. Dragos’ advice: go direct to a first-tier provider for sensitive work, pin your upstream providers instead of taking a router’s default pool, steer clear of reseller marketplaces, and seed your own canary credentials. Background: what an AI model router is, AI data retention policies and prompt canaries. Compare first-party prices on the [models page](/models/).
 
 **Sources:** [OpenRouter](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/) · [Dragos](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens) · [Novita](https://novita.ai/blog/minimax-requests-privacy-notice/) · [Ars Technica](https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/)
 
@@ -88,7 +88,7 @@ Together says it found no other prompt leakage and is working with a forensic fi
 
 **Short answer:** He said he failed to prepare for it. Choi Kyo-jin resigned on Sunday, Nov 22, and President Lee Jae Myung accepted. Days before the suneung university entrance exam, the top scorer on a national tax accountancy exam confessed to photographing questions with a hidden microcamera, sending them to an AI system and reading the answers from a smartphone. The last-minute crackdown included handing in devices, blocking public wifi and emergency alerts to every phone. Officials found **111** device-related misconduct cases during Thursday’s exam.
 
-**Why it matters to you:** Tests built for a pre-AI world are breaking. Expect more in-person, device-free and process-based exams and job assessments. For legitimate study help, see our [best AI tools for students](/blog/best-ai-tools-for-students-2026/).
+**Why it matters to you:** Tests built for a pre-AI world are breaking. Expect more in-person, device-free and process-based exams and job assessments. For legitimate study help, see our [best AI tools for students](/blog/best-ai-tools-for-students/).
 
 **Sources:** [The Guardian](https://www.theguardian.com/world/2026/nov/22/south-korea-education-minister-resigns-after-ai-cheating-scandal-engulfs-university-exams) · [Yonhap](https://en.yna.co.kr/view/AEN20261122001051315)
 
@@ -108,8 +108,8 @@ Together says it found no other prompt leakage and is working with a forensic fi
 
 If you route AI calls through OpenRouter for zero data retention, check that your providers are still on the ZDR list. And keep API keys out of repos, which is what led to the Together AI leak. The Riemann hypothesis result is certified, but most everyday AI use still needs a human check.
 
-- How tools and data reach a model: [what tool use in LLMs is](/blog/what-is-tool-use-in-llms-2026/).
-- Why checks still matter: [what AI hallucination is](/blog/what-is-ai-hallucination-2026/).
+- How tools and data reach a model: what tool use in LLMs is.
+- Why checks still matter: [what AI hallucination is](/blog/what-is-ai-hallucination/).
 
 ---
 

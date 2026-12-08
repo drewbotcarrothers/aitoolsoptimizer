@@ -41,7 +41,7 @@ draft: false
 
 Google says its teams have seen Carbon work for **days** on hard engineering tasks, and that it cut unsupported claims by about **2x** versus Argon. Carbon arrives just **two weeks** after **Gemini 4 Argon**. Benchmark numbers are Google’s own.
 
-**Why it matters:** The best model now goes to defenders before the public. If you use Gemini today, you’re on Argon, but Carbon’s price is already set for when it opens. Compare costs in [Gemini pricing explained](/blog/gemini-pricing-explained-2026/), see our [Gemini guide](/tools/gemini/), or browse [AI tools for security engineers](/blog/best-ai-tools-for-security-engineers-2026/).
+**Why it matters:** The best model now goes to defenders before the public. If you use Gemini today, you’re on Argon, but Carbon’s price is already set for when it opens. Compare costs in [Gemini pricing explained](/tools/gemini/), see our [Gemini guide](/tools/gemini/), or browse AI tools for security engineers.
 
 **Sources:** [Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/) · [9to5Google](https://9to5google.com/2026/10/28/gemini-4-carbon-announcement/) · [The Next Web](https://thenextweb.com/news/gemini-4-carbon-google-cybersecurity-model)
 
@@ -61,7 +61,7 @@ Google says its teams have seen Carbon work for **days** on hard engineering tas
 
 Sundar Pichai called the Gemini app “the fastest-growing product in Google’s history.” Microsoft CFO Amy Hood said “customer demand continues to exceed available supply,” and Microsoft disclosed Azure revenue in dollars for the first time. CNBC notes Google Search growth slowed to 12%.
 
-**Why it matters:** Demand for AI still outruns supply. That’s a big reason new models launch in stages, and why rate limits and prices stay sticky. Compare the big assistants in [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude-2026/), or see [Microsoft Copilot](/tools/microsoft-copilot/).
+**Why it matters:** Demand for AI still outruns supply. That’s a big reason new models launch in stages, and why rate limits and prices stay sticky. Compare the big assistants in [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude/), or see [Microsoft Copilot](/tools/microsoft-copilot/).
 
 **Sources:** [Google (CEO remarks)](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/) · [Alphabet earnings release (SEC)](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm) · [CNBC](https://www.cnbc.com/2026/10/29/alphabet-google-search-ai-earnings.html) · [GeekWire](https://www.geekwire.com/2026/microsoft-azure-revenue-surges-48-to-33-2b-beating-expectations-as-cloud-and-ai-demand-grows/)
 
@@ -80,7 +80,7 @@ Sundar Pichai called the Gemini app “the fastest-growing product in Google’s
 
 Mistral says it’s the **best open-weight model for coding**: **48%** on the Artificial Analysis Coding Agent Index, tied with GLM-5.3 while using **47% fewer tokens**, and **41%** on Terminal-Bench 4.0. It has **Low, Medium and High** reasoning modes. The license is free to use, modify and sell, except that **Model-as-a-Service** businesses need a separate commercial license. It’s also on OpenRouter, Microsoft Foundry and NVIDIA NIM. Benchmark claims are Mistral’s.
 
-**Why it matters:** A frontier-class model you can run on your own servers, at a fraction of closed-model prices. That’s useful if your data can’t leave your region. Read [what open-source AI means](/blog/what-is-open-source-ai-2026/), compare models on our [AI models page](/models/), or try Mistral’s coding agent, [Mistral Vibe](/tools/mistral-vibe/).
+**Why it matters:** A frontier-class model you can run on your own servers, at a fraction of closed-model prices. That’s useful if your data can’t leave your region. Read [what open-source AI means](/blog/what-is-open-source-ai/), compare models on our [AI models page](/models/), or try Mistral’s coding agent, [Mistral Vibe](/tools/mistral-vibe/).
 
 **Sources:** [Mistral](https://mistral.ai/news/mistral-large-4-oss/) · [Hugging Face model card](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B) · [Hugging Face blog](https://huggingface.co/blog/mistral-large4)
 
@@ -96,7 +96,7 @@ Mistral says it’s the **best open-weight model for coding**: **48%** on the Ar
 
 OpenAI says its models **don’t yet fully reflect** the Spec.
 
-**Why it matters:** This is the rulebook behind [ChatGPT](/tools/chatgpt/). Expect it to follow your stated preferences more and lean more on memory and context. Background: [what AI safety alignment is](/blog/what-is-ai-safety-alignment-2026/).
+**Why it matters:** This is the rulebook behind [ChatGPT](/tools/chatgpt/). Expect it to follow your stated preferences more and lean more on memory and context. Background: what AI safety alignment is.
 
 **Sources:** [OpenAI](https://openai.com/index/updated-model-spec) · [Model Spec (Oct 29, 2026)](https://model-spec.openai.com/2026-10-29.html)
 
@@ -115,7 +115,7 @@ OpenAI says its models **don’t yet fully reflect** the Spec.
 
 ServiceNow also plans to give **all employees** ChatGPT Work and Codex.
 
-**Why it matters:** Work systems are plugging straight into ChatGPT through MCP. If your company runs on ServiceNow, ChatGPT can now act on tickets with the access you already have. Learn [what the Model Context Protocol is](/blog/what-is-model-context-protocol-2026/), or see [ChatGPT Enterprise pricing](/blog/chatgpt-enterprise-pricing-explained-2026/) and [OpenAI Codex](/tools/openai-codex/).
+**Why it matters:** Work systems are plugging straight into ChatGPT through MCP. If your company runs on ServiceNow, ChatGPT can now act on tickets with the access you already have. Learn [what the Model Context Protocol is](/blog/what-is-model-context-protocol/), or see [ChatGPT Enterprise pricing](/tools/chatgpt/) and [OpenAI Codex](/tools/openai-codex/).
 
 **Sources:** [OpenAI](https://openai.com/index/openai-servicenow-partnership-expansion/) · [ServiceNow](https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-and-OpenAI-accelerate-enterprise-AI-from-models-and-operations-to-cybersecurity-and-agentic-development/default.aspx)
 
@@ -131,7 +131,7 @@ ServiceNow also plans to give **all employees** ChatGPT Work and Codex.
 
 Availability varies for organizations with HIPAA setups or customer-managed encryption keys.
 
-**Why it matters:** The question at work is moving from “can we use AI?” to “is it worth it?” Expect your company to start tracking AI spend per team. See [Claude Enterprise pricing](/blog/claude-enterprise-pricing-explained-2026/), our [Claude guide](/tools/claude/), and [AI budget caps](/blog/what-is-ai-budget-caps-2026/).
+**Why it matters:** The question at work is moving from “can we use AI?” to “is it worth it?” Expect your company to start tracking AI spend per team. See [Claude Enterprise pricing](/tools/claude/), our [Claude guide](/tools/claude/), and AI budget caps.
 
 **Sources:** [Anthropic](https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets) · [TechCrunch](https://techcrunch.com/2026/10/28/anthropic-just-launched-tools-to-show-companies-what-their-ai-spending-is-buying/)
 
@@ -150,7 +150,7 @@ Availability varies for organizations with HIPAA setups or customer-managed encr
 
 GitHub also made **Copilot Fusion** generally available. Instead of picking a model, you pick an effort level (**Standard, High or Max**) and Copilot routes each task to one or more models. GitHub says Fusion Max scored **60** on the Artificial Analysis Coding Agent Index, within two points of Claude Code with Opus 5.5 Max, at about **half the cost per task**.
 
-**Why it matters:** Choosing a model per task is becoming automatic, and agents now write the first draft of a big share of code. Reviewing AI work matters more than typing speed. See [GitHub Copilot](/tools/github-copilot/), [Copilot pricing](/blog/github-copilot-pricing-explained-2026/), [what an AI model router is](/blog/what-is-ai-model-router-2026/), and [Cursor vs GitHub Copilot](/blog/cursor-vs-github-copilot-2026/).
+**Why it matters:** Choosing a model per task is becoming automatic, and agents now write the first draft of a big share of code. Reviewing AI work matters more than typing speed. See [GitHub Copilot](/tools/github-copilot/), [Copilot pricing](/tools/github-copilot/), what an AI model router is, and [Cursor vs GitHub Copilot](/blog/cursor-vs-github-copilot/).
 
 **Sources:** [GitHub Changelog](https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion/) · [GitHub Octoverse](https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/) · [The Next Web](https://thenextweb.com/news/github-universe-copilot-fusion-octoverse-agents)
 
@@ -160,9 +160,9 @@ GitHub also made **Copilot Fusion** generally available. Instead of picking a mo
 
 Gemini 4 Carbon is Google's strongest model, but access was limited at launch, so most people will use Argon or older models for now. Mistral Large 4's open weights at a low API price are a cheaper option for heavy text workloads. Agents now start a large share of GitHub pull requests, so review AI-written code as carefully as anyone else's.
 
-- Coding assistants by budget: [best AI coding assistants](/blog/best-ai-coding-assistants-2026/).
+- Coding assistants by budget: [best AI coding assistants](/blog/best-ai-coding-assistants/).
 - Model prices and context windows: [AI model comparison](/models/).
-- GitHub's own plans: [GitHub Copilot pricing explained](/blog/github-copilot-pricing-explained-2026/).
+- GitHub's own plans: [GitHub Copilot pricing explained](/tools/github-copilot/).
 
 ---
 

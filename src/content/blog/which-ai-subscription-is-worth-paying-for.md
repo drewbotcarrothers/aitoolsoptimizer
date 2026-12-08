@@ -57,7 +57,7 @@ Annual prices are shown only when the vendor publishes them. Tax is excluded whe
 
 [DeepSeek](/tools/deepseek/) does not need a subscription for chat. Its API is billed per million tokens (for deepseek-flash, an off-peak cache miss is $0.15 per 1M input tokens and output is $0.60, as of the September 10, 2026 price sheet). That is a developer bill, not a consumer plan.
 
-The same $8–$200 question for specialists is covered in [best AI video generators](/blog/best-ai-video-generators-2026/), [best AI voice generators](/blog/best-ai-voice-generators/), and [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex-2026/).
+The same $8–$200 question for specialists is covered in [best AI video generators](/blog/best-ai-video-generators/), [best AI voice generators](/blog/best-ai-voice-generators/), and [Cursor vs Claude Code vs Codex](/blog/cursor-vs-claude-code-vs-codex/).
 
 ## What is worth paying for, by person
 
@@ -75,11 +75,11 @@ Buy one plan near $20:
 - **Microsoft 365 Premium** if you live in Word, Excel, and Outlook.
 - **GitHub Copilot Pro ($10)** if the only job is code and you already use GitHub. It is cheaper than a general assistant and worse at everything else.
 
-The head-to-head for the big three assistants is [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude-2026/).
+The head-to-head for the big three assistants is [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude/).
 
 ### Heavy daily users
 
-Move from $20 to $100–$200 only after you can point to lost work, not curiosity. Claude Max, ChatGPT Pro, Google AI Ultra, the X Subscription Super or Ultra, Perplexity Max, and GitHub Copilot Max are capacity plans. They do not unlock a different job. If Claude is the seat you are questioning, [the best Claude alternatives](/blog/claude-alternatives-2026/) are sorted by the job, not a benchmark.
+Move from $20 to $100–$200 only after you can point to lost work, not curiosity. Claude Max, ChatGPT Pro, Google AI Ultra, the X Subscription Super or Ultra, Perplexity Max, and GitHub Copilot Max are capacity plans. They do not unlock a different job. If Claude is the seat you are questioning, [the best Claude alternatives](/blog/claude-alternatives/) are sorted by the job, not a benchmark.
 
 ### Teams
 
@@ -97,7 +97,7 @@ This is a buying checklist, scored 0 or 1 by you. It is not our test result.
 | I will cancel a different subscription if I keep this one | No | Yes |
 | I know which cheaper plan I would drop to if limits are fine | No | Yes |
 
-**4–5:** pay. **2–3:** use the monthly plan, not the annual plan, for one cycle. **0–1:** stay free. Before you pay at all, note that some assistants are free; [the Meta AI pricing page](/blog/meta-ai-pricing-explained-2026/) shows where the free tier ends and Muse begins.
+**4–5:** pay. **2–3:** use the monthly plan, not the annual plan, for one cycle. **0–1:** stay free. Before you pay at all, note that some assistants are free; [the Meta AI pricing page](/tools/meta-ai/) shows where the free tier ends and Muse begins.
 
 ## Bundles that change the math
 
@@ -125,7 +125,7 @@ Google AI Plus at {{price:gemini.plus}}, ChatGPT Go at $8, and X Subscription Pl
 
 ### Is ChatGPT Plus still the default $20 plan?
 
-It is the default if you want one app for chat, images, voice, and coding. Claude Pro and Google AI Pro are the better default when writing or Google’s apps dominate your day. Compare them directly in [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude-2026/).
+It is the default if you want one app for chat, images, voice, and coding. Claude Pro and Google AI Pro are the better default when writing or Google’s apps dominate your day. Compare them directly in [ChatGPT vs Gemini vs Claude](/blog/chatgpt-vs-gemini-vs-claude/).
 
 ### Should I pay annually?
 

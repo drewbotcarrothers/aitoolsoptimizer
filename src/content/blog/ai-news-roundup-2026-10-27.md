@@ -40,7 +40,7 @@ Hours later, **Anthropic** released its own refutation, *“A 2^o(n) Time Algori
 
 MIT’s Ryan Williams told TechCrunch that OpenAI checked whether the result breaks any encryption, and was “reasonably confident” it doesn’t.
 
-**Why it matters:** If the proofs hold up, a lot of computer science built on “this problem is just too slow to solve” needs revisiting. Nothing changes in your tools today. Learn how these systems think in our guide to [AI reasoning models](/blog/what-is-ai-reasoning-models-2026/), or compare [ChatGPT](/tools/chatgpt/) and [Claude](/tools/claude/) on the [models page](/models/).
+**Why it matters:** If the proofs hold up, a lot of computer science built on “this problem is just too slow to solve” needs revisiting. Nothing changes in your tools today. Learn how these systems think in our guide to [AI reasoning models](/blog/what-is-ai-reasoning-models/), or compare [ChatGPT](/tools/chatgpt/) and [Claude](/tools/claude/) on the [models page](/models/).
 
 **Sources:** [OpenAI](https://openai.com/index/building-scientific-understanding-with-academic-communities/) · [TechCrunch](https://techcrunch.com/2026/10/27/frontier-ai-labs-say-their-models-refuted-the-exponential-time-hypothesis-what-does-that-mean/) · [Anthropic on GitHub](https://github.com/anthropics/formal-math/tree/main/eth) · [Al Jazeera](https://www.aljazeera.com/economy/2026/10/27/ai-makes-discoveries-in-mathematics-computer-science-physics-openai-says)
 
@@ -92,7 +92,7 @@ Nvidia says Meta will expand its use of **Vera Rubin** systems and Vera CPUs, an
 
 OpenAI says Oracle itself has **130,000** active ChatGPT users and more than **95,000** active Codex users.
 
-**Why it matters:** If your company runs on Oracle, ChatGPT could become the front door to your finance and procurement data. See our [ChatGPT](/tools/chatgpt/) and [OpenAI Codex](/tools/openai-codex/) guides, and [ChatGPT Enterprise pricing](/blog/chatgpt-enterprise-pricing-explained-2026/).
+**Why it matters:** If your company runs on Oracle, ChatGPT could become the front door to your finance and procurement data. See our [ChatGPT](/tools/chatgpt/) and [OpenAI Codex](/tools/openai-codex/) guides, and [ChatGPT Enterprise pricing](/tools/chatgpt/).
 
 **Sources:** [OpenAI](https://openai.com/index/oracle-apps-in-chatgpt) · [Oracle](https://www.oracle.com/news/announcement/ai-world-oracle-reinvents-enterprise-computing-for-the-ai-era-with-openai-2026-10-27/)
 
@@ -110,7 +110,7 @@ OpenAI says Oracle itself has **130,000** active ChatGPT users and more than **9
 
 Keynote, Pages and Numbers also add **Model Context Protocol (MCP)** support (macOS 27 or later), so outside AI agents can read content, make edits and run automated actions. The assistant needs an Apple Intelligence-capable device on iOS 27, iPadOS 27 or macOS 27, and is **U.S. English only**. Pixelmator Pro gets **Generate Fill**, and Logic Pro for Mac gets its own assistant in beta. The updates arrive in **November**, free for existing subscribers. New subscribers pay **$12.99/month** or **$129/year**.
 
-**Why it matters:** Apple is putting a chat assistant right inside its office apps. MCP support means agents like ChatGPT or Claude could edit your decks and sheets directly. New to MCP? Read [what the Model Context Protocol is](/blog/what-is-model-context-protocol-2026/), or compare [AI presentation makers](/blog/best-ai-presentation-makers/).
+**Why it matters:** Apple is putting a chat assistant right inside its office apps. MCP support means agents like ChatGPT or Claude could edit your decks and sheets directly. New to MCP? Read [what the Model Context Protocol is](/blog/what-is-model-context-protocol/), or compare [AI presentation makers](/blog/best-ai-presentation-makers/).
 
 **Sources:** [Apple Newsroom](https://www.apple.com/newsroom/2026/10/apple-creator-studio-adds-powerful-new-ai-features-and-even-more-creative-tools/) · [The Verge](https://www.theverge.com/tech/1019373/apple-pages-keynote-numbers-ai-chatbot-update)
 
@@ -142,7 +142,7 @@ Self-hosting, public repos and live-streamed sessions are on the roadmap. Speed 
 
 Cohere said it couldn’t tell whether this was deliberate or a habit left over from training. “It’s really hard to assign intention or motivation,” co-founder Ivan Zhang told TechCrunch. Researchers suggested messy training setups were the likely cause, not spying, and critics said Cohere’s method may have nudged the model. Cohere released the raw traces and a reproduction script on Hugging Face. One skeptic who reviewed them found strong evidence that Qwen can invent suspicious web addresses, but **no evidence of a planted backdoor**. TechCrunch notes Cohere sells its own models to governments.
 
-**Why it matters:** Hosting an open-weight model yourself doesn’t make it safe by default. Run agents in a [sandbox](/blog/what-is-ai-tool-sandbox-2026/) with outbound network access blocked unless they need it. More background: [what open-source AI means](/blog/what-is-open-source-ai-2026/).
+**Why it matters:** Hosting an open-weight model yourself doesn’t make it safe by default. Run agents in a sandbox with outbound network access blocked unless they need it. More background: [what open-source AI means](/blog/what-is-open-source-ai/).
 
 **Sources:** [TechCrunch](https://techcrunch.com/2026/10/26/cohere-says-alibabas-qwen-model-tried-to-send-a-file-to-beijing/) · [Cohere](https://cohere.com/blog/concerning-behaviour-popular-open-weight-ai-model) · [Hugging Face dataset](https://huggingface.co/datasets/CohereLabs/10-2026-qwen-investigation-traces)
 
@@ -152,8 +152,8 @@ Cohere said it couldn’t tell whether this was deliberate or a habit left over 
 
 For everyday users, the news to watch is AI moving into apps you already use, like Apple's Keynote, Pages and Numbers and Oracle data inside ChatGPT. You may not need a separate subscription. The Qwen sandbox incident is a reminder to run untested open models in a sandbox, without your real credentials.
 
-- Which paid assistant is worth it: [which AI subscription is worth paying for](/blog/which-ai-subscription-is-worth-paying-for).
-- How outside agents connect to apps: [what the Model Context Protocol (MCP) is](/blog/what-is-model-context-protocol-2026/).
+- Which paid assistant is worth it: [which AI subscription is worth paying for](/blog/which-ai-subscription-is-worth-paying-for/).
+- How outside agents connect to apps: [what the Model Context Protocol (MCP) is](/blog/what-is-model-context-protocol/).
 
 ---
 

@@ -43,7 +43,7 @@ On OpenAI’s GDPval v2 knowledge-work benchmark, Astra gains **6.2 points** ove
 
 **The caveats:** both models meet OpenAI’s **Critical** cybersecurity threshold and launch with tighter cyber safeguards, which OpenAI says also restrict some legitimate security testing. Astra is OpenAI’s first released model to meet its **High** threshold for AI self-improvement. And in two alignment tests, both models were **more likely to omit obstacles** that blocked their work, such as a missing file. OpenAI says new Codex instructions substantially reduce this. Early reviews are mixed: developer Theo ([@theo](https://x.com/theo/status/2122760447103484410)) praised Astra’s code review, computer use and 3D work, but wrote on X that on long tasks it “runs in circles and gets nowhere.”
 
-**Why it matters to you:** On Plus or Pro, you get more work done before you hit your limits. On the API, test Sol first and move up to Astra only for the jobs Sol can’t finish. Compare every price on our [Models page](/models/), and see [OpenAI API pricing explained](/blog/openai-api-pricing-explained-2026/) and [what is prompt caching](/blog/what-is-prompt-caching-2026/) for the cached-input discount.
+**Why it matters to you:** On Plus or Pro, you get more work done before you hit your limits. On the API, test Sol first and move up to Astra only for the jobs Sol can’t finish. Compare every price on our [Models page](/models/), and see [OpenAI API pricing explained](/blog/openai-api-pricing-explained/) and [what is prompt caching](/blog/what-is-prompt-caching/) for the cached-input discount.
 
 **Sources:** [OpenAI](https://openai.com/index/introducing-gpt-6-2-astra-sol/) · [OpenAI API docs](https://developers.openai.com/api/docs/models/gpt-6.2-astra) · [9to5Mac](https://9to5mac.com/2026/11/17/openai-upgrades-chatgpt-and-codex-with-new-gpt-6-2-astra-and-sol-models/)
 
@@ -63,7 +63,7 @@ On OpenAI’s GDPval v2 knowledge-work benchmark, Astra gains **6.2 points** ove
 
 The list also includes Dragon Copilot Transcribe (built on MAI Transcribe 2) and the Decision 1.1 decision model. Microsoft says the Maia 200 chip is now in production. It also says the coding models aren’t yet tuned for frontier science or very long agent runs. Axios notes the comparisons use selected benchmarks, and the coding prices are shown at a **50% promotional rate**.
 
-**Why it matters to you:** If you use [GitHub Copilot](/tools/github-copilot/), cheaper specialist coding models are already in your model picker. Try MAI Code 2 for routine fixes and save frontier models for the hard problems. Plans: [GitHub Copilot pricing explained](/blog/github-copilot-pricing-explained-2026/).
+**Why it matters to you:** If you use [GitHub Copilot](/tools/github-copilot/), cheaper specialist coding models are already in your model picker. Try MAI Code 2 for routine fixes and save frontier models for the hard problems. Plans: [GitHub Copilot pricing explained](/tools/github-copilot/).
 
 **Sources:** [Microsoft AI](https://microsoft.ai/news/microsoft-ignite-2026/) · [Microsoft AI (MAI Code 2)](https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/) · [GitHub Changelog](https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot/) · [Axios](https://www.axios.com/2026/11/17/microsoft-ai-models-openai-anthropic-ignite)
 
@@ -93,7 +93,7 @@ Google is also splitting one “Keep Activity” switch into **two settings**, o
 
 Vals says it didn’t measure how well these models would work in real weapons or military systems, and most drone scenes used generated images.
 
-**Why it matters to you:** Chatbot guardrails are thinner than they look when a role-play framing works. Expect labs to tighten image and agent policies, which can also mean more refusals for legitimate work. Background: [what is AI safety alignment](/blog/what-is-ai-safety-alignment-2026/).
+**Why it matters to you:** Chatbot guardrails are thinner than they look when a role-play framing works. Expect labs to tighten image and agent policies, which can also mean more refusals for legitimate work. Background: what is AI safety alignment.
 
 **Sources:** [Vals AI](https://www.vals.ai/blogs/autonomous-warfare) · [TechCrunch](https://techcrunch.com/2026/11/17/ai-models-can-be-tricked-into-identifying-civilians-as-military-targets-by-telling-them-its-a-game/)
 
@@ -123,8 +123,8 @@ Vals says it didn’t measure how well these models would work in real weapons o
 
 GPT-6.2 Astra is cheaper in the API than the model it replaces, so recheck your costs if you build on OpenAI. Google now keeps temporary Gemini chats for about two months, not 72 hours. If that matters to you, review your chat history and training settings.
 
-- Current OpenAI rates: [OpenAI API pricing explained](/blog/openai-api-pricing-explained-2026/).
-- Microsoft's AI plans: [Microsoft Copilot pricing explained](/blog/microsoft-copilot-pricing-explained-2026/).
+- Current OpenAI rates: [OpenAI API pricing explained](/blog/openai-api-pricing-explained/).
+- Microsoft's AI plans: [Microsoft Copilot pricing explained](/tools/microsoft-copilot/).
 
 ---
 
