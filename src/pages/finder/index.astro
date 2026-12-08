@@ -1,0 +1,312 @@
+---
+import Base from '../../layouts/Base.astro';
+import NewsletterBox from '../../components/NewsletterBox.astro';
+import { getCollection } from 'astro:content';
+import { byPopularity } from '../../data/popularity';
+import { categories } from '../../data/categories';
+import { url } from '../../data/url';
+
+const rawTools = (await getCollection('tools')).sort(byPopularity);
+
+const parseMinPrice = (pricing: string, startingPrice?: string): number => {
+  if (pricing === 'free') return 0;
+  if (!startingPrice) return pricing === 'freemium' ? 15 : 30;
+  const m = startingPrice.match(/\$\s*(\d+(?:\.\d+)?)/);
+  if (m) return parseFloat(m[1]);
+  const euro = startingPrice.match(/€\s*(\d+(?:\.\d+)?)/);
+  if (euro) return parseFloat(euro[1]) * 1.1;
+  return pricing === 'freemium' ? 15 : 30;
+};
+
+const toolsData = rawTools.map((t, rank) => ({
+  id: t.id,
+  name: t.data.name,
+  category: t.data.category,
+  catName: categories[t.data.category].name,
+  catIcon: categories[t.data.category].icon,
+  tagline: t.data.tagline,
+  pricing: t.data.pricing,
+  startingPrice: t.data.startingPrice ? t.data.startingPrice.split(/[;(]/)[0].trim() : (t.data.pricing === 'free' ? 'Free' : 'See site'),
+  minPrice: parseMinPrice(t.data.pricing, t.data.startingPrice),
+  freePlan: t.data.freePlan ?? (t.data.pricing === 'paid' ? 'No' : 'Yes'),
+  platforms: (t.data.platforms ?? 'Web').toLowerCase(),
+  bestFor: `${t.data.bestFor ?? ''} ${(t.data.idealFor ?? []).join(' ')} ${(t.data.useCases ?? []).join(' ')}`.toLowerCase(),
+  logo: t.data.logo ? url(t.data.logo) : '',
+  href: url(`/tools/${t.id}/`),
+  rank,
+}));
+
+const goals = [
+  { id: 'chat-research', label: 'Chat, Research & Learning', icon: '🤖', cats: ['chatbots-assistants', 'research-search', 'education'] },
+  { id: 'writing-notes', label: 'Writing, Docs & Notes', icon: '✍️', cats: ['writing', 'productivity-notes'] },
+  { id: 'coding', label: 'Coding & App Building', icon: '💻', cats: ['coding'] },
+  { id: 'design-images', label: 'Images, Graphics & Design', icon: '🎨', cats: ['image-generation', 'design'] },
+  { id: 'video-audio', label: 'Video, Voice & Music', icon: '🎬', cats: ['video', 'audio-voice-music'] },
+  { id: 'meetings-slides', label: 'Meetings & Presentations', icon: '📝', cats: ['meetings-transcription', 'presentations'] },
+  { id: 'growth-biz', label: 'Marketing, Sales & Support', icon: '📣', cats: ['marketing-seo', 'sales', 'customer-support'] },
+  { id: 'automation-data', label: 'Automation, Agents & Data', icon: '🔗', cats: ['automation-agents', 'data-analytics'] },
+];
+
+const faqs = [
+  ['How does the AI Tool Finder rank recommendations?', `It filters our ${toolsData.length} researched AI tools by your chosen goal, budget, audience fit, and platform, then weights results by popularity, free-tier availability, and documented use-case match.`],
+  ['Do companies pay to appear higher in the Finder?', 'No. Rankings are never sponsored. Every tool links to our independent review page with verified pricing and official vendor sources.'],
+  ['Can I share my recommended shortlist with a teammate?', 'Yes — click "Copy shareable link" to copy a URL that restores your exact answers and shortlist.'],
+];
+
+const pageUrl = new URL(url('/finder/'), Astro.site).href;
+const ld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'AI Tool Finder Quiz',
+    url: pageUrl,
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Web',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    description: `Answer 4 quick questions to get a ranked shortlist from ${toolsData.length} researched AI tools based on your task, budget, role, and platform.`,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Tools', item: new URL(url('/tools/'), Astro.site).href },
+      { '@type': 'ListItem', position: 2, name: 'AI Tool Finder', item: pageUrl },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+  },
+];
+---
+<Base
+  title="AI Tool Finder Quiz: Pick the Right AI Tool in 60 Seconds"
+  description={`Answer 4 quick questions (goal, budget, role, platform) to get an instant ranked shortlist from ${toolsData.length} verified AI tools with free plans and USD pricing.`}
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="container section">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href={url('/tools/')}>Tools</a> › <span>AI Tool Finder</span></nav>
+    <span class="pill">// interactive finder</span>
+    <h1>AI Tool <span class="grad">Finder</span></h1>
+    <p class="lead muted">Skip the 50-tool listicles. Pick your goal, budget, and setup below to get a tailored top-6 shortlist from our {toolsData.length} verified AI tools.</p>
+
+    <div class="quiz-steps">
+      <div class="card step">
+        <h2>1. What job are you trying to get done?</h2>
+        <div class="opt-grid" data-step="goal">
+          {goals.map((g, i) => (
+            <button type="button" class={`opt-btn${i === 0 ? ' active' : ''}`} data-val={g.id}>
+              <span class="ico">{g.icon}</span>
+              <span>{g.label}</span>
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="card step">
+          <h2>2. What is your monthly budget?</h2>
+          <div class="opt-stack" data-step="budget">
+            <button type="button" class="opt-btn active" data-val="free">🆓 Free plan required ($0 to start)</button>
+            <button type="button" class="opt-btn" data-val="under20">💵 Under $20 / month</button>
+            <button type="button" class="opt-btn" data-val="any">🚀 Any budget (best overall tools)</button>
+          </div>
+        </div>
+
+        <div class="card step">
+          <h2>3. Who is using it?</h2>
+          <div class="opt-stack" data-step="who">
+            <button type="button" class="opt-btn active" data-val="solo">👤 Solo / Student / Everyday</button>
+            <button type="button" class="opt-btn" data-val="creator">🎙️ Creator / Freelancer</button>
+            <button type="button" class="opt-btn" data-val="team">🏢 Team / Business</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card step">
+        <h2>4. Preferred platform?</h2>
+        <div class="chips" data-step="platform">
+          <button type="button" class="chip active" data-val="any">Any platform</button>
+          <button type="button" class="chip" data-val="web">Web browser</button>
+          <button type="button" class="chip" data-val="desktop">Desktop / IDE / CLI</button>
+          <button type="button" class="chip" data-val="mobile">iOS / Android mobile app</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="results-head">
+      <div>
+        <h2>Your recommended shortlist</h2>
+        <p class="muted small" id="finder-sub"></p>
+      </div>
+      <div class="results-actions">
+        <button type="button" class="btn ghost small-btn" id="finder-share">Copy shareable link</button>
+        <a class="small" href={url('/tools/stack-optimizer/')}>Audit overlapping subscriptions →</a>
+      </div>
+    </div>
+
+    <div class="grid" id="finder-results"></div>
+
+    <div style="margin-top: 2.5rem;">
+      <NewsletterBox
+        source="finder"
+        heading="Get new"
+        accent="Top AI Picks"
+        copy="We re-test plans and update our directory weekly. Get one short email a week when better or cheaper AI tools launch."
+      />
+    </div>
+
+    <div class="prose" style="margin-top: 2.5rem;">
+      <h2>Frequently asked questions</h2>
+      {faqs.map(([q, a]) => <details class="faq card"><summary>{q}</summary><p>{a}</p></details>)}
+    </div>
+  </section>
+</Base>
+
+<script define:vars={{ toolsData, goals }}>
+  const GOAL_MAP = new Map(goals.map((g) => [g.id, g]));
+  const state = { goal: 'chat-research', budget: 'free', who: 'solo', platform: 'any' };
+
+  const WHO_KW = {
+    solo: ['student', 'everyday', 'individual', 'anyone', 'learn', 'personal', 'solo'],
+    creator: ['creator', 'freelancer', 'writer', 'youtube', 'podcast', 'video', 'designer', 'solo', 'marketer'],
+    team: ['team', 'business', 'enterprise', 'company', 'sales', 'support', 'agency', 'organization'],
+  };
+  const PLAT_KW = {
+    web: ['web'],
+    desktop: ['macos', 'windows', 'desktop', 'cli', 'ide', 'vs code', 'extension', 'linux'],
+    mobile: ['ios', 'android', 'mobile'],
+  };
+
+  const resultsEl = document.getElementById('finder-results');
+  const subEl = document.getElementById('finder-sub');
+  const shareBtn = document.getElementById('finder-share');
+
+  function syncButtons() {
+    for (const key of Object.keys(state)) {
+      document.querySelectorAll(`[data-step="${key}"] [data-val]`).forEach((b) => {
+        b.classList.toggle('active', b.dataset.val === state[key]);
+      });
+    }
+  }
+
+  function render() {
+    syncButtons();
+    const goalObj = GOAL_MAP.get(state.goal) || goals[0];
+    const cats = new Set(goalObj.cats);
+    const pool = toolsData.filter((t) => cats.has(t.category));
+
+    const scored = pool.map((t) => {
+      let score = Math.max(0, 110 - t.rank);
+      const reasons = [`${t.catIcon} ${t.catName}`];
+
+      // Budget fit
+      if (state.budget === 'free') {
+        if (t.pricing === 'free') { score += 55; reasons.push('Free tool'); }
+        else if (t.pricing === 'freemium') { score += 40; reasons.push('Free plan included'); }
+        else { score -= 80; }
+      } else if (state.budget === 'under20') {
+        if (t.pricing === 'free' || t.minPrice <= 20) { score += 35; reasons.push(t.minPrice === 0 ? 'Free' : `From ${t.startingPrice}`); }
+        else { score -= 45; }
+      } else {
+        reasons.push(t.startingPrice);
+      }
+
+      // Role fit
+      const whoMatches = (WHO_KW[state.who] || []).some((kw) => t.bestFor.includes(kw));
+      if (whoMatches) score += 18;
+
+      // Platform fit
+      if (state.platform !== 'any') {
+        const platMatch = (PLAT_KW[state.platform] || []).some((kw) => t.platforms.includes(kw));
+        if (platMatch) { score += 20; reasons.push(state.platform === 'mobile' ? 'Mobile app' : state.platform === 'desktop' ? 'Desktop / IDE' : 'Web app'); }
+        else score -= 25;
+      }
+
+      return { ...t, score, reasons: [...new Set(reasons)].slice(0, 3) };
+    }).sort((a, b) => b.score - a.score).slice(0, 6);
+
+    subEl.textContent = `Top ${scored.length} matches for ${goalObj.label} (${state.budget === 'free' ? 'free plan priority' : state.budget === 'under20' ? 'under $20/mo' : 'all budgets'}).`;
+
+    resultsEl.innerHTML = scored.map((t, idx) => `
+      <a class="card match-card" href="${t.href}">
+        <div class="m-top">
+          ${t.logo ? `<span class="logo-tile"><img src="${t.logo}" alt="${t.name} logo" width="44" height="44" loading="lazy" /></span>` : `<span class="avatar">${t.name[0]}</span>`}
+          <div>
+            <span class="rank-badge">#${idx + 1} Match</span>
+            <h3>${t.name}</h3>
+          </div>
+          <span class="pill ${t.pricing}">${t.pricing}</span>
+        </div>
+        <p class="muted small">${t.tagline}</p>
+        <div class="m-reasons">${t.reasons.map((r) => `<span class="r-tag">${r}</span>`).join('')}</div>
+        <span class="more">Read review &amp; pricing →</span>
+      </a>
+    `).join('');
+  }
+
+  document.querySelectorAll('[data-step]').forEach((wrap) => {
+    const key = wrap.dataset.step;
+    wrap.querySelectorAll('[data-val]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state[key] = btn.dataset.val;
+        render();
+      });
+    });
+  });
+
+  shareBtn.addEventListener('click', () => {
+    const u = new URL(location.href);
+    Object.entries(state).forEach(([k, v]) => u.searchParams.set(k, v));
+    history.replaceState(null, '', u.toString());
+    navigator.clipboard?.writeText(u.toString()).catch(() => {});
+    const prev = shareBtn.textContent;
+    shareBtn.textContent = 'Link copied!';
+    setTimeout(() => { shareBtn.textContent = prev; }, 2200);
+  });
+
+  const qp = new URLSearchParams(location.search);
+  if (qp.get('goal') && GOAL_MAP.has(qp.get('goal'))) state.goal = qp.get('goal');
+  if (['free', 'under20', 'any'].includes(qp.get('budget') || '')) state.budget = qp.get('budget');
+  if (['solo', 'creator', 'team'].includes(qp.get('who') || '')) state.who = qp.get('who');
+  if (['any', 'web', 'desktop', 'mobile'].includes(qp.get('platform') || '')) state.platform = qp.get('platform');
+  render();
+</script>
+
+<style>
+  .crumbs { font-size: .88rem; color: var(--color-muted); margin-bottom: .75rem; }
+  .crumbs span { color: var(--color-text); }
+  .lead { max-width: 760px; font-size: 1.05rem; }
+  .quiz-steps { display: grid; gap: 1.25rem; margin: 1.75rem 0 2.25rem; }
+  .step h2 { margin: 0 0 .9rem; font-size: 1.08rem; }
+  .opt-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: .65rem; }
+  .opt-stack { display: grid; gap: .6rem; }
+  .opt-btn { display: flex; align-items: center; gap: .6rem; text-align: left; background: var(--color-surface); border: 1px solid var(--color-border); color: var(--color-muted); border-radius: 12px; padding: .75rem .9rem; cursor: pointer; font: inherit; font-size: .9rem; transition: border-color .15s, color .15s, box-shadow .15s; }
+  .opt-btn:hover { color: var(--color-text); border-color: rgba(0,229,255,.5); }
+  .opt-btn.active { border-color: var(--color-cyan); color: var(--color-text); box-shadow: var(--glow-cyan); background: rgba(0,229,255,.07); }
+  .opt-btn .ico { font-size: 1.25rem; flex: none; }
+  .chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .chip { background: var(--color-surface); border: 1px solid var(--color-border); color: var(--color-muted); border-radius: 999px; padding: .45rem .95rem; cursor: pointer; font: inherit; font-size: .86rem; }
+  .chip:hover { color: var(--color-text); }
+  .chip.active { border-color: var(--color-cyan); color: var(--color-cyan); box-shadow: var(--glow-cyan); }
+  .results-head { display: flex; justify-content: space-between; align-items: end; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.25rem; }
+  .results-head h2 { margin: 0 0 .2rem; }
+  .results-actions { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+  .small { font-size: .85rem; margin: 0; }
+  .small-btn { padding: .48rem .95rem; font-size: .86rem; }
+  :global(.match-card) { display: flex; flex-direction: column; gap: .65rem; }
+  :global(.m-top) { display: flex; align-items: center; gap: .75rem; }
+  :global(.m-top > div) { flex: 1; min-width: 0; }
+  :global(.m-top h3) { margin: .1rem 0 0; font-size: 1.05rem; }
+  :global(.rank-badge) { font-family: var(--font-mono); font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: var(--color-cyan); }
+  :global(.match-card .logo-tile) { width: 44px; height: 44px; border-radius: 10px; background: #f4f5f8; display: grid; place-items: center; flex: none; overflow: hidden; }
+  :global(.match-card .logo-tile img) { width: 36px; height: 36px; object-fit: contain; }
+  :global(.match-card .avatar) { width: 44px; height: 44px; border-radius: 10px; display: grid; place-items: center; font-family: var(--font-display); font-weight: 800; background: var(--gradient-brand); color: var(--color-bg); flex: none; }
+  :global(.m-reasons) { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: auto; }
+  :global(.r-tag) { font-family: var(--font-mono); font-size: .72rem; padding: .18rem .5rem; border-radius: 6px; background: var(--color-surface-2); border: 1px solid var(--color-border); color: var(--color-text); }
+  :global(.match-card .more) { color: var(--color-cyan); font-size: .88rem; font-weight: 600; }
+  .faq { margin: .75rem 0; }
+  .faq summary { cursor: pointer; font-weight: 600; }
+  .faq p { margin: .75rem 0 0; color: var(--color-muted); }
+</style>

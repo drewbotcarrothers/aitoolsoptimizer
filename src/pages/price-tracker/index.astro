@@ -1,0 +1,219 @@
+---
+import Base from '../../layouts/Base.astro';
+import NewsletterBox from '../../components/NewsletterBox.astro';
+import pricesRaw from '../../data/prices.json';
+import modelsData from '../../data/models.json';
+import { url } from '../../data/url';
+
+const trackedPrices = Object.entries(pricesRaw as Record<string, any>)
+  .filter(([k]) => !k.startsWith('_'))
+  .map(([key, v]) => ({ key, ...v }));
+
+const pricedModels = modelsData.models
+  .filter((m) => m.priceIn != null && m.priceOut != null)
+  .sort((a, b) => (a.priceIn! + a.priceOut!) - (b.priceIn! + b.priceOut!));
+
+// Verified pricing changelog events tracked in this repository
+const changelog = [
+  {
+    date: '2026-12-02',
+    direction: 'drop',
+    title: 'OpenAI Dots included in $20/mo ChatGPT Plus',
+    detail: 'OpenAI expanded Dots access to standard $20/mo ChatGPT Plus subscribers rather than requiring a higher tier.',
+    link: '/tools/openai-dots/',
+    linkLabel: 'OpenAI Dots review',
+  },
+  {
+    date: '2026-12-01',
+    direction: 'hike',
+    title: 'Gemini 4 Argon & Carbon API promo ended → $4 / $20 per 1M tokens',
+    detail: 'Google moved Gemini 4 Argon and Gemini 4 Carbon off introductory promotional pricing onto the standard $4 input / $20 output paid tier.',
+    link: '/models/',
+    linkLabel: 'Compare Gemini 4 rates',
+  },
+  {
+    date: '2026-11-18',
+    direction: 'launch',
+    title: 'Gemini 4 Neon launched at $3 / $15 per 1M tokens',
+    detail: 'New middle-tier Gemini 4 model positioned between Gemini 4 Hydrogen ($1.50 / $7.50) and Gemini 4 Carbon ($4 / $20).',
+    link: '/calculators/llm-api-cost/',
+    linkLabel: 'Calculate Neon API cost',
+  },
+  {
+    date: '2026-11-17',
+    direction: 'drop',
+    title: 'GPT-6.2 Astra cut flagship API price 20% ($10/$50 → $8/$40)',
+    detail: 'OpenAI launched GPT-6.2 Astra 20% below GPT-6 Astra while keeping GPT-6.2 Sol at $2 / $10 per 1M tokens.',
+    link: '/calculators/llm-api-cost/',
+    linkLabel: 'Compare GPT-6.2 cost',
+  },
+  {
+    date: '2026-11-16',
+    direction: 'drop',
+    title: 'Alibaba Qwen4-Max cut API price 25% ($2/$6 → $1.50/$4.50)',
+    detail: 'Production Qwen4-Max launched at $1.50 input / $4.50 output (Singapore international rate), down from Qwen3.8-Max at $2 / $6.',
+    link: '/models/',
+    linkLabel: 'See Qwen4-Max specs',
+  },
+  {
+    date: '2026-11-09',
+    direction: 'drop',
+    title: 'Claude Fable 5.2 cut top-tier API price 20% ($10/$50 → $8/$40)',
+    detail: 'Anthropic trimmed its top reasoning tier by 20%, still 2× Claude Opus 5.5 ($4 / $20).',
+    link: '/tools/claude/',
+    linkLabel: 'Claude review',
+  },
+  {
+    date: '2026-11-09',
+    direction: 'drop',
+    title: 'Meta Muse Ember 1.0 matched $0.10 / $0.50 floor for 1M context',
+    detail: 'Meta priced Muse Ember 1.0 alongside OpenAI GPT-6 Luna at $0.10 input / $0.50 output per 1M tokens — 100× cheaper than peak flagships.',
+    link: '/blog/state-of-ai-api-pricing/',
+    linkLabel: 'Read full pricing study',
+  },
+];
+
+const faqs = [
+  ['How often is the AI Price Tracker updated?', 'We monitor official vendor pricing pages, release announcements, and scheduled promo expirations weekly (and immediately on major frontier launches). Every price links directly to the lab or vendor source.'],
+  ['Are AI API prices still falling?', 'Yes — flagship reasoning models fell ~20% between September and November 2026 ($10/$50 → $8/$40), while 1M-context budget tiers hit $0.10 / $0.50 per million tokens. However, introductory promo expirations (like Gemini 4 Carbon on Dec 1) can raise effective rates overnight.'],
+  ['How can I get notified when AI prices drop?', 'Subscribe below for our free weekly digest — we flag verified API cuts, subscription changes, and new free tiers in one concise email a week.'],
+];
+
+const pageUrl = new URL(url('/price-tracker/'), Astro.site).href;
+const ld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: 'AI Model & Subscription Price-Change Tracker',
+    description: 'Verified timeline of AI API token price cuts, promo expirations, and consumer AI subscription changes across OpenAI, Anthropic, Google, Meta, Alibaba Qwen, and more.',
+    url: pageUrl,
+    dateModified: modelsData.lastUpdated,
+    creator: { '@type': 'Organization', name: 'AI Tools Optimizer', url: new URL(url('/'), Astro.site).href },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+  },
+];
+---
+<Base
+  title="AI Price-Change Tracker: Verified API Cuts & Plan Updates"
+  description="Public changelog of verified AI API token price drops, promo expirations, and consumer subscription updates across OpenAI, Anthropic, Google, Meta, and Qwen."
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="container section">
+    <span class="pill">// price tracker</span>
+    <h1>AI <span class="grad">Price-Change Tracker</span></h1>
+    <p class="lead muted">A verified timeline of frontier AI API price cuts, promo expirations, and subscription plan shifts — backed by official lab pricing pages. <a href={url('/calculators/llm-api-cost/')}>Run your workload math →</a></p>
+
+    <div class="stat-cards">
+      <div class="card stat">
+        <span class="s-label">Cheapest 1M-ctx API</span>
+        <strong class="grad">$0.10 / $0.50</strong>
+        <span class="muted small">GPT-6 Luna &amp; Muse Ember 1.0</span>
+      </div>
+      <div class="card stat">
+        <span class="s-label">Median Frontier API</span>
+        <strong>$2.00 / $7.50</strong>
+        <span class="muted small">Across {pricedModels.length} priced models</span>
+      </div>
+      <div class="card stat">
+        <span class="s-label">Open-Weight Median</span>
+        <strong class="lime">$0.70 / $2.10</strong>
+        <span class="muted small">~4.8× cheaper output than closed</span>
+      </div>
+      <div class="card stat">
+        <span class="s-label">Flagship Spread</span>
+        <strong>100× gap</strong>
+        <span class="muted small">$0.10/$0.50 floor vs. $10/$50 peak</span>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Verified price changelog</h2>
+        <a href={url('/blog/state-of-ai-api-pricing/')}>Read Q4 2026 Pricing Study →</a>
+      </div>
+      <ol class="timeline">
+        {changelog.map((item) => (
+          <li class="card tl-item">
+            <div class="tl-meta">
+              <time class="mono" datetime={item.date}>{item.date}</time>
+              <span class={`pill ${item.direction === 'drop' ? 'free' : item.direction === 'hike' ? 'paid' : 'freemium'}`}>
+                {item.direction === 'drop' ? '↓ Price cut / bonus' : item.direction === 'hike' ? '↑ Promo ended' : '★ New tier'}
+              </span>
+            </div>
+            <h3>{item.title}</h3>
+            <p class="muted">{item.detail}</p>
+            <a class="small" href={url(item.link)}>{item.linkLabel} →</a>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Tracked benchmark prices (live single-source table)</h2>
+        <a href={url('/models/')}>All 30 models →</a>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Plan / API tier</th>
+              <th>Current USD price</th>
+              <th>Last verified</th>
+              <th>Official source</th>
+            </tr>
+          </thead>
+          <tbody>
+            {trackedPrices.map((p) => (
+              <tr>
+                <td><strong>{p.label}</strong></td>
+                <td class="mono lime">{p.value}</td>
+                <td class="mono nowrap">{p.verified}</td>
+                <td><a href={p.source} target="_blank" rel="noopener">Official ↗</a></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <NewsletterBox
+      source="price-tracker"
+      heading="Get alerted on"
+      accent="AI Price Drops"
+      copy="One concise email a week whenever OpenAI, Anthropic, Google, or Meta cut API prices or change consumer subscription limits."
+    />
+
+    <section class="section prose">
+      <h2>Frequently asked questions</h2>
+      {faqs.map(([q, a]) => <details class="faq card"><summary>{q}</summary><p>{a}</p></details>)}
+    </section>
+  </section>
+</Base>
+
+<style>
+  .lead { max-width: 780px; font-size: 1.05rem; }
+  .stat-cards { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); margin-top: 1.5rem; }
+  .stat { display: flex; flex-direction: column; gap: .25rem; }
+  .s-label { font-family: var(--font-mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--color-muted); }
+  .stat strong { font-family: var(--font-display); font-size: 1.5rem; line-height: 1.15; }
+  .lime { color: var(--color-lime); }
+  .mono { font-family: var(--font-mono); }
+  .nowrap { white-space: nowrap; }
+  .small { font-size: .84rem; }
+  .timeline { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+  .tl-item h3 { margin: .5rem 0 .35rem; font-size: 1.12rem; }
+  .tl-item p { margin: 0 0 .5rem; font-size: .94rem; }
+  .tl-meta { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; font-size: .8rem; color: var(--color-muted); }
+  .table-wrap { overflow-x: auto; border: 1px solid var(--color-border); border-radius: var(--radius); background: linear-gradient(180deg, var(--color-surface-2), var(--color-surface)); }
+  table { width: 100%; border-collapse: collapse; font-size: .9rem; min-width: 620px; }
+  th, td { padding: .7rem .85rem; text-align: left; border-bottom: 1px solid var(--color-border); }
+  th { font-family: var(--font-mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--color-muted); background: var(--color-surface-2); }
+  .faq { margin: .75rem 0; }
+  .faq summary { cursor: pointer; font-weight: 600; }
+  .faq p { margin: .75rem 0 0; color: var(--color-muted); }
+</style>

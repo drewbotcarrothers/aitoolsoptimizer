@@ -3,15 +3,46 @@ import { byPopularity, popularityUpdated } from '../../../data/popularity';
 import Base from '../../../layouts/Base.astro';
 import ToolCard from '../../../components/ToolCard.astro';
 import PostCard from '../../../components/PostCard.astro';
+import NewsletterBox from '../../../components/NewsletterBox.astro';
 import { getCollection } from 'astro:content';
 import { categories } from '../../../data/categories';
 import { url } from '../../../data/url';
-export function getStaticPaths() { return Object.keys(categories).map((slug) => ({ params: { slug } })); }
-const { slug } = Astro.params; const c = categories[slug!];
+
+export function getStaticPaths() {
+  return Object.keys(categories).map((slug) => ({ params: { slug } }));
+}
+
+const { slug } = Astro.params;
+const c = categories[slug!];
 const tools = (await getCollection('tools', (t) => t.data.category === slug)).sort(byPopularity);
 const allCatPosts = (await getCollection('blog', (p) => p.data.category === slug && !p.data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 const posts = allCatPosts.slice(0, 6);
+
+const freeTools = tools.filter((t) => t.data.pricing === 'free' || t.data.pricing === 'freemium');
+const top3Names = tools.slice(0, 3).map((t) => t.data.name);
+const freeNames = freeTools.slice(0, 5).map((t) => t.data.name);
+const shortPrice = (p?: string) => (p ? p.split(/[;(]/)[0].trim() : '—');
+
+const faqs = [
+  [
+    `What are the most popular ${c.name.toLowerCase()} AI tools right now?`,
+    top3Names.length
+      ? `Based on search interest (${popularityUpdated}), the most popular ${c.name.toLowerCase()} AI tools in our directory are ${top3Names.join(', ')}. Compare their free plans, starting prices, and best-fit use cases in the table above.`
+      : `Browse our curated ${c.name.toLowerCase()} AI tools above to compare plans and features.`,
+  ],
+  [
+    `Which ${c.name.toLowerCase()} AI tools offer a free plan?`,
+    freeTools.length > 0
+      ? `${freeTools.length} of the ${tools.length} ${c.name.toLowerCase()} tools we track offer a free or freemium tier, including ${freeNames.join(', ')}. Use the "Free plan available" filter above to view only free-tier options.`
+      : `Most tools in this category require a paid plan or trial; check each tool's review page for current pricing and trials.`,
+  ],
+  [
+    `How do I avoid overpaying for ${c.name.toLowerCase()} AI subscriptions?`,
+    `Start with one primary tool on a free or monthly tier before committing to annual billing, and check whether an assistant you already pay for (like ChatGPT Plus, Claude Pro, or Gemini) covers the same workflow. You can audit overlapping tools in 60 seconds with our AI Subscription Stack Optimizer.`,
+  ],
+];
+
 const pageUrl = new URL(url(`/tools/category/${slug}/`), Astro.site).href;
 const ld = [
   {
@@ -33,24 +64,131 @@ const ld = [
       url: new URL(url(`/tools/${t.id}/`), Astro.site).href,
     })),
   },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+  },
 ];
 ---
-<Base title={`Best ${c.name} AI Tools`} description={`${c.name} AI tools compared: ${c.blurb}`}>
+<Base
+  title={`Best ${c.name} AI Tools: Pricing, Free Plans & Side-by-Side Comparison`}
+  description={`Compare ${tools.length} researched ${c.name.toLowerCase()} AI tools side by side: USD pricing, free tiers, platforms, and best use cases. ${c.blurb}`}
+>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   <section class="container section">
-    <a href={url('/tools/')}>← All categories</a>
-    <h1>{c.icon} <span class="grad">{c.name}</span> AI tools</h1>
-    <p class="muted">{c.blurb}</p>
-    {tools.length > 1 && <p class="muted small">Sorted by search interest, updated {popularityUpdated}</p>}
-    {tools.length ? <div class="grid">{tools.map((t) => <ToolCard tool={t} />)}</div> : <p class="notice">No tools in this category yet — coming soon.</p>}
+    <nav class="crumbs" aria-label="Breadcrumb"><a href={url('/tools/')}>Tools</a> › <span>{c.name}</span></nav>
+    <h1>{c.icon} Best <span class="grad">{c.name}</span> AI Tools</h1>
+    <p class="lead muted">{c.blurb} Comparing {tools.length} verified tools ({freeTools.length} with free plans), sorted by search interest (updated {popularityUpdated}).</p>
+
+    {tools.length > 0 && (
+      <div class="cat-controls">
+        <button type="button" class="chip active" data-price-filter="all">All ({tools.length})</button>
+        {freeTools.length > 0 && <button type="button" class="chip" data-price-filter="free">Free plan available ({freeTools.length})</button>}
+        <a class="chip link-chip" href={url('/finder/')}>Not sure? Try the 60s Tool Finder →</a>
+      </div>
+    )}
+
+    {tools.length > 1 && (
+      <section class="compare-block">
+        <h2>Side-by-side comparison</h2>
+        <div class="table-wrap">
+          <table id="cat-table">
+            <thead>
+              <tr>
+                <th>Tool</th>
+                <th>Pricing</th>
+                <th>Starts from</th>
+                <th>Free plan</th>
+                <th>Best for</th>
+                <th>Details</th>
+              </tr>
+            </thead>
+            <tbody>
+              {tools.map((t) => (
+                <tr data-pricing={t.data.pricing}>
+                  <td><strong><a href={url(`/tools/${t.id}/`)}>{t.data.name}</a></strong></td>
+                  <td><span class={`pill ${t.data.pricing}`}>{t.data.pricing}</span></td>
+                  <td class="mono nowrap">{shortPrice(t.data.startingPrice)}</td>
+                  <td>{t.data.pricing === 'paid' ? 'No' : (t.data.freePlan ? t.data.freePlan.split(';')[0].slice(0, 75) : 'Yes')}</td>
+                  <td>{t.data.bestFor ?? t.data.tagline}</td>
+                  <td class="nowrap"><a href={url(`/tools/${t.id}/`)}>Review →</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
+
+    <section class="section">
+      <div class="section-head">
+        <h2>All {c.name.toLowerCase()} tools</h2>
+        <a href={url('/tools/stack-optimizer/')}>Audit overlapping subscriptions →</a>
+      </div>
+      {tools.length
+        ? <div class="grid" id="cat-grid">{tools.map((t) => <ToolCard tool={t} />)}</div>
+        : <p class="notice">No tools in this category yet — coming soon.</p>}
+    </section>
+
     {posts.length > 0 && (
       <section class="section">
         <div class="section-head">
-          <h2>Related guides</h2>
+          <h2>Related {c.name.toLowerCase()} guides</h2>
           {allCatPosts.length > posts.length && <a href={url(`/blog/?cat=${slug}`)}>All {allCatPosts.length} guides →</a>}
         </div>
         <div class="grid">{posts.map((p) => <PostCard post={p} />)}</div>
       </section>
     )}
+
+    <section class="section prose">
+      <h2>Frequently asked questions</h2>
+      {faqs.map(([q, a]) => <details class="faq card"><summary>{q}</summary><p>{a}</p></details>)}
+    </section>
+
+    <NewsletterBox
+      source={`category-${slug}`}
+      heading="Get weekly"
+      accent={`${c.name} Updates`}
+      copy={`Price changes, new free tiers, and honest comparisons across ${c.name.toLowerCase()} AI tools — one short email a week.`}
+    />
   </section>
 </Base>
+
+<script>
+  const btns = [...document.querySelectorAll<HTMLButtonElement>('[data-price-filter]')];
+  const rows = [...document.querySelectorAll<HTMLTableRowElement>('#cat-table tbody tr')];
+  const cards = [...document.querySelectorAll<HTMLElement>('#cat-grid .tool-card')];
+  btns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const mode = btn.dataset.priceFilter;
+      btns.forEach((b) => b.classList.toggle('active', b === btn));
+      const match = (p?: string) => mode === 'all' || p === 'free' || p === 'freemium';
+      rows.forEach((r) => { r.hidden = !match(r.dataset.pricing); });
+      cards.forEach((c) => { c.hidden = !match(c.dataset.pricing); });
+    });
+  });
+</script>
+
+<style>
+  .crumbs { font-size: .88rem; color: var(--color-muted); margin-bottom: .75rem; }
+  .crumbs span { color: var(--color-text); }
+  .lead { max-width: 780px; font-size: 1.05rem; }
+  .cat-controls { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.5rem 0; }
+  .chip { background: var(--color-surface); border: 1px solid var(--color-border); color: var(--color-muted); border-radius: 999px; padding: .4rem .9rem; cursor: pointer; font: inherit; font-size: .85rem; text-decoration: none; display: inline-flex; align-items: center; }
+  .chip:hover { color: var(--color-text); text-shadow: none; }
+  .chip.active { border-color: var(--color-cyan); color: var(--color-cyan); box-shadow: var(--glow-cyan); }
+  .link-chip { border-color: rgba(139,92,246,.45); color: var(--color-text); }
+  .compare-block { margin-top: 1.5rem; }
+  .compare-block h2 { font-size: 1.25rem; margin-bottom: .85rem; }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--color-border); border-radius: var(--radius); background: linear-gradient(180deg, var(--color-surface-2), var(--color-surface)); }
+  table { width: 100%; border-collapse: collapse; font-size: .88rem; min-width: 760px; }
+  th, td { padding: .7rem .8rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--color-border); }
+  th { font-family: var(--font-mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--color-muted); background: var(--color-surface-2); white-space: nowrap; }
+  tbody tr:hover { background: rgba(0,229,255,.05); }
+  .mono { font-family: var(--font-mono); }
+  .nowrap { white-space: nowrap; }
+  .faq { margin: .75rem 0; }
+  .faq summary { cursor: pointer; font-weight: 600; }
+  .faq p { margin: .75rem 0 0; color: var(--color-muted); }
+</style>

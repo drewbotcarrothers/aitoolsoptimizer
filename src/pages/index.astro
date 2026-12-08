@@ -54,7 +54,7 @@ const homeLd = [
   </section>
 
   <section class="section container">
-    <div class="section-head"><h2>Free AI Optimizer tools</h2><a href={url('/models/')}>Compare models →</a></div>
+    <div class="section-head"><h2>Free AI Optimizer tools</h2><a href={url('/models/')}>Compare 30 models →</a></div>
     <div class="grid">
       <a class="card opt-card" href={url('/calculators/llm-api-cost/')}>
         <span class="pill free">Interactive calculator</span>
@@ -68,11 +68,17 @@ const homeLd = [
         <p class="muted">Check the AI subscriptions you pay for to spot overlapping plans and calculate how much a leaner stack saves per year.</p>
         <span class="more">Audit my AI stack →</span>
       </a>
-      <a class="card opt-card" href={url('/models/')}>
-        <span class="pill">Updated weekly</span>
-        <h3>Frontier AI Models</h3>
-        <p class="muted">Release dates, context windows, open-weight status, and official USD API token prices for 30 flagship models side by side.</p>
-        <span class="more">Open model table →</span>
+      <a class="card opt-card" href={url('/finder/')}>
+        <span class="pill freemium">4-step quiz</span>
+        <h3>AI Tool Finder</h3>
+        <p class="muted">Pick your goal, budget, and platform to get an instant ranked top-6 shortlist from our {tools.length} researched AI tools.</p>
+        <span class="more">Find my AI tool →</span>
+      </a>
+      <a class="card opt-card" href={url('/price-tracker/')}>
+        <span class="pill">Live changelog</span>
+        <h3>AI Price-Change Tracker</h3>
+        <p class="muted">Follow verified API price cuts, promo expirations, and subscription changes across OpenAI, Anthropic, Google, Meta, and Qwen.</p>
+        <span class="more">See price changes →</span>
       </a>
     </div>
   </section>
