@@ -330,18 +330,18 @@
       <description>Anthropic API prices from the Claude Platform pricing page on October 24, 2026. Flagship rates are per million tokens. A Claude seat is a different bill. USD.</description>
     </item>
     <item>
-      <title>Best AI Coding Assistants in 2026 (Beyond Cursor, Claude Code, and Codex)</title>
-      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/best-ai-coding-assistants/</link>
-      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/best-ai-coding-assistants/</guid>
-      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
-      <description>A 2026 map of AI coding tools around the big three: GitHub Copilot, Devin Desktop, Lovable, Bolt, v0, Replit, and Mistral Vibe, with USD prices.</description>
-    </item>
-    <item>
       <title>Best AI Chatbots for Business in 2026 (Internal Assistants and Support Agents)</title>
       <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/best-ai-chatbots-for-business/</link>
       <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/best-ai-chatbots-for-business/</guid>
       <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
       <description>Business AI chatbots for 2026: ChatGPT Business, Microsoft 365 Copilot, Intercom Fin, Zendesk, Tidio, and Chatbase, with USD prices and the meter each one uses.</description>
+    </item>
+    <item>
+      <title>Best AI Coding Assistants in 2026 (Beyond Cursor, Claude Code, and Codex)</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/best-ai-coding-assistants/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/best-ai-coding-assistants/</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>A 2026 map of AI coding tools around the big three: GitHub Copilot, Devin Desktop, Lovable, Bolt, v0, Replit, and Mistral Vibe, with USD prices.</description>
     </item>
     <item>
       <title>Best AI for Excel and Google Sheets (2026): Formulas, Analysis, and VBA</title>
