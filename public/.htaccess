@@ -405,3 +405,18 @@ RedirectMatch 301 ^/blog/what\-is\-temperature\-in\-ai\-models\-2026/?$ /blog/wh
 RedirectMatch 301 ^/blog/what\-is\-zero\-shot\-prompting\-2026/?$ /blog/what-is-zero-shot-prompting/
 RedirectMatch 301 ^/blog/windsurf\-vs\-cursor\-for\-refactors\-2026/?$ /blog/windsurf-vs-cursor-for-refactors/
 RedirectMatch 301 ^/blog/zapier\-alternatives\-for\-ai\-workflows\-2026/?$ /blog/zapier-alternatives-for-ai-workflows/
+
+# GSC-backed rescued winners & high-impression redirects
+RedirectMatch 301 ^/blog/how\-to\-write\-release\-notes\-with\-ai\-2026/?$ /blog/how-to-write-release-notes-with-ai/
+RedirectMatch 301 ^/blog/best\-ai\-chatbots\-2026/?$ /tools/category/chatbots-assistants/
+RedirectMatch 301 ^/blog/how\-to\-research\-with\-elicit\-and\-consensus\-2026/?$ /blog/how-to-research-with-elicit-and-consensus/
+RedirectMatch 301 ^/blog/runway\-vs\-pika\-for\-social\-2026/?$ /blog/runway-vs-pika-for-social/
+RedirectMatch 301 ^/blog/what\-is\-ai\-prompt\-injection\-canary\-2026/?$ /blog/what-is-prompt-injection/
+RedirectMatch 301 ^/blog/how\-to\-write\-a\-model\-deprecation\-plan\-with\-ai\-2026/?$ /models/
+RedirectMatch 301 ^/blog/how\-to\-write\-an\-ai\-acceptance\-criteria\-set\-with\-ai\-2026/?$ /blog/how-to-write-release-notes-with-ai/
+RedirectMatch 301 ^/blog/best\-ai\-tools\-for\-customer\-success\-managers\-2026/?$ /tools/category/customer-support/
+RedirectMatch 301 ^/blog/best\-ai\-tools\-for\-brand\-designers\-2026/?$ /tools/category/design/
+RedirectMatch 301 ^/blog/best\-ai\-tools\-for\-brand\-teams\-2026/?$ /tools/category/design/
+RedirectMatch 301 ^/blog/best\-ai\-tools\-for\-content\-teams\-2026/?$ /tools/category/writing/
+RedirectMatch 301 ^/blog/gamma\-vs\-plus\-ai\-for\-sales\-decks\-2026/?$ /blog/plus-ai-vs-gamma/
+RedirectMatch 301 ^/blog/tabnine\-enterprise\-pricing\-explained\-2026/?$ /tools/category/coding/
