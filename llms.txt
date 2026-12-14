@@ -57,11 +57,11 @@
 - [HubSpot (Breeze AI)](https://aitoolsoptimizer.com/tools/hubspot/): Agentic customer platform with a free CRM, Breeze AI agents for marketing, sales and service, and usage-based HubSpot Credits. (Free; Starter currently from $7/seat/mo (limited-time offer))
 - [Plus AI](https://aitoolsoptimizer.com/tools/plus-ai/): Create and edit AI presentations directly inside Google Slides and PowerPoint. ($10/user/mo billed annually (Basic))
 - [Microsoft Copilot](https://aitoolsoptimizer.com/tools/microsoft-copilot/): Microsoft's AI assistant: free for everyone, built into Microsoft 365 apps on paid plans. (Free; Microsoft 365 Personal $9.99/mo)
-- [QuillBot](https://aitoolsoptimizer.com/tools/quillbot/): AI paraphraser, grammar checker, summarizer, AI detector and humanizer in one writing toolkit. ($8.33/mo billed annually (Premium))
 - [Suno](https://aitoolsoptimizer.com/tools/suno/): Make full songs from a prompt, then edit them in a browser-based DAW. ($8/mo billed yearly (Pro))
+- [QuillBot](https://aitoolsoptimizer.com/tools/quillbot/): AI paraphraser, grammar checker, summarizer, AI detector and humanizer in one writing toolkit. ($8.33/mo billed annually (Premium))
 - [n8n](https://aitoolsoptimizer.com/tools/n8n/): Fair-code workflow automation with AI agents—self-host it or use n8n Cloud. (€20/mo billed annually (Starter, 2.5K executions))
+- [Grok Bot](https://aitoolsoptimizer.com/tools/grok-bot/): Always-on AI teammates from xAI that work on their own cloud computer across your apps and websites. ($30/mo (X Subscription Premium))
 - [Kling AI](https://aitoolsoptimizer.com/tools/kling-ai/): AI video and image generator from Kuaishou, with Kling VIDEO 3.0, a creative studio and an API. ($6.99 first month, then $8.80/mo (Standard))
-- [OpenClaw](https://aitoolsoptimizer.com/tools/openclaw/): Free, MIT-licensed personal AI assistant you run yourself and talk to from WhatsApp, Telegram, Slack and more. (Free (model costs separate))
 
 ## Latest Daily AI News
 - [AI News Roundup – December 6, 2026](https://aitoolsoptimizer.com/blog/ai-news-roundup-2026-12-06/): Today’s AI news: the NSA weighs security clearances and limits on AI code-breaking research after Google, OpenAI and Anthropic paused crypto work; Nvidia misses its 10-Q deadline; SpaceX’s $51.3B GPU lease and Grok compute hunt; Raw Story’s case against OpenAI revived; Apollo Research vs OpenAI on safety access; MI6 chief’s AI warning.
