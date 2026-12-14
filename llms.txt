@@ -1,11 +1,11 @@
 # AI Tools Optimizer
 
-> Learn AI. Pick the right tools. Work smarter. Curated directory of 104 AI tools with official pricing, free plans and features, a 30-model frontier AI comparison table (updated 2026-11-23), and daily AI news roundups.
+> Learn AI. Pick the right tools. Work smarter. Curated directory of 104 AI tools with official pricing, free plans and features, a 36-model frontier AI comparison table (updated 2026-12-14), and daily AI news roundups.
 
 ## Core Pages
 - [Home](https://drewbotcarrothers.github.io/aitoolsoptimizer/): Overview of AI tools, categories, frontier models and latest guides.
 - [AI Tools Directory](https://drewbotcarrothers.github.io/aitoolsoptimizer/tools/): Searchable directory of 104 AI tools across 17 categories.
-- [Frontier AI Models Comparison](https://drewbotcarrothers.github.io/aitoolsoptimizer/models/): Release dates, context windows, open-weight status and USD API prices per 1M tokens for 30 models.
+- [Frontier AI Models Comparison](https://drewbotcarrothers.github.io/aitoolsoptimizer/models/): Release dates, context windows, open-weight status and USD API prices per 1M tokens for 36 models.
 - [LLM API Cost Calculator](https://drewbotcarrothers.github.io/aitoolsoptimizer/calculators/llm-api-cost/): Interactive monthly and annual token cost calculator comparing 25 frontier AI models.
 - [AI Subscription Stack Optimizer](https://drewbotcarrothers.github.io/aitoolsoptimizer/tools/stack-optimizer/): Interactive audit to detect overlapping AI subscriptions and calculate annual savings.
 - [AI Tool Finder Quiz](https://drewbotcarrothers.github.io/aitoolsoptimizer/finder/): 4-step interactive quiz returning a ranked top-6 shortlist from 104 verified AI tools.
