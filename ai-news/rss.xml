@@ -6,7 +6,14 @@
     <atom:link href="https://drewbotcarrothers.github.io/aitoolsoptimizer/ai-news/rss.xml" rel="self" type="application/rss+xml" />
     <description>Daily AI news roundups from AI Tools Optimizer.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:30:00 GMT</lastBuildDate>
+    <item>
+      <title>AI News Roundup – December 31, 2026</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-12-31/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-12-31/</guid>
+      <pubDate>Thu, 31 Dec 2026 20:30:00 GMT</pubDate>
+      <description>Today’s AI news: Elon Musk renames xAI’s new model Grok 5 and opens a beta to select users; the NYT reports SpaceX trained Grok on Claude outputs; US agencies name the encryption to retire first; Alibaba launches Qwen-Image-3.5 and Qwen-Audio-4; Dario Amodei puts security first; Xiaomi unveils its XR-2 robot model; GPT and Gemini models drive real cars, slowly.</description>
+    </item>
     <item>
       <title>AI News Roundup – December 6, 2026</title>
       <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-12-06/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-10-19/</guid>
       <pubDate>Mon, 19 Oct 2026 19:00:00 GMT</pubDate>
       <description>Today’s AI news: the US orders DeepSeek removed from federal civilian agency systems, one hacker’s AI agents break into 100+ company websites, Microsoft’s plan for “agentic insiders,” MiniMax M3.1 Flash, Inception’s Mercury 3, Tenstorrent’s $1.5B raise, and doubleAI’s Maxwell.</description>
-    </item>
-    <item>
-      <title>AI News Roundup – October 18, 2026</title>
-      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-10-18/</link>
-      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2026-10-18/</guid>
-      <pubDate>Sun, 18 Oct 2026 19:00:00 GMT</pubDate>
-      <description>Today’s AI news: Anthropic commits 5% of its shares to a new Public Benefit Fund, its draft federal AI safety bill, the OpenCode API-key breach, Anthropic’s junior-hiring data, ChatGPT Slides, Meta’s revised crawling terms, and Anthropic’s first Canadian data center.</description>
     </item>
   </channel>
 </rss>
