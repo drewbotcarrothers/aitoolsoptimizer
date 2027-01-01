@@ -6,7 +6,14 @@
     <atom:link href="https://aitoolsoptimizer.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Guides, comparisons, tutorials and daily AI news roundups from AI Tools Optimizer.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:15:00 GMT</lastBuildDate>
+    <item>
+      <title>AI News Roundup – January 1, 2027</title>
+      <link>https://aitoolsoptimizer.com/blog/ai-news-roundup-2027-01-01/</link>
+      <guid isPermaLink="true">https://aitoolsoptimizer.com/blog/ai-news-roundup-2027-01-01/</guid>
+      <pubDate>Fri, 01 Jan 2027 07:15:00 GMT</pubDate>
+      <description>Today’s AI news: OpenAI posts 55 math and physics papers; OpenAI fixes a Codex bug that sent local code with analytics off; Anthropic plans privacy audits; China publishes a draft AI law; New York’s RAISE Act takes effect; Gemini Flash prices double; River releases River-1-Base; the FCC approves Starcloud’s orbital data centers.</description>
+    </item>
     <item>
       <title>AI News Roundup – December 31, 2026</title>
       <link>https://aitoolsoptimizer.com/blog/ai-news-roundup-2026-12-31/</link>
@@ -330,13 +337,6 @@
       <description>Today’s AI news: OpenAI now trains its frontier models with no live internet access; Moonshot’s Kimi K3.1 Pro nears the top closed models; AWS is largely sold out through 2027; Block’s Dessa voice model; a study on chatbots picking sides in the midterms; Pennsylvania’s AI ad labels; and Gemini Notebook in Gemini chats.</description>
     </item>
     <item>
-      <title>Best AI Chatbots for Business in 2026 (Internal Assistants and Support Agents)</title>
-      <link>https://aitoolsoptimizer.com/blog/best-ai-chatbots-for-business/</link>
-      <guid isPermaLink="true">https://aitoolsoptimizer.com/blog/best-ai-chatbots-for-business/</guid>
-      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Business AI chatbots for 2026: ChatGPT Business, Microsoft 365 Copilot, Intercom Fin, Zendesk, Tidio, and Chatbase, with USD prices and the meter each one uses.</description>
-    </item>
-    <item>
       <title>Anthropic API Pricing Explained (2026): Per Million Tokens, on a Different Bill from Claude</title>
       <link>https://aitoolsoptimizer.com/blog/anthropic-api-pricing-explained/</link>
       <guid isPermaLink="true">https://aitoolsoptimizer.com/blog/anthropic-api-pricing-explained/</guid>
@@ -344,18 +344,18 @@
       <description>Anthropic API prices from the Claude Platform pricing page on October 24, 2026. Flagship rates are per million tokens. A Claude seat is a different bill. USD.</description>
     </item>
     <item>
+      <title>Best AI Chatbots for Business in 2026 (Internal Assistants and Support Agents)</title>
+      <link>https://aitoolsoptimizer.com/blog/best-ai-chatbots-for-business/</link>
+      <guid isPermaLink="true">https://aitoolsoptimizer.com/blog/best-ai-chatbots-for-business/</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Business AI chatbots for 2026: ChatGPT Business, Microsoft 365 Copilot, Intercom Fin, Zendesk, Tidio, and Chatbase, with USD prices and the meter each one uses.</description>
+    </item>
+    <item>
       <title>Best AI Coding Assistants in 2026 (Beyond Cursor, Claude Code, and Codex)</title>
       <link>https://aitoolsoptimizer.com/blog/best-ai-coding-assistants/</link>
       <guid isPermaLink="true">https://aitoolsoptimizer.com/blog/best-ai-coding-assistants/</guid>
       <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
       <description>A 2026 map of AI coding tools around the big three: GitHub Copilot, Devin Desktop, Lovable, Bolt, v0, Replit, and Mistral Vibe, with USD prices.</description>
-    </item>
-    <item>
-      <title>Best AI Image Generators in 2026 (A Production Buyer's Guide)</title>
-      <link>https://aitoolsoptimizer.com/blog/best-ai-image-generators/</link>
-      <guid isPermaLink="true">https://aitoolsoptimizer.com/blog/best-ai-image-generators/</guid>
-      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Which AI image generator to pay for in 2026 when the asset has to ship: license, seats, and USD cost, not a beginner's prompt tutorial.</description>
     </item>
   </channel>
 </rss>
