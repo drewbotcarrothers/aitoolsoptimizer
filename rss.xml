@@ -6,7 +6,14 @@
     <atom:link href="https://drewbotcarrothers.github.io/aitoolsoptimizer/rss.xml" rel="self" type="application/rss+xml" />
     <description>Guides, comparisons, tutorials and daily AI news roundups from AI Tools Optimizer.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:20:18 GMT</lastBuildDate>
+    <item>
+      <title>AI News Roundup – January 2, 2027</title>
+      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2027-01-02/</link>
+      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2027-01-02/</guid>
+      <pubDate>Sat, 02 Jan 2027 07:20:18 GMT</pubDate>
+      <description>Today’s AI news: new US chip restrictions on China become law; Hakeem Jeffries calls for an AI pause; AI took 80% of record US startup funding in 2026; Plaud discloses a data breach; Claude adds age checks in three US states; Arcee releases two base models; Google TPUs pass 25% of tracked AI compute; a researcher trains a Go AI with far less compute.</description>
+    </item>
     <item>
       <title>AI News Roundup – January 1, 2027</title>
       <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/ai-news-roundup-2027-01-01/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/best-ai-chatbots-for-business/</guid>
       <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
       <description>Business AI chatbots for 2026: ChatGPT Business, Microsoft 365 Copilot, Intercom Fin, Zendesk, Tidio, and Chatbase, with USD prices and the meter each one uses.</description>
-    </item>
-    <item>
-      <title>Best AI Coding Assistants in 2026 (Beyond Cursor, Claude Code, and Codex)</title>
-      <link>https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/best-ai-coding-assistants/</link>
-      <guid isPermaLink="true">https://drewbotcarrothers.github.io/aitoolsoptimizer/blog/best-ai-coding-assistants/</guid>
-      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
-      <description>A 2026 map of AI coding tools around the big three: GitHub Copilot, Devin Desktop, Lovable, Bolt, v0, Replit, and Mistral Vibe, with USD prices.</description>
     </item>
   </channel>
 </rss>
